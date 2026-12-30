@@ -1,0 +1,7 @@
+build/
+node_modules/
+tools/npm/
+*.jks
+*.keystore
+pass.txt
+chiavi/

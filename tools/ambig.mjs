@@ -1,0 +1,3 @@
+import {E} from './engcheck.mjs';import fs from 'fs';import {Chess} from '../www/chess.js';
+const J=JSON.parse(fs.readFileSync('tools/jobs.json')).filter(j=>!j.play&&!j.strict&&!j.book&&!j.fen.startsWith('rnbqkbnr/pppppppp'));
+await Promise.all([...Array(8)].map(async()=>{const e=new E();let j;while(j=J.shift()){const r=await e.go(j.fen,'depth 14',{multipv:8});const b=r.lines[0].s;const o=r.lines.filter(l=>b-l.s<30||(b>9000&&l.s>9000)).map(l=>{const c=new Chess(j.fen);const u=l.pv[0];return c.move({from:u.slice(0,2),to:u.slice(2,4),promotion:u[4]}).san+' '+l.s});if(o.length>1||!o[0].startsWith(j.san))console.log(j.id,j.san,'|',o.join(', '))}e.end()}));
