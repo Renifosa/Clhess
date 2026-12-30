@@ -25,6 +25,9 @@ public class MainActivity extends Activity {
         if (p.endsWith(".webp")) return "image/webp";
         if (p.endsWith(".jpg")) return "image/jpeg";
         if (p.endsWith(".mp4")) return "video/mp4";
+        if (p.endsWith(".m4a")) return "audio/mp4";
+        if (p.endsWith(".glb")) return "model/gltf-binary";
+        if (p.endsWith(".json")) return "application/json";
         return "text/plain";
     }
 
@@ -74,7 +77,7 @@ public class MainActivity extends Activity {
                 try {
                     InputStream in = getAssets().open("www" + p);
                     String m = mime(p);
-                    boolean bin = m.startsWith("font/") || m.startsWith("image/w") || m.startsWith("image/j") || m.startsWith("video/") || m.equals("application/wasm");
+                    boolean bin = m.startsWith("font/") || m.startsWith("image/w") || m.startsWith("image/j") || m.startsWith("video/") || m.startsWith("audio/") || m.startsWith("model/") || m.equals("application/wasm");
                     Map<String, String> h = new HashMap<>();
                     h.put("Cache-Control", "no-cache");
                     return new WebResourceResponse(m, bin ? null : "utf-8", 200, "OK", h, in);

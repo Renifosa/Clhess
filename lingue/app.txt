@@ -64,7 +64,6 @@ enigmi da partite reali, tutti offline. Rating enigmi:|puzzles from real games, 
 (separato dall'Elo).|(separate from Elo).|(aparte del Elo).
 Partita in corso|Game in progress|Partida en curso
 Riprendi contro|Resume against|Continúa contra
-Scegli l'avversario|Choose your opponent|Elige rival
 Consigliato per te:|Recommended for you:|Recomendado para ti:
 . La loro forza è una stima.|. Their strength is an estimate.|. Su fuerza es una estimación.
 · sconfitto|· defeated|· derrotado
@@ -105,7 +104,6 @@ Allenamento|Training|Entrenamiento
 Ancora nessuna.|None yet.|Todavía ninguna.
 Impostazioni|Settings|Ajustes
 Lingua|Language|Idioma
-Suoni:|Sounds:|Sonidos:
 Copia backup|Copy backup|Copiar respaldo
 Ripristina|Restore|Restaurar
 Crediti e licenze|Credits and licenses|Créditos y licencias
@@ -312,7 +310,6 @@ Come ti chiami?|What’s your name?|¿Cómo te llamas?
 Finora:|So far:|Hasta ahora:
 Scheda copiata|Sheet copied|Hoja copiada
 Backup|Backup|Respaldo
-Copia questo testo e conservalo. Ti serve se cambi telefono.|Copy this text and keep it. You’ll need it if you change phone.|Copia este texto y guárdalo. Te hará falta si cambias de teléfono.
 Copia|Copy|Copiar
 Copiato|Copied|Copiado
 Incolla il backup. Sostituisce i progressi attuali.|Paste the backup. It replaces your current progress.|Pega el respaldo. Sustituye el progreso actual.
@@ -600,3 +597,106 @@ Mosse ottime:|Excellent moves:|Jugadas excelentes:
 . Imprecisioni:|. Inaccuracies:|. Imprecisiones:
 . Errori:|. Mistakes:|. Errores:
 . Sviste gravi:|. Blunders:|. Errores graves:
+// campo di gioco e online
+Copia questo testo e conservalo. Ti serve se cambi telefono. Contiene anche la chiave del tuo profilo online: non darlo ad altri.|Copy this text and keep it safe. You need it if you change phone. It also contains the key to your online profile: don’t give it to others.|Copia este texto y guárdalo. Lo necesitas si cambias de teléfono. Contiene también la clave de tu perfil en línea: no se la des a nadie.
+: BigSoundBank e Kenney, CC0.|: BigSoundBank and Kenney, CC0.|: BigSoundBank y Kenney, CC0.
+Suoni|Sounds|Sonidos
+: modellate per questa app con Blender; texture di Poly Haven (CC0), Terra di Solar System Scope (CC BY 4.0) e NASA. Motore three.js, licenza MIT.|: modelled for this app with Blender; textures from Poly Haven (CC0), Earth from Solar System Scope (CC BY 4.0) and NASA. three.js engine, MIT licence.|: modeladas para esta app con Blender; texturas de Poly Haven (CC0), Tierra de Solar System Scope (CC BY 4.0) y NASA. Motor three.js, licencia MIT.
+Scene 3D|3D scenes|Escenas 3D
+Vale anche per la scheda FIDE:|Also counts for your FIDE record:|Cuenta también para la ficha FIDE:
+Vale anche per la scheda FIDE: il tuo primo Elo è|Also counts for your FIDE record: your first Elo is|Cuenta también para la ficha FIDE: tu primer Elo es
+di 5 partite per il primo Elo.|of 5 games for your first Elo.|de 5 partidas para el primer Elo.
+Il tocco sulla scacchiera delle scene|Pieces landing on the board in the scenes|El toque en el tablero de las escenas
+Fuoco, mare e vento delle scene|Fire, sea and wind in the scenes|Fuego, mar y viento de las escenas
+Ambiente|Ambience|Ambiente
+Audio attivo|Audio on|Audio activado
+Audio|Audio|Audio
+Audio:|Audio:|Audio:
+Qualche oggetto intorno risponde al tocco|Some objects around the board respond to touch|Algunos objetos alrededor responden al toque
+Contro il computer|Against the computer|Contra el ordenador
+Dove giochi. Tocca per cambiare|Where you play. Tap to change|Dónde juegas. Toca para cambiar
+Allenamento o competitiva, via internet|Training or competitive, over the internet|Entrenamiento o competitiva, por internet
+Sto cercando un avversario…|Looking for an opponent…|Buscando un rival…
+La partita online è in corso|Your online game is in progress|La partida en línea está en curso
+Contro una persona|Against a person|Contra una persona
+Dove giochiamo?|Where shall we play?|¿Dónde jugamos?
+Ambienti|Scenes|Escenarios
+Qui la grafica 3D non parte: uso la scacchiera classica|3D graphics won’t start here: using the classic board|Aquí no arrancan los gráficos 3D: uso el tablero clásico
+Solo la scacchiera, senza suoni né effetti|Just the board, no sounds or effects|Solo el tablero, sin sonidos ni efectos
+Classica|Classic|Clásico
+Con i pezzi e le scacchiere della Bottega|With the pieces and boards from the Shop|Con las piezas y tableros de la Tienda
+Fuori dalla stazione, sopra la Terra|Outside the station, above the Earth|Fuera de la estación, sobre la Tierra
+Il satellite|The satellite|El satélite
+Un raggio di sole nella tomba|A ray of sun in the tomb|Un rayo de sol en la tumba
+La piramide|The pyramid|La pirámide
+Un altare di pietra e candele|A stone altar and candles|Un altar de piedra y velas
+Il castello dello stregone|The sorcerer’s castle|El castillo del hechicero
+Sul bordo della nave, al tramonto|At the ship’s rail, at sunset|En la borda del barco, al atardecer
+I pirati|The pirates|Los piratas
+Whisky, sigaro e camino acceso|Whisky, a cigar and a lit fire|Whisky, puro y chimenea encendida
+Il soggiorno|The living room|El salón
+Con meno di due mosse viene annullata.|With fewer than two moves it is cancelled.|Con menos de dos jugadas se anula.
+L’indirizzo deve cominciare con wss://|The address must start with wss://|La dirección debe empezar por wss://
+Copia non riuscita: scrivilo a mano|Couldn’t copy: write it down|No se pudo copiar: escríbelo a mano
+Scrivi il codice|Enter the code|Escribe el código
+Sei senza rete: riprovo appena torna|You’re offline: I’ll retry when it’s back|Estás sin red: lo reintento cuando vuelva
+Gioca ancora|Play again|Jugar otra vez
+Ottenuto − atteso|Scored − expected|Obtenido − esperado
+(tabella 8.1.2)|(table 8.1.2)|(tabla 8.1.2)
+Punteggio atteso contro|Expected score against|Puntuación esperada contra
+Elo online|Online Elo|Elo en línea
+Partita annullata|Game cancelled|Partida anulada
+Eri scollegato da troppo tempo.|You were disconnected for too long.|Llevabas demasiado tiempo desconectado.
+Non conta per l’Elo.|It doesn’t count for Elo.|No cuenta para el Elo.
+Avversario scollegato.|Opponent disconnected.|Rival desconectado.
+Patta d’accordo.|Draw by agreement.|Tablas de mutuo acuerdo.
+Tempo scaduto.|Time ran out.|Tiempo agotado.
+Abbandono.|Resignation.|Abandono.
+Accetta|Accept|Aceptar
+Rifiuta|Decline|Rechazar
+Ritira|Take back|Retirar
+Vorrebbe ritirare la mossa|Wants to take the move back|Quiere retirar la jugada
+Ti propone la patta|Offers you a draw|Te ofrece tablas
+Sta pensando.|Thinking.|Está pensando.
+Tocca a te.|Your move.|Te toca.
+Sei sotto scacco.|You’re in check.|Estás en jaque.
+Avversario scollegato, lo aspetto.|Opponent disconnected, waiting.|Rival desconectado, lo espero.
+Riconnessione…|Reconnecting…|Reconectando…
+Partita finita.|Game over.|Partida terminada.
+La partita online è finita|Your online game is over|La partida en línea ha terminado
+Preferisce di no|They’d rather not|Prefiere que no
+Patta rifiutata|Draw declined|Tablas rechazadas
+Richiesta inviata|Request sent|Petición enviada
+Patta proposta|Draw offered|Tablas ofrecidas
+ha mosso: tocca a te|has moved: your turn|ha jugado: te toca
+Mossa ritirata|Move taken back|Jugada retirada
+: hai il|: you play|: juegas con
+Non è riuscito, riprova|That didn’t work, try again|No ha funcionado, inténtalo otra vez
+Hai già una partita in corso|You already have a game in progress|Ya tienes una partida en curso
+Al massimo due competitive al giorno con la stessa persona. Provate in allenamento.|At most two competitive games a day with the same person. Try training.|Como máximo dos competitivas al día con la misma persona. Probad en entrenamiento.
+Questo è il tuo codice: dallo a un amico|This is your own code: give it to a friend|Este es tu código: dáselo a un amigo
+Codice non valido o scaduto|Code invalid or expired|Código no válido o caducado
+La partita è finita mentre eri scollegato|The game ended while you were disconnected|La partida terminó mientras estabas desconectado
+Cambia server|Change server|Cambiar de servidor
+Entra|Join|Entrar
+Codice ricevuto|Code you received|Código recibido
+Invita un amico|Invite a friend|Invitar a un amigo
+Trova un avversario|Find an opponent|Buscar rival
+Senza tempo|No clock|Sin reloj
+L’Elo non cambia. Potete ritirare le mosse, se siete d’accordo.|Elo doesn’t change. You can take moves back if you both agree.|El Elo no cambia. Podéis retirar jugadas si estáis de acuerdo.
+Con orologio e senza aiuti. Vale per l’Elo online e per la tua scheda FIDE.|With a clock and no help. Counts for your online Elo and your FIDE record.|Con reloj y sin ayudas. Cuenta para el Elo en línea y para tu ficha FIDE.
+Competitiva|Competitive|Competitiva
+Come ti vedono gli altri|How others see you|Cómo te ven los demás
+Ospite|Guest|Invitado
+Annulla la ricerca|Cancel search|Cancelar la búsqueda
+Cerco un avversario…|Looking for an opponent…|Busco un rival…
+Copia il codice|Copy the code|Copiar el código
+Dai questo codice al tuo amico|Give this code to your friend|Dale este código a tu amigo
+Collega|Connect|Conectar
+Indirizzo del server|Server address|Dirección del servidor
+Se chi ti ha dato l'app ha acceso il suo, incolla qui l'indirizzo. Comincia con wss://|If whoever gave you the app runs one, paste its address here. It starts with wss://|Si quien te dio la app tiene uno en marcha, pega aquí la dirección. Empieza por wss://
+Per giocare con altri serve un server che faccia da arbitro, e questa copia dell'app non ne conosce ancora uno.|Playing with others needs a server to act as arbiter, and this copy of the app doesn’t know one yet.|Para jugar con otros hace falta un servidor que haga de árbitro, y esta copia de la app aún no conoce ninguno.
+Vinte, patte, perse|Won, drawn, lost|Ganadas, tablas, perdidas
+, provvisorio|, provisional|, provisional
+Mi collego al server di gioco…|Connecting to the game server…|Conectando con el servidor de juego…
+Aperto su un altro schermo|Open on another screen|Abierto en otra pantalla

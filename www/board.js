@@ -1,11 +1,11 @@
 import {Chess} from './chess.js';
 const F='abcdefgh';
 export const PN={p:'pedone',n:'cavallo',b:'alfiere',r:'torre',q:'donna',k:'re'};
-export const IMG={set:'classico'};export const pezzo=p=>IMG.set==='piatti'?`pieces/${p}.svg`:`img/p/${IMG.set}-${p}.webp`;
+export const IMG={set:'classico'};export const pezzo=(p,set=IMG.set)=>set==='piatti'?`pieces/${p}.svg`:`img/p/${set}-${p}.webp`;
 export class Board{
-  constructor(el,o={}){Board.cur=this;this.el=el;this.o=o;this.flip=!!o.flip;this.pos={};this.sel=null;this.arrows=[];this.marks={};this.stars=new Set();this.last=null;this.enabled=true;
+  constructor(el,o={}){Board.cur=this;this.set_=o.set||IMG.set;this.el=el;this.o=o;this.flip=!!o.flip;this.pos={};this.sel=null;this.arrows=[];this.marks={};this.stars=new Set();this.last=null;this.enabled=true;
     el.classList.add('board');el.innerHTML='<div class="sqs"></div><svg class="arr" viewBox="0 0 8 8" aria-hidden="true"></svg><div class="pcs"></div><div class="promo" hidden></div>';
-    this.sq=el.children[0];this.svg=el.children[1];this.pcs=el.children[2];this.promo=el.children[3];this.drawSquares();el.classList.toggle('piatti',IMG.set==='piatti');el.classList.toggle('nocoord',!!o.nocoord);
+    this.sq=el.children[0];this.svg=el.children[1];this.pcs=el.children[2];this.promo=el.children[3];this.drawSquares();el.classList.toggle('piatti',this.set_==='piatti');el.classList.toggle('nocoord',!!o.nocoord);
     el.addEventListener('pointerdown',e=>this.down(e));el.addEventListener('pointermove',e=>this.move(e));el.addEventListener('pointerup',e=>this.up(e));el.addEventListener('pointercancel',()=>this.dropGhost());}
   xy(s){let x=F.indexOf(s[0]),y=8-+s[1];return this.flip?[7-x,7-y]:[x,y]}
   at(e){const r=this.el.getBoundingClientRect();let x=Math.floor((e.clientX-r.left)/r.width*8),y=Math.floor((e.clientY-r.top)/r.height*8);if(x<0||y<0||x>7||y>7)return null;if(this.flip){x=7-x;y=7-y}return F[x]+(8-y)}
@@ -17,7 +17,7 @@ export class Board{
     const free=[];for(const s in nodes)if(pos[s]!==old[s])free.push([s,old[s],nodes[s]]);
     for(const s in pos){if(old[s]===pos[s]&&nodes[s])continue;
       let i=-1,bd=99;free.forEach((f,j)=>{if(f&&f[1]===pos[s]){const d=Math.abs(F.indexOf(f[0][0])-F.indexOf(s[0]))+Math.abs(f[0][1]-s[1]);if(d<bd){bd=d;i=j}}});let n;
-      if(i>=0){n=free[i][2];free[i]=null}else{n=document.createElement('div');n.className='pc';n.innerHTML=`<img src="${pezzo(pos[s])}" alt="" draggable="false">`;this.pcs.append(n);this.place(n,s)}
+      if(i>=0){n=free[i][2];free[i]=null}else{n=document.createElement('div');n.className='pc';n.innerHTML=`<img src="${pezzo(pos[s],this.set_)}" alt="" draggable="false">`;this.pcs.append(n);this.place(n,s)}
       n.classList.toggle('noan',!anim);n.dataset.s=s;this.place(n,s)}
     free.forEach(f=>{if(!f)return;if(anim&&pos[f[0]]&&pos[f[0]]!==f[1]){const[x,y]=this.xy(f[0]),q=document.createElement('div');q.className='polvere';q.style.cssText=`left:${x*12.5}%;top:${y*12.5}%`;this.el.append(q);setTimeout(()=>q.remove(),500)}f[2].remove()});this.pos={...pos}}
   place(n,s){const [x,y]=this.xy(s);n.style.transform=`translate(${x*100}%,${y*100}%)`;n.style.zIndex=y+1}
@@ -34,7 +34,7 @@ export class Board{
   dropGhost(){const d=this.drag;this.drag=null;if(d&&d.on){d.n.classList.remove('ghost');this.place(d.n,d.n.dataset.s)}}
   up(e){const d=this.drag;if(!d)return;this.dropGhost();if(d.on){const s=this.at(e);if(s&&s!==d.s&&this.o.legal&&this.o.legal(d.s).includes(s))this.try(d.s,s);else this.paint()}else if(this.was){this.sel=null;this.paint()}}
   async try(a,b){this.sel=null;let p;const pc=this.pos[a];if(pc&&pc[1]==='p'&&(b[1]==='8'||b[1]==='1')&&!this.o.noPromo){p=await this.ask(b,pc[0]);if(!p){this.paint();return}}this.paint();this.o.onMove&&this.o.onMove({from:a,to:b,promotion:p})}
-  ask(s,c){return new Promise(res=>{this.busy=true;const x=this.xy(s)[0];this.promo.hidden=false;this.promo.innerHTML=['q','n','r','b'].map(t=>`<button aria-label="${PN[t]}" data-p="${t}" ><img src="${pezzo(c+t)}" alt=""></button>`).join('');this.promo.style.left=Math.min(4,Math.max(0,x-1.5))*12.5+'%';
+  ask(s,c){return new Promise(res=>{this.busy=true;const x=this.xy(s)[0];this.promo.hidden=false;this.promo.innerHTML=['q','n','r','b'].map(t=>`<button aria-label="${PN[t]}" data-p="${t}" ><img src="${pezzo(c+t,this.set_)}" alt=""></button>`).join('');this.promo.style.left=Math.min(4,Math.max(0,x-1.5))*12.5+'%';
     const h=e=>{e.stopPropagation();const p=e.target.closest?.('[data-p]')?.dataset.p;this.promo.hidden=true;setTimeout(()=>this.busy=false,30);document.removeEventListener('pointerdown',h,true);res(p||null)};setTimeout(()=>document.addEventListener('pointerdown',h,true),30)})}
 }
 export function legalFrom(ch,s){return ch.moves({square:s,verbose:true}).map(m=>m.to)}
