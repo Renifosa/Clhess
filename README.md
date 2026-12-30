@@ -8,12 +8,17 @@ App Android per imparare gli scacchi in italiano, da zero al livello maestro. Fu
 
 - **Viaggio:** 7 regioni, 58 lezioni interattive e 194 passi. Il coach Rocco spiega l'idea e risponde alle mosse sbagliate.
 - **Enigmi:** 8.549 posizioni di Lichess con punteggio adattivo, scelta per tema, Assalto da 3 minuti e quaderno degli errori con ripasso distanziato.
-- **Gioca:** 13 avversari da 400 a 2850. Il coach può avvisare quando stai per sbagliare; a fine partita c'è l'analisi mossa per mossa.
-- **Eroe:** livelli, abilità, titoli e missioni del giorno.
+- **Svago:** 9 minigiochi, ognuno su un'abilità sola: coordinate, giro del Cavallo, catture a catena, otto Donne, guerra dei pedoni, campo minato, memoria, matto lampo e bilancia.
+- **Partita:** 13 avversari da 400 a 2850. Il coach può avvisare quando stai per sbagliare; a fine partita c'è l'analisi mossa per mossa.
+- **Eroe:** foto profilo, cornici, copricapi, pezzi, scacchiere e tavoli da sbloccare con le monete che si guadagnano giocando. 14 imprese in bronzo, argento e oro. Non ci sono acquisti con denaro vero.
+
+La foto profilo resta sul telefono: l'app non la invia a nessuno.
 
 ## Come è calcolato l'Elo
 
-Formula FIDE: tabella 8.1.2 dei punteggi attesi, coefficienti K 40, 20 e 10, regola dei 400 punti ([regolamento FIDE](https://handbook.fide.com/chapter/B022024)). Il risultato resta una **stima**, perché la forza degli avversari è approssimata. Un Elo ufficiale si ottiene solo in tornei omologati. Per quelli c'è un calcolatore nella scheda Eroe.
+`www/elo.js` applica il [regolamento FIDE B.02](https://handbook.fide.com/chapter/B022024): tabelle 8.1.1 e 8.1.2, primo punteggio dopo 5 partite con due patte virtuali da 1800 (8.2), regola dei 400 punti, K 40, 20 e 10 con limite di 700, periodo mensile e arrotondamenti (8.3). La Scheda di calcolo mostra ogni passaggio e si può copiare.
+
+Il metodo è quello ufficiale, il numero no: la forza degli avversari è una stima e un Elo certificato nasce solo in tornei omologati. Sotto 1400 la FIDE non assegna punteggio; l'app continua con la stessa formula per mostrare i progressi.
 
 ## Provare e compilare
 
@@ -22,6 +27,7 @@ Serve Node 20 o successivo.
 ```
 node tools/serve.mjs www 5641        # apre l'app su http://localhost:5641
 node tools/vless.mjs                 # controlla che le mosse delle lezioni siano legali
+node tools/test-elo.mjs              # 127 controlli sul calcolo dell'Elo
 node tools/engcheck.mjs jobs         # controlla le soluzioni con Stockfish
 node tools/build-apk.mjs             # crea l'APK
 ```
@@ -38,6 +44,7 @@ L'app si distribuisce sotto [GPL-3.0](LICENSE), perché include Stockfish.
 - Pezzi cburnett di Colin M.L. Burnett, da [chessground](https://github.com/lichess-org/chessground): GPL-3.0
 - [chess.js](https://github.com/jhlywa/chess.js) 1.4.0: BSD-2-Clause
 - Enigmi: [database di Lichess](https://database.lichess.org/#puzzles), CC0
+- Tavoli, scacchiere, pezzi 3D, cornici e oggetti: modellati per questa app con Blender (script in `arte/`), GPL-3.0
 - Icone: [game-icons.net](https://game-icons.net), CC BY 3.0
 - Font Grenze Gotisch e Alegreya Sans: OFL
 

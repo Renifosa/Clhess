@@ -1,0 +1,7 @@
+// da incollare nella console: gioca a caso tutti i minigiochi
+window._p1=(async()=>{const S=t=>new Promise(r=>setTimeout(r,t)),T=__t,B=()=>T.Board.cur,o={};let b;const nx=()=>{const b=document.querySelector('#act [data-a=next]');b&&b.click();return !!b},fin=()=>!!document.querySelector('.ste.big'),txt=()=>document.querySelector('.fine p')?.textContent;
+window.onerror=m=>{o.err=(o.err||'')+m};window.onunhandledrejection=e=>{o.rej=(o.rej||'')+e.reason};
+T.A.svago('donne');for(let i=0;i<60&&!fin();i++){b=B();nx();const q=Object.entries(b.marks).find(x=>x[1]==='g');if(q&&b.enabled)b.o.onTap(q[0]);await S(2)}o.donne=txt();T.A.close();
+T.A.svago('catena');for(let r=0;r<6000&&!fin();r++){b=B();if(!b.enabled){nx();await S(2);continue}const mv=Object.keys(b.pos).flatMap(s=>b.o.legal(s).map(t=>({from:s,to:t})));if(!mv.length){nx();continue}b.o.onMove(mv[Math.floor(Math.random()*mv.length)]);if(r%40==0)await S(1)}o.catena=fin()?txt():'non finito: '+Object.keys(B().pos).length+' pezzi';T.A.close();
+T.A.svago('bilancia');for(let i=0;i<3;i++){document.querySelector('.piatto').click();await S(1400)}o.bil=document.querySelector('#pt').textContent;T.A.close();
+T.A.svago('matti');await S(50);{b=B();const k=Object.keys(b.pos).filter(s=>b.mine(s)).map(s=>[s,b.o.legal(s)]).find(x=>x[1].length);b.o.onMove({from:k[0],to:k[1][0],promotion:'q'});await S(1500)}o.matti=document.querySelector('.bub').textContent;T.A.close();return JSON.stringify(o)})()

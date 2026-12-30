@@ -22,7 +22,22 @@ public class MainActivity extends Activity {
         if (p.endsWith(".svg")) return "image/svg+xml";
         if (p.endsWith(".wasm")) return "application/wasm";
         if (p.endsWith(".woff2")) return "font/woff2";
+        if (p.endsWith(".webp")) return "image/webp";
+        if (p.endsWith(".jpg")) return "image/jpeg";
+        if (p.endsWith(".mp4")) return "video/mp4";
         return "text/plain";
+    }
+
+    private static final int FOTO = 64;
+    private ValueCallback<Uri[]> attesa;
+
+    /** La foto scelta torna alla pagina, che la ritaglia e la tiene solo sul telefono. */
+    @Override protected void onActivityResult(int cod, int esito, Intent dati) {
+        super.onActivityResult(cod, esito, dati);
+        if (cod != FOTO || attesa == null) return;
+        Uri u = esito == RESULT_OK && dati != null ? dati.getData() : null;
+        attesa.onReceiveValue(u == null ? null : new Uri[]{u});
+        attesa = null;
     }
 
     @Override protected void onCreate(Bundle b) {
@@ -34,10 +49,22 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setAllowFileAccess(false);
-        s.setAllowContentAccess(false);
+        s.setAllowContentAccess(true);
         s.setMediaPlaybackRequiresUserGesture(false);
         s.setTextZoom(100);
         web.addJavascriptInterface(new Bridge(), "Android");
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams par) {
+                if (attesa != null) attesa.onReceiveValue(null);
+                attesa = cb;
+                Intent i = new Intent(Intent.ACTION_GET_CONTENT);
+                i.addCategory(Intent.CATEGORY_OPENABLE);
+                i.setType("image/*");
+                try { startActivityForResult(Intent.createChooser(i, "Scegli una foto"), FOTO); }
+                catch (Exception e) { attesa = null; return false; }
+                return true;
+            }
+        });
         web.setWebViewClient(new WebViewClient() {
             @Override public WebResourceResponse shouldInterceptRequest(WebView v, WebResourceRequest r) {
                 Uri u = r.getUrl();
@@ -47,7 +74,7 @@ public class MainActivity extends Activity {
                 try {
                     InputStream in = getAssets().open("www" + p);
                     String m = mime(p);
-                    boolean bin = m.startsWith("font/") || m.equals("application/wasm");
+                    boolean bin = m.startsWith("font/") || m.startsWith("image/w") || m.startsWith("image/j") || m.startsWith("video/") || m.equals("application/wasm");
                     Map<String, String> h = new HashMap<>();
                     h.put("Cache-Control", "no-cache");
                     return new WebResourceResponse(m, bin ? null : "utf-8", 200, "OK", h, in);
