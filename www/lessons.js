@@ -234,7 +234,7 @@ export const REGIONS=[
   say('Un pezzo di linea agisce anche **attraverso** un altro pezzo. Una Torre dietro la Donna nemica, o due pezzi in batteria, difendono e attaccano da lontano.','3r2k1/5ppp/8/8/3q4/8/3R1PPP/3R2K1 w - - 0 1','d1d8 d2d4'),
   drill('xRayAttack',7)]},
  {id:'difesa',n:'Difendersi quando si sta male',i:'bordered-shield',k:'dif',s:[
-  say('I forti giocatori salvano posizioni brutte. Regole: **cambia i pezzi** (non i pedoni) se sei attaccato, **attiva il Re** in finale, cerca **fortezze** e **scacchi perpetui**, e poni un problema a ogni mossa.','8/8/8/8/8/8/8/8 w - - 0 1'),
+  say('I forti giocatori salvano posizioni brutte. Regole: **cambia i pezzi** se sei attaccato, e i pedoni se hai meno materiale, **attiva il Re** in finale, cerca **fortezze** e **scacchi perpetui**, e poni un problema a ogni mossa.','8/8/8/8/8/8/8/8 w - - 0 1'),
   quiz('Il Bianco ha Alfiere e pedone h. L\'Alfiere non controlla h8. Chi vince?',['È patta','Vince il Bianco','Vince il Nero'],'«Alfiere sbagliato»: il Re nero resta nell\'angolo e non si può scacciare. Mezzo punto salvato!','7k/8/6KP/8/8/3B4/8/8 b - - 0 1'),
   drill('defensiveMove',7)]},
  {id:'opera',n:'Partita: l\'Opera',i:'theater-curtains',k:'str',s:[
@@ -244,7 +244,7 @@ export const REGIONS=[
 {id:'r7',name:'Sala dei Maestri',sub:'Oltre i 2200',elo:[2200,3000],band:[2150,3000],icon:'throne-king',boss:'imperatore',L:[
  {id:'triangolo',n:'La triangolazione',i:'triangle-target',k:'fin',s:[
   say('A volte vuoi la stessa posizione, ma con la mossa all\'avversario. Il tuo Re fa un **triangolo** in tre mosse mentre l\'altro può solo farne due.','8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1','c5d5 d5d4:b d4c4:b c4d5:b'),
-  go('Perdi un tempo e vinci.','8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1','Kd5 Kc8 Kd4 Kd8 Kc4 Kc8 Kd5','Kd5, poi indietro in quarta traversa, e di nuovo in d5.','Stessa posizione, ma ora tocca al Nero.',{eq:1}),
+  go('Perdi un tempo e vinci.','8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1','Kd5 Kc8 Kd4 Kd8 Kc4 Kc8 Kd5','Rd5, poi indietro in quarta traversa, e di nuovo in d5.','Stessa posizione, ma ora tocca al Nero.',{eq:1}),
   play('Concludi: promuovi.','2k5/8/p1P5/P2K4/8/8/8/8 b - - 0 1','promote',30),
   drill('pawnEndgame',5)]},
  {id:'fortezza',n:'Le fortezze',i:'stone-tower',k:'dif',s:[

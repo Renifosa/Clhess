@@ -1,0 +1,602 @@
+// app.js
+Memoria piena: progressi non salvati|Storage full: progress not saved|Memoria llena: progreso no guardado
+Pedone|Pawn|Peón
+Scudiero|Squire|Escudero
+Cavaliere|Knight|Caballero
+Alfiere|Bishop|Alfil
+Castellano|Castellan|Alcaide
+Stratega|Strategist|Estratega
+Candidato Maestro|Candidate Master|Candidato a Maestro
+Maestro|Master|Maestro
+Maestro Internazionale|International Master|Maestro Internacional
+Grande Maestro|Grandmaster|Gran Maestro
+Tattica|Tactics|Táctica
+Calcolo|Calculation|Cálculo
+Finali|Endgames|Finales
+Aperture|Openings|Aperturas
+Strategia|Strategy|Estrategia
+Difesa|Defense|Defensa
+Livello|Level|Nivel
+Il forziere del Regno si apre per te.|The Kingdom’s chest opens for you.|El cofre del Reino se abre para ti.
+Impresa di|Achievement:|Logro de
+Missioni compiute|Quests completed|Misiones cumplidas
+Lezione, enigmi e partita: tutte e tre oggi.|Lesson, puzzles and game: all three today.|Lección, problemas y partida: las tres hoy.
+Prendi la ricompensa|Take the reward|Recoger la recompensa
+su|of|de
+Il tuo personaggio|Your character|Tu personaje
+Viaggio|Journey|Viaje
+Enigmi|Puzzles|Problemas
+Svago|Tavern|Taberna
+Partita|Game|Partida
+Eroe|Hero|Héroe
+Italiano|Italiano|Italiano
+English|English|English
+Español|Español|Español
+Sono Rocco, la Torre che ti farà da guida: dal primo passo di un pedone fino alla Sala dei Maestri.|I’m Rocco, the rook who will be your guide: from a pawn’s first step to the Hall of Masters.|Soy Rocco, la torre que te hará de guía: desde el primer paso de un peón hasta la Sala de los Maestros.
+Da dove parti?|Where do you start from?|¿Desde dónde empiezas?
+Non so ancora le regole|I don’t know the rules yet|Aún no sé las reglas
+Conosco le regole, ma perdo spesso|I know the rules, but I often lose|Conozco las reglas, pero pierdo a menudo
+Gioco online ogni tanto|I play online now and then|Juego en línea de vez en cuando
+Conosco tattiche e aperture|I know tactics and openings|Conozco tácticas y aperturas
+Gioco in un circolo|I play in a club|Juego en un club
+È solo un punto di partenza: le prime 30 partite valutate correggono in fretta il tuo Elo.|It’s only a starting point: the first 30 rated games quickly correct your Elo.|Es solo un punto de partida: las primeras 30 partidas puntuadas corrigen rápido tu Elo.
+Prossima lezione|Next lesson|Siguiente lección
+Hai finito tutte le lezioni. Ora contano partite, analisi ed enigmi.|You’ve finished all the lessons. Now it’s games, analysis and puzzles that count.|Has terminado todas las lecciones. Ahora cuentan partidas, análisis y problemas.
+Missioni di oggi|Today’s quests|Misiones de hoy
+Forziere aperto|Chest open|Cofre abierto
+Forziere di oggi: completa le tre missioni|Today’s chest: complete the three quests|Cofre de hoy: completa las tres misiones
+Lezione|Lesson|Lección
+Quaderno degli errori|Mistake notebook|Cuaderno de errores
+posizione pronta|position ready|posición lista
+posizioni pronte|positions ready|posiciones listas
+da ripassare|to review|para repasar
+Guardiano:|Guardian:|Guardián:
+Sconfitto|Defeated|Derrotado
+Battilo in una partita valutata per aprire la regione seguente|Win a rated game against this rival to open the next region|Gánale una partida puntuada para abrir la región siguiente
+Enigma al tuo livello|Puzzle at your level|Problema a tu nivel
+Difficoltà attorno a|Difficulty around|Dificultad en torno a
+Assalto|Assault|Asalto
+3 min · record|3 min · best|3 min · récord
+Quaderno|Notebook|Cuaderno
+da rivedere|to review|por revisar
+Allena un tema|Train a theme|Entrena un tema
+enigmi da partite reali, tutti offline. Rating enigmi:|puzzles from real games, all offline. Puzzle rating:|problemas de partidas reales, todos sin conexión. Puntuación de problemas:
+(separato dall'Elo).|(separate from Elo).|(aparte del Elo).
+Partita in corso|Game in progress|Partida en curso
+Riprendi contro|Resume against|Continúa contra
+Scegli l'avversario|Choose your opponent|Elige rival
+Consigliato per te:|Recommended for you:|Recomendado para ti:
+. La loro forza è una stima.|. Their strength is an estimate.|. Su fuerza es una estimación.
+· sconfitto|· defeated|· derrotado
+alla tua altezza|a match for you|a tu altura
+La taverna|The tavern|La taberna
+Giochi brevi per svagarsi: ognuno allena una cosa sola. Fino a tre stelle e monete ogni volta.|Short games to unwind: each one trains a single thing. Up to three stars, and coins every time.|Juegos breves para despejarse: cada uno entrena una sola cosa. Hasta tres estrellas, y monedas cada vez.
+Riprova|Try again|Inténtalo otra vez
+Nuovo record!|New record!|¡Nuevo récord!
+Ancora una|One more|Otra más
+Torna alla taverna|Back to the tavern|Volver a la taberna
+Il grafico appare dopo la prima partita valutata.|The chart appears after your first rated game.|El gráfico aparece tras la primera partida puntuada.
+Andamento Elo|Elo over time|Evolución del Elo
+In uso|In use|En uso
+Tuo|Yours|Tuyo
+o batti|or beat|o gana a
+Batti|Beat|Gana a
+Cambia foto|Change photo|Cambiar foto
+Il tuo nome|Your name|Tu nombre
+· Livello|· Level|· Nivel
+Metti la tua foto|Add your photo|Pon tu foto
+Togli|Remove|Quitar
+Bottega|Shop|Tienda
+Bacheca delle imprese|Achievement case|Vitrina de logros
+Completa|Complete|Completo
+Avversari battuti|Opponents beaten|Rivales vencidos
+Il primo Elo esce dopo 5 partite valutate con almeno mezzo punto, come da regolamento. Ne hai giocate|Your first Elo comes after 5 rated games with at least half a point, as the regulations say. Played so far:|El primer Elo sale tras 5 partidas puntuadas con al menos medio punto, según el reglamento. Llevas
+Scheda di calcolo FIDE|FIDE calculation sheet|Hoja de cálculo FIDE
+Calcolatore per tornei veri|Calculator for real tournaments|Calculadora para torneos reales
+Abilità|Skills|Habilidades
+Ultime partite|Latest games|Últimas partidas
+Vittoria|Win|Victoria
+Sconfitta|Loss|Derrota
+Patta|Draw|Tablas
+contro|against|contra
+Valutata|Rated|Puntuada
+Allenamento|Training|Entrenamiento
+· tocca per analizzare|· tap to analyze|· toca para analizar
+Ancora nessuna.|None yet.|Todavía ninguna.
+Impostazioni|Settings|Ajustes
+Lingua|Language|Idioma
+Suoni:|Sounds:|Sonidos:
+Copia backup|Copy backup|Copiar respaldo
+Ripristina|Restore|Restaurar
+Crediti e licenze|Credits and licenses|Créditos y licencias
+Partite e punti|Games and points|Partidas y puntos
+Ra: media avversari più due da 1800|Ra: opponents’ average plus two at 1800|Ra: media de rivales más dos de 1800
+p: con le due patte virtuali|p: with the two virtual draws|p: con las dos tablas virtuales
+dp (tabella 8.1.1)|dp (table 8.1.1)|dp (tabla 8.1.1)
+Ru = Ra + dp|Ru = Ra + dp|Ru = Ra + dp
+Avversario|Opponent|Rival
+PD|PD|PD
+Punti|Points|Puntos
+vale|counts as|cuenta
+Punteggio di partenza|Starting rating|Puntuación inicial
+Somma ΔR|Sum of ΔR|Suma ΔR
+(ridotto da|(reduced from|(reducido de
+: K × partite max 700)|: K × games, max 700)|: K × partidas, máx. 700)
+Somma × K|Sum × K|Suma × K
+Arrotondata|Rounded|Redondeada
+Nuovo punteggio|New rating|Nueva puntuación
+Scheda Elo|Elo sheet|Hoja Elo
+Lista attuale|Current list|Lista actual
+Provvisorio|Provisional|Provisional
+Come nelle liste FIDE, il punteggio si aggiorna una volta al mese. La prossima lista esce il|As in the FIDE lists, the rating is updated once a month. The next list comes out on|Como en las listas FIDE, la puntuación se actualiza una vez al mes. La próxima lista sale el
+. Il provvisorio mostra quale sarebbe oggi.|. The provisional figure shows what it would be today.|. La provisional muestra cuál sería hoy.
+La FIDE pubblica punteggi solo da 1400 in su: con questo valore saresti «non classificato». Qui la stessa formula continua anche sotto, per farti vedere i progressi.|FIDE only publishes ratings from 1400 up: with this figure you would be “unrated”. Here the same formula also continues below that, to show you your progress.|La FIDE publica puntuaciones solo desde 1400: con este valor estarías «sin clasificar». Aquí la misma fórmula sigue también por debajo, para que veas tu progreso.
+partite valutate su 5.|rated games out of 5.|partidas puntuadas de 5.
+Punti:|Points:|Puntos:
+Cinque sconfitte su cinque non contano e si ricomincia (art. 8.2.1).|Five losses out of five don’t count and you start over (art. 8.2.1).|Cinco derrotas de cinco no cuentan y se vuelve a empezar (art. 8.2.1).
+Nessuna partita valutata questo mese.|No rated games this month.|Ninguna partida puntuada este mes.
+Anno di nascita, facoltativo: chi ha fino a 18 anni usa K 40 sotto 2300|Year of birth, optional: players up to 18 use K 40 below 2300|Año de nacimiento, opcional: hasta los 18 años se usa K 40 por debajo de 2300
+es. 1995|e.g. 1995|p. ej. 1995
+Copia la scheda|Copy the sheet|Copiar la hoja
+Metodo: regolamento FIDE B.02, articoli 7.1.4, 8.1, 8.2 e 8.3, in vigore dal 1/3/2024 e aggiornato al 1/10/2025. Le operazioni sono le stesse. Per un Elo certificato servono però partite in tornei omologati contro persone con punteggio FIDE: qui la forza degli avversari è stimata.|Method: FIDE regulations B.02, articles 7.1.4, 8.1, 8.2 and 8.3, in force since 1 March 2024 and updated to 1 October 2025. The calculations are the same. A certified Elo, however, needs games in registered tournaments against people with a FIDE rating: here the opponents’ strength is estimated.|Método: reglamento FIDE B.02, artículos 7.1.4, 8.1, 8.2 y 8.3, en vigor desde el 1/3/2024 y actualizado al 1/10/2025. Las operaciones son las mismas. Para un Elo certificado hacen falta, sin embargo, partidas en torneos homologados contra personas con puntuación FIDE: aquí la fuerza de los rivales es estimada.
+Chiudi|Close|Cerrar
+Salvato|Saved|Guardado
+Scheda Elo, metodo FIDE B.02|Elo sheet, FIDE method B.02|Hoja Elo, método FIDE B.02
+Primo punteggio|First rating|Primera puntuación
+dp|dp|dp
+Data\tAvversario\tElo\tD\tPD\tPunti\tDeltaR|Date\tOpponent\tElo\tD\tPD\tPoints\tDeltaR|Fecha\tRival\tElo\tD\tPD\tPuntos\tDeltaR
+Partenza|Start|Inicio
+Somma|Sum|Suma
+Variazione|Change|Variación
+Nuovo|New|Nueva
+Avanti|Next|Siguiente
+Ora con posizioni di partite vere. Tema: **|Now with positions from real games. Theme: **|Ahora con posiciones de partidas reales. Tema: **
+% al primo tentativo|% on the first try|% al primer intento
+Ottimo lavoro. L'idea è tua: ora cercala nelle partite.|Great work. The idea is yours: now look for it in your games.|Muy buen trabajo. La idea es tuya: ahora búscala en las partidas.
+Fatta. Gli errori sono finiti nel quaderno: li rivedremo insieme, un po' alla volta.|Done. The mistakes have gone into the notebook: we’ll go over them together, a few at a time.|Hecho. Los errores han ido al cuaderno: los repasaremos juntos, poco a poco.
+Torna alla mappa|Back to the map|Volver al mapa
+Non proprio.|Not quite.|No exactamente.
+Fatto in|Done in|Hecho en
+mosse!|moves!|jugadas!
+Fammi guardare...|Let me look...|Déjame mirar...
+Buona mossa, ma cerca l'idea della lezione.|Good move, but look for the idea of the lesson.|Buena jugada, pero busca la idea de la lección.
+Mossa possibile, ma qui stiamo studiando una linea precisa.|A possible move, but here we’re studying one precise line.|Jugada posible, pero aquí estudiamos una línea precisa.
+Suggerimento:|Hint:|Pista:
+Non è questa. Riprova: che cosa risponderebbe l'avversario?|Not this one. Try again: what would your opponent reply?|No es esta. Prueba otra vez: ¿qué respondería el rival?
+Anche questa funziona!|This one works too!|¡Esta también funciona!
+Bene! E adesso?|Good! And now?|¡Bien! ¿Y ahora?
+Suggerimento|Hint|Pista
+Scacco matto!|Checkmate!|¡Jaque mate!
+Promozione riuscita!|Pawn promoted!|¡Peón coronado!
+Riproviamo dall'inizio.|Let’s try again from the start.|Probemos otra vez desde el principio.
+In|In|En
+mosse.|moves.|jugadas.
+Stallo! Il Re non aveva più mosse: è patta.|Stalemate! No legal moves were left: it’s a draw.|¡Ahogado! No quedaban jugadas legales: son tablas.
+È patta: materiale insufficiente o ripetizione.|It’s a draw: insufficient material or repetition.|Son tablas: material insuficiente o repetición.
+Troppe mosse.|Too many moves.|Demasiadas jugadas.
+Mossa|Move|Jugada
+di|of|de
+È patta.|It’s a draw.|Son tablas.
+Prova|Try|Prueba
+Nella partita fu giocata|In the game the move was|En la partida se jugó
+. Giocala.|. Play it.|. Juégala.
+Una mossa possibile, ma in partita accadde altro. Pensa più in grande!|A possible move, but something else happened in the game. Think bigger!|Una jugada posible, pero en la partida pasó otra cosa. ¡Piensa a lo grande!
+Continua|Continue|Continuar
+. Tocca a te: che cosa giocò il|. Your turn: what was played by|. Te toca: ¿qué jugaron las
+Bianco|White|Blancas
+Nero|Black|Negras
+Guarda le prime mosse...|Watch the first moves...|Mira las primeras jugadas...
+Ecco la soluzione.|Here’s the solution.|Esta es la solución.
+Esatto!|Exactly!|¡Exacto!
+Temi: **|Themes: **|Temas: **
+Difficoltà|Difficulty|Dificultad
+Giusto. Continua...|Right. Keep going...|Correcto. Sigue...
+Non è questa.|Not this one.|No es esta.
+Soluzione|Solution|Solución
+Muove il **|To move: **|Juegan **
+**. Trova la mossa migliore.|**. Find the best move.|**. Encuentra la mejor jugada.
+Guarda questo pezzo.|Look at this piece.|Mira esta pieza.
+Rating enigmi|Puzzle rating|Puntuación de problemas
+Con il suggerimento il rating non cambia.|With a hint the rating doesn’t change.|Con la pista la puntuación no cambia.
+Prossimo enigma|Next puzzle|Siguiente problema
+risolti|solved|resueltos
+Record:|Best:|Récord:
+Ancora|Again|Otra vez
+Basta così|That’s enough|Ya basta
+risolti · errori|solved · mistakes|resueltos · errores
+Niente da ripassare: gli errori tornano dopo 1, 3, 7 e 21 giorni|Nothing to review: mistakes come back after 1, 3, 7 and 21 days|Nada que repasar: los errores vuelven tras 1, 3, 7 y 21 días
+Prossima|Next|Siguiente
+Ripasso finito|Review finished|Repaso terminado
+Dal tuo quaderno: l'avevi sbagliata. Riprova.|From your notebook: you got this one wrong. Try again.|De tu cuaderno: esta la fallaste. Prueba otra vez.
+Da una tua partita. Avevi giocato|From one of your games. You had played|De una partida tuya. Habías jugado
+. Trova di meglio.|. Find something better.|. Encuentra algo mejor.
+Guarda il pezzo evidenziato.|Look at the highlighted piece.|Mira la pieza resaltada.
+La migliore era|The best was|La mejor era
+migliora la tua posizione|improves your position|mejora tu posición
+La partita in corso verrà abbandonata|The game in progress will be resigned|La partida en curso se abandonará
+e contata come sconfitta.|and counted as a loss.|y contará como derrota.
+A caso|Random|Al azar
+Allenamento con Rocco|Training with Rocco|Entrenamiento con Rocco
+Ti avviso prima delle sviste, puoi chiedere aiuto e tornare indietro. Non cambia l'Elo.|I warn you before blunders, you can ask for help and take moves back. Your Elo doesn’t change.|Te aviso antes de los descuidos, puedes pedir ayuda y volver atrás. No cambia el Elo.
+Partita valutata|Rated game|Partida puntuada
+Senza aiuti.|No help.|Sin ayudas.
+di 5 per il primo Elo.|of 5 for your first Elo.|de 5 para el primer Elo.
+Se vinci|If you win|Si ganas
+, se perdi|, if you lose|, si pierdes
+sul punteggio provvisorio.|on the provisional rating.|en la puntuación provisional.
+Esci|Exit|Salir
+Tu|You|Tú
+Aiuto|Help|Ayuda
+Indietro|Back|Atrás
+Gira|Flip|Girar
+Abbandona|Resign|Abandonar
+Scacco matto.|Checkmate.|Jaque mate.
+Tripla ripetizione.|Threefold repetition.|Triple repetición.
+Materiale insufficiente.|Insufficient material.|Material insuficiente.
+Regola delle 50 mosse.|Fifty-move rule.|Regla de las 50 jugadas.
+**Aspetta.**|**Wait.**|**Espera.**
+Vuoi ripensarci?|Want to think again?|¿Quieres pensarlo otra vez?
+Tengo la mossa|Keep my move|Mantengo la jugada
+Prenditi il tuo tempo. Controlla scacchi, catture e minacce.|Take your time. Look at checks, captures and threats.|Tómate tu tiempo. Mira jaques, capturas y amenazas.
+Ottima:|Excellent:|Excelente:
+la mossa migliore|the best move|la mejor jugada
+Buona mossa|Good move|Buena jugada
+Si può fare. Forse meglio|That’s playable. Maybe better|Se puede jugar. Quizá mejor
+gioca|plays|juega
+Risultato|Result|Resultado
+di 5 per il tuo primo Elo.|of 5 for your first Elo.|de 5 para tu primer Elo.
+Ecco il tuo primo Elo:|Here’s your first Elo:|Este es tu primer Elo:
+Differenza D con|Difference D with|Diferencia D con
+Punteggio atteso PD (tabella 8.1.2)|Expected score PD (table 8.1.2)|Puntuación esperada PD (tabla 8.1.2)
+ΔR = ottenuto − atteso|ΔR = scored − expected|ΔR = obtenido − esperado
+Somma ΔR del mese × K|Month’s sum of ΔR × K|Suma ΔR del mes × K
+Tutti i calcoli|All the calculations|Todos los cálculos
+Allenamento: l'Elo resta uguale.|Training: your Elo stays the same.|Entrenamiento: el Elo no cambia.
+Analizza con Rocco|Analyze with Rocco|Analizar con Rocco
+Rivincita|Rematch|Revancha
+Fammi pensare...|Let me think...|Déjame pensar...
+Io giocherei **|I would play **|Yo jugaría **
+migliora la posizione dei pezzi|improves the position of the pieces|mejora la posición de las piezas
+Guarda questo pezzo. Tocca di nuovo **Aiuto** per vedere la mossa.|Look at this piece. Tap **Help** again to see the move.|Mira esta pieza. Toca otra vez **Ayuda** para ver la jugada.
+Torniamo indietro di una mossa.|Let’s go back one move.|Volvemos una jugada atrás.
+Abbandoni la partita?|Resign the game?|¿Abandonas la partida?
+Conterà come sconfitta.|It will count as a loss.|Contará como derrota.
+È un allenamento: l'Elo non cambia.|It’s a training game: your Elo doesn’t change.|Es un entrenamiento: el Elo no cambia.
+Continua a giocare|Keep playing|Seguir jugando
+Hai abbandonato.|You resigned.|Has abandonado.
+Partita valutata: io guardo in silenzio. In bocca al lupo!|Rated game: I’ll watch in silence. Good luck!|Partida puntuada: miro en silencio. ¡Mucha suerte!
+Giochiamo insieme. Prima di muovere: **che cosa minaccia?**|Let’s play together. Before you move: **what’s the threat?**|Juguemos juntos. Antes de mover: **¿qué amenaza?**
+Partita troppo breve da analizzare|Game too short to analyze|Partida demasiado corta para analizar
+Riguardo la partita mossa per mossa...|Going back over the game move by move...|Repaso la partida jugada a jugada...
+Precisione|Accuracy|Precisión
+% · avversario|% · opponent|% · rival
+Vantaggio del Bianco|White’s advantage|Ventaja de las blancas
+Tocca **errori** per vedere solo i momenti chiave: li ho messi nel quaderno.|Tap **mistakes** to see only the key moments: I’ve put them in the notebook.|Toca **errores** para ver solo los momentos clave: los he puesto en el cuaderno.
+Nessun errore importante: complimenti!|No serious mistakes: congratulations!|Ningún error importante: ¡enhorabuena!
+Meglio **|Better **|Mejor **
+. Linea:|. Line:|. Línea:
+La mossa|The move|La jugada
+Nessun errore da mostrare|No mistakes to show|Ningún error que mostrar
+Calcolatore FIDE|FIDE calculator|Calculadora FIDE
+Per chi gioca tornei omologati. Tabella 8.1.2 e regola dei 400 punti del regolamento FIDE B.02.|For those who play registered tournaments. Table 8.1.2 and the 400-point rule of FIDE regulations B.02.|Para quien juega torneos homologados. Tabla 8.1.2 y regla de los 400 puntos del reglamento FIDE B.02.
+Il tuo Elo|Your Elo|Tu Elo
+Avversari e risultati, uno per riga (1, 0 oppure 0,5)|Opponents and results, one per line (1, 0 or 0.5)|Rivales y resultados, uno por línea (1, 0 o 0,5)
+K 40: meno di 30 partite, o under 18 sotto 2300. K 20: sotto 2400. K 10: dopo aver raggiunto 2400.|K 40: fewer than 30 games, or under 18 and below 2300. K 20: below 2400. K 10: once you have reached 2400.|K 40: menos de 30 partidas, o menores de 18 por debajo de 2300. K 20: por debajo de 2400. K 10: tras haber alcanzado 2400.
+punti|points|puntos
+partite: ottenuto|games: scored|partidas: obtenido
+, atteso|, expected|, esperado
+. Nuovo Elo:|. New Elo:|. Nuevo Elo:
+Inserisci un Elo da 1400 in su e almeno una partita.|Enter an Elo of 1400 or more and at least one game.|Introduce un Elo de 1400 o más y al menos una partida.
+Stockfish 19|Stockfish 19|Stockfish 19
+e Stockfish.js: GPL-3.0. Codice: github.com/nmrugg/stockfish.js. Testo della licenza nell'app, file sf/COPYING.txt.|and Stockfish.js: GPL-3.0. Code: github.com/nmrugg/stockfish.js. License text inside the app, file sf/COPYING.txt.|y Stockfish.js: GPL-3.0. Código: github.com/nmrugg/stockfish.js. Texto de la licencia en la app, archivo sf/COPYING.txt.
+: database di Lichess.org, CC0.|: Lichess.org database, CC0.|: base de datos de Lichess.org, CC0.
+: BSD-2-Clause.|: BSD-2-Clause.|: BSD-2-Clause.
+Pezzi disegnati|Drawn pieces|Piezas dibujadas
+cburnett di Colin M.L. Burnett, dal progetto chessground: GPL-3.0.|cburnett by Colin M.L. Burnett, from the chessground project: GPL-3.0.|cburnett de Colin M.L. Burnett, del proyecto chessground: GPL-3.0.
+Tavolo, pezzi e oggetti 3D|Table, pieces and 3D objects|Mesa, piezas y objetos 3D
+: creati per questa app con Blender.|: made for this app with Blender.|: creados para esta app con Blender.
+Icone|Icons|Iconos
+: game-icons.net, CC BY 3.0 (Lorc, Delapouite e altri).|: game-icons.net, CC BY 3.0 (Lorc, Delapouite and others).|: game-icons.net, CC BY 3.0 (Lorc, Delapouite y otros).
+Font|Fonts|Tipografías
+: Grenze Gotisch e Alegreya Sans, OFL.|: Grenze Gotisch and Alegreya Sans, OFL.|: Grenze Gotisch y Alegreya Sans, OFL.
+Regno 64 è un progetto personale e, usando Stockfish, si distribuisce sotto GPL-3.0. Nessun legame con chess.com, Lichess o FIDE.|Regno 64 is a personal project and, since it uses Stockfish, it is distributed under GPL-3.0. No connection with chess.com, Lichess or FIDE.|Regno 64 es un proyecto personal y, al usar Stockfish, se distribuye bajo GPL-3.0. Sin relación con chess.com, Lichess ni FIDE.
+Completa il 70% della regione prima, o batti il suo guardiano|Complete 70% of the previous region, or beat its guardian|Completa el 70% de la región anterior, o vence a su guardián
+Si vince battendo|Win it by beating|Se gana venciendo a
+in partita valutata|in a rated game|en partida puntuada
+Ti mancano|You need|Te faltan
+_monete|_more coins|_monedas
+: ora è tuo|: now it’s yours|: ya es tuyo
+Non riesco ad aprire questa immagine|I can’t open this image|No consigo abrir esta imagen
+Eccoti nel Regno!|Welcome to the Kingdom!|¡Ya estás en el Reino!
+Come ti chiami?|What’s your name?|¿Cómo te llamas?
+Finora:|So far:|Hasta ahora:
+Scheda copiata|Sheet copied|Hoja copiada
+Backup|Backup|Respaldo
+Copia questo testo e conservalo. Ti serve se cambi telefono.|Copy this text and keep it. You’ll need it if you change phone.|Copia este texto y guárdalo. Te hará falta si cambias de teléfono.
+Copia|Copy|Copiar
+Copiato|Copied|Copiado
+Incolla il backup. Sostituisce i progressi attuali.|Paste the backup. It replaces your current progress.|Pega el respaldo. Sustituye el progreso actual.
+Annulla|Cancel|Cancelar
+Progressi ripristinati|Progress restored|Progreso restaurado
+Testo non valido|Invalid text|Texto no válido
+Le tue imprese passate ti aspettano nella bacheca|Your past achievements are waiting in the case|Tus logros pasados te esperan en la vitrina
+Il motore di gioco non si avvia su questo dispositivo|The chess engine doesn’t start on this device|El motor de juego no arranca en este dispositivo
+// eroe.js
+Quercia|Oak|Roble
+Ferro battuto|Wrought iron|Hierro forjado
+Bronzo|Bronze|Bronce
+Argento|Silver|Plata
+Pietra del Torrione|Bastion’s stone|Piedra del Torreón
+Alloro|Laurel|Laurel
+Oro e rubini|Gold and rubies|Oro y rubíes
+Scaglie di drago|Dragon scales|Escamas de dragón
+Niente|Nothing|Nada
+Occhiali da studioso|Scholar’s glasses|Gafas de erudito
+Monocolo|Monocle|Monóculo
+Berretto da giullare|Jester’s cap|Gorro de bufón
+Corona di ferro|Iron crown|Corona de hierro
+Elmo da cavaliere|Knight’s helm|Yelmo de caballero
+Corona d'alloro|Laurel wreath|Corona de laurel
+Cappello da mago|Wizard’s hat|Sombrero de mago
+Corona reale|Royal crown|Corona real
+Avorio e robbia|Ivory and madder|Marfil y granza
+Disegnati, da manuale|Drawn, book style|Dibujadas, de manual
+Bosso e noce|Boxwood and walnut|Boj y nogal
+Marmo di corte|Court marble|Mármol de corte
+Oro e ferro|Gold and iron|Oro y hierro
+Giada e ametista|Jade and amethyst|Jade y amatista
+Quercia e noce|Oak and walnut|Roble y nogal
+Pergamena e cuoio|Parchment and leather|Pergamino y cuero
+Marmo e serpentino|Marble and serpentine|Mármol y serpentina
+Notte d'argento|Silver night|Noche de plata
+Taverna|Tavern|Taberna
+Sala del castello|Castle hall|Sala del castillo
+Velluto reale|Royal velvet|Terciopelo real
+Ardesia|Slate|Pizarra
+Robbia|Madder|Granza
+Bosco|Forest|Bosque
+Ocra|Ochre|Ocre
+Porpora|Purple|Púrpura
+Notte|Night|Noche
+Cornici|Frames|Marcos
+Copricapi|Headgear|Tocados
+Sfondi|Backgrounds|Fondos
+Pezzi|Pieces|Piezas
+Scacchiere|Boards|Tableros
+Tavoli|Tables|Mesas
+Studente del Regno|Student of the Kingdom|Estudiante del Reino
+lezioni completate|lessons completed|lecciones completadas
+Cacciatore di enigmi|Puzzle hunter|Cazador de problemas
+enigmi risolti|puzzles solved|problemas resueltos
+Mente lucida|Clear mind|Mente lúcida
+enigmi di fila senza errori|puzzles in a row without mistakes|problemas seguidos sin errores
+Vincitore|Winner|Vencedor
+partite vinte|games won|partidas ganadas
+Ammazzagiganti|Giant slayer|Matagigantes
+avversari diversi battuti in partita valutata|different opponents beaten in rated games|rivales distintos vencidos en partida puntuada
+Gioco pulito|Clean play|Juego limpio
+vittorie senza aiuti né ripensamenti|wins without help or takebacks|victorias sin ayudas ni rectificaciones
+Assalto alle mura|Storming the walls|Asalto a las murallas
+enigmi risolti in un Assalto|puzzles solved in one Assault|problemas resueltos en un Asalto
+Re della taverna|King of the tavern|Rey de la taberna
+stelle nei minigiochi|stars in the minigames|estrellas en los minijuegos
+Passo dopo passo|Step by step|Paso a paso
+giorni di gioco, anche non di fila|days played, not necessarily in a row|días de juego, aunque no sean seguidos
+Uomo di parola|True to your word|Palabra cumplida
+Parola mantenuta|True to your word|Palabra cumplida
+giornate con le tre missioni compiute|days with all three quests completed|días con las tres misiones cumplidas
+Impara dagli errori|Learning from mistakes|Aprender de los errores
+errori ripassati dal quaderno|mistakes reviewed from the notebook|errores repasados del cuaderno
+Analista|Analyst|Analista
+partite analizzate con Rocco|games analyzed with Rocco|partidas analizadas con Rocco
+Ascesa|Ascent|Ascenso
+Elo massimo raggiunto|highest Elo reached|Elo máximo alcanzado
+Tesoriere|Treasurer|Tesorero
+monete guadagnate in tutto|coins earned in all|monedas ganadas en total
+monete|coins|monedas
+Oro|Gold|Oro
+Inquadra il viso|Frame your face|Encuadra la cara
+Trascina per spostare. Riempi il cerchio con la faccia: così i copricapi cadono al posto giusto.|Drag to move. Fill the circle with your face: that way the headgear sits in the right place.|Arrastra para mover. Llena el círculo con la cara: así los tocados caen en su sitio.
+Ingrandimento|Zoom|Ampliación
+Usa questa foto|Use this photo|Usar esta foto
+// coach.js
+il pedone|the pawn|el peón
+il Cavallo|the knight|el caballo
+l'Alfiere|the bishop|el alfil
+la Torre|the rook|la torre
+la Donna|the queen|la dama
+il Re|the king|el rey
+Migliore|Best|La mejor
+Ottima|Excellent|Excelente
+Buona|Good|Buena
+Discreta|Fair|Aceptable
+Imprecisione|Inaccuracy|Imprecisión
+Errore|Mistake|Error
+Svista grave|Blunder|Error grave
+dà scacco matto|gives checkmate|da jaque mate
+promuove il pedone|promotes the pawn|corona el peón
+cattura|captures|captura
+in|on|en
+senza dare nulla in cambio|and gives nothing in return|sin dar nada a cambio
+con un pezzo che vale meno|with a less valuable piece|con una pieza que vale menos
+attacca insieme|attacks both|ataca a la vez
+dà scacco|gives check|da jaque
+minaccia|threatens|amenaza
+mette il Re al sicuro|brings the king to safety|pone el rey a salvo
+, che era sotto attacco|, which was under attack|, que estaba bajo ataque
+sviluppa un pezzo|develops a piece|desarrolla una pieza
+occupa il centro|takes the center|ocupa el centro
+Così subisci matto subito:|This allows mate at once:|Así recibes mate enseguida:
+Così l'avversario ha un matto forzato in|This gives your opponent a forced mate in|Así el rival tiene mate forzado en
+Dopo|After|Tras
+l'avversario|your opponent|el rival
+migliora nettamente la sua posizione|clearly improves the position|mejora claramente su posición
+Avevi un matto in|You had a mate in|Tenías mate en
+Matto in 1|Mate in 1|Mate en 1
+Guarda tutti gli scacchi possibili.|Look at every possible check.|Mira todos los jaques posibles.
+Matto in 2|Mate in 2|Mate en 2
+Prima gli scacchi, poi le mosse che tolgono case al Re.|First the checks, then the moves that take squares from the king.|Primero los jaques, luego las jugadas que quitan casillas al rey.
+Matto in 3|Mate in 3|Mate en 3
+Segui solo risposte forzate.|Follow only forced replies.|Sigue solo respuestas forzadas.
+Pezzo in presa|Hanging piece|Pieza indefensa
+Qualcosa è indifeso.|Something is undefended.|Algo está indefenso.
+Forchetta|Fork|Horquilla
+Cerca una mossa che attacca due pezzi.|Look for a move that attacks two pieces.|Busca una jugada que ataque dos piezas.
+Inchiodatura|Pin|Clavada
+Un pezzo non può muoversi: approfittane.|A piece can’t move: take advantage.|Una pieza no puede moverse: aprovéchalo.
+Infilata|Skewer|Enfilada
+Davanti il pezzo prezioso, dietro il premio.|The precious piece in front, the prize behind.|Delante la pieza valiosa, detrás el premio.
+Attacco di scoperta|Discovered attack|Ataque a la descubierta
+Quale pezzo ne nasconde un altro?|Which piece hides another?|¿Qué pieza esconde a otra?
+Scacco doppio|Double check|Jaque doble
+Due scacchi insieme obbligano il Re a muoversi.|Two checks together force the king to move.|Dos jaques a la vez obligan al rey a moverse.
+Matto del corridoio|Back-rank mate|Mate del pasillo
+Il Re è murato dai suoi pedoni.|The king is walled in by his pawns.|El rey está emparedado por sus peones.
+Matto affogato|Smothered mate|Mate de la coz
+Il Cavallo dà matto a un Re soffocato.|The knight mates a suffocated king.|El caballo da mate a un rey asfixiado.
+Eliminare il difensore|Removing the defender|Eliminar al defensor
+Chi tiene insieme la difesa?|Who is holding the defense together?|¿Quién sostiene la defensa?
+Pezzo in trappola|Trapped piece|Pieza atrapada
+Un pezzo nemico non ha vie di fuga.|An enemy piece has no way out.|Una pieza enemiga no tiene escapatoria.
+Deviazione|Deflection|Desviación
+Distrai il pezzo che difende.|Distract the defending piece.|Distrae a la pieza que defiende.
+Attrazione|Attraction|Atracción
+Trascina un pezzo su una casa cattiva.|Drag a piece to a bad square.|Arrastra una pieza a una casilla mala.
+Mossa intermedia|In-between move|Jugada intermedia
+Non riprendere per riflesso.|Don’t recapture by reflex.|No recaptures por reflejo.
+Interferenza|Interference|Interferencia
+Spezza una linea di difesa.|Break a line of defense.|Corta una línea de defensa.
+Sgombero|Clearance|Despeje
+Libera una casa o una linea.|Free a square or a line.|Libera una casilla o una línea.
+Zugzwang|Zugzwang|Zugzwang
+Lascia la mossa all'avversario.|Leave the move to your opponent.|Deja la jugada al rival.
+Mossa quieta|Quiet move|Jugada tranquila
+Non serve uno scacco.|You don’t need a check.|No hace falta un jaque.
+Sacrificio|Sacrifice|Sacrificio
+Dai materiale per qualcosa di più.|Give material for something more.|Da material a cambio de algo más.
+Una sola mossa tiene la posizione.|Only one move holds the position.|Una sola jugada sostiene la posición.
+Finale di pedoni|Pawn endgame|Final de peones
+Conta i tempi.|Count the moves.|Cuenta los tiempos.
+Finale di Torre|Rook endgame|Final de torre
+Torre attiva, Re attivo.|Active rook, active king.|Torre activa, rey activo.
+Finale di Alfiere|Bishop endgame|Final de alfil
+Guarda i colori delle case.|Look at the colors of the squares.|Mira los colores de las casillas.
+Finale di Cavallo|Knight endgame|Final de caballo
+Il pedone lontano è forte.|The outside pawn is strong.|El peón alejado es fuerte.
+Finale di Donna|Queen endgame|Final de dama
+Attento ai perpetui.|Watch out for perpetual check.|Cuidado con los perpetuos.
+Pedone avanzato|Advanced pawn|Peón avanzado
+Un pedone vicino alla promozione.|A pawn close to promotion.|Un peón cerca de coronar.
+Promozione|Promotion|Coronación
+Fai arrivare il pedone.|Get the pawn there.|Haz llegar al peón.
+Attacco a f2/f7|Attack on f2/f7|Ataque a f2/f7
+Il punto debole vicino al Re.|The weak point near the king.|El punto débil junto al rey.
+Re esposto|Exposed king|Rey expuesto
+Il Re nemico è senza riparo.|The enemy king has no shelter.|El rey enemigo está sin refugio.
+Attacco al Re|Attack on the king|Ataque al rey
+Porta tutti contro l'arrocco.|Bring everyone against the castled king.|Lleva a todos contra el enroque.
+Raggi X|X-ray|Rayos X
+Un pezzo agisce attraverso un altro.|A piece acts through another.|Una pieza actúa a través de otra.
+Apertura|Opening|Apertura
+Un errore nelle prime mosse.|A mistake in the first moves.|Un error en las primeras jugadas.
+// svago.js
+Cavallo|knight|caballo
+Torre|rook|torre
+Donna|queen|dama
+Re|king|rey
+Case lampo|Lightning squares|Casillas relámpago
+Tocca la casa chiamata, più veloce che puoi. 45 secondi.|Tap the square that’s called, as fast as you can. 45 seconds.|Toca la casilla indicada, lo más rápido que puedas. 45 segundos.
+Il giro del Cavallo|The knight’s round|La ronda del caballo
+Raccogli tutte le stelle con meno mosse possibili.|Collect all the stars in as few moves as possible.|Recoge todas las estrellas con las menos jugadas posibles.
+Catture a catena|Capture chain|Capturas en cadena
+Ogni mossa deve catturare. Alla fine resta un solo pezzo.|Every move must capture. In the end a single piece remains.|Cada jugada debe capturar. Al final queda una sola pieza.
+Otto Donne|Eight queens|Ocho damas
+Sistemale tutte senza che si minaccino.|Place them all so that none attacks another.|Colócalas todas sin que se amenacen.
+Guerra dei pedoni|Pawn war|Guerra de peones
+Solo pedoni. Vince chi arriva in fondo per primo.|Only pawns. The first to reach the far end wins.|Solo peones. Gana quien llegue primero al fondo.
+Campo minato|Minefield|Campo minado
+Attraversa la scacchiera senza finire sotto tiro.|Cross the board without coming under fire.|Cruza el tablero sin quedar a tiro.
+Memoria reale|Royal memory|Memoria real
+Guarda la posizione, poi rimetti i pezzi al loro posto.|Look at the position, then put the pieces back in place.|Mira la posición y luego vuelve a poner las piezas en su sitio.
+Matto lampo|Lightning mate|Mate relámpago
+Trova il matto in una mossa. 75 secondi, 3 errori.|Find mate in one. 75 seconds, 3 mistakes.|Encuentra el mate en una. 75 segundos, 3 errores.
+La bilancia|The scales|La balanza
+Quale piatto vale di più? 40 secondi.|Which pan is worth more? 40 seconds.|¿Qué platillo vale más? 40 segundos.
+Ora senza lettere né numeri!|Now without letters or numbers!|¡Ahora sin letras ni números!
+Colonna (lettera), poi traversa (numero). Tocca la casa scritta in alto.|File (letter), then rank (number). Tap the square written at the top.|Columna (letra), luego fila (número). Toca la casilla escrita arriba.
+case trovate|squares found|casillas encontradas
+Perfetto:|Perfect:|Perfecto:
+mosse, il minimo possibile!|moves, the fewest possible!|jugadas, ¡el mínimo posible!
+mosse. Ne bastavano|moves. The minimum was|jugadas. Bastaban
+mosse in tutto, il minimo era|moves in all, the minimum was|jugadas en total, el mínimo era
+Con|With|Con
+la **Torre**|the **rook**|la **torre**
+il **Cavallo**|the **knight**|el **caballo**
+l'**Alfiere**|the **bishop**|el **alfil**
+raccogli|collect|recoge
+stelle. I pedoni bloccano il passo. Obiettivo:|stars. The pawns block the way. Target:|estrellas. Los peones cierran el paso. Objetivo:
+Catena completa!|Chain complete!|¡Cadena completa!
+Cinque catene,|Five chains,|Cinco cadenas,
+Cinque catene senza ripartire mai|Five chains without ever restarting|Cinco cadenas sin reiniciar nunca
+Catena spezzata: nessuna cattura possibile.|Broken chain: no capture is possible.|Cadena rota: ninguna captura posible.
+pezzi. Ogni mossa è una cattura: ne deve restare uno solo.|pieces. Every move is a capture: only one must remain.|piezas. Cada jugada es una captura: solo debe quedar una.
+Ricomincia questa|Restart this one|Reiniciar esta
+Ci sono già 8 Donne: togline una|There are already 8 queens: remove one|Ya hay 8 damas: quita una
+Queste si minacciano.|These attack each other.|Estas se amenazan.
+su 8.|of 8.|de 8.
+Otto Donne in pace!|Eight queens at peace!|¡Ocho damas en paz!
+Tre scacchiere con|Three boards with|Tres tableros con
+Tre scacchiere senza aiuti|Three boards without help|Tres tableros sin ayudas
+Una Donna è fissa|One queen is fixed|Una dama está fija
+Donne sono fisse|queens are fixed|damas están fijas
+. Aggiungi le altre: tocca una casa per metterla o toglierla.|. Add the others: tap a square to place or remove one.|. Añade las demás: toca una casilla para ponerla o quitarla.
+Mostrami una casa|Show me a square|Muéstrame una casilla
+Così non si può chiudere: togli una delle tue Donne.|This can’t be completed: remove one of your queens.|Así no se puede completar: quita una de tus damas.
+Qui sta bene.|It fits here.|Aquí queda bien.
+Il tuo pedone è arrivato: vittoria!|Your pawn made it: you win!|Tu peón ha llegado: ¡victoria!
+Il suo pedone è arrivato prima. Conta i passi prima di correre!|The other pawn got there first. Count the steps before you run!|El otro peón ha llegado antes. ¡Cuenta los pasos antes de correr!
+Nessuno può muovere: patta.|Nobody can move: a draw.|Nadie puede mover: tablas.
+Vedi il risultato|See the result|Ver el resultado
+Vinto al livello|Won on level:|Victoria en nivel
+Riprova: la corsa si vince contando|Try again: races are won by counting|Prueba otra vez: la carrera se gana contando
+Cerca un pedone che nessuno può più fermare: si chiama **passato**.|Look for a pawn that nobody can stop anymore: it’s called a **passed** pawn.|Busca un peón que ya nadie pueda frenar: se llama **pasado**.
+Livello **|Level: **|Nivel **
+**. I pedoni avanzano dritti e catturano in diagonale. Il primo che arriva in fondo vince.|**. Pawns move straight and capture diagonally. The first to reach the far end wins.|**. Los peones avanzan recto y capturan en diagonal. El primero que llega al fondo gana.
+Traversata|Crossing|Travesía
+di 5|of 5|de 5
+Sotto tiro!|Under fire!|¡A tiro!
+Ti attaccano in|Number of attackers:|Te atacan
+Segui la freccia: ecco chi ti attacca|Follow the arrow: that’s your attacker|Sigue la flecha: ese es quien te ataca
+traversate su 5|crossings out of 5|travesías de 5
+Passato indenne!|Through unharmed!|¡Has pasado ileso!
+Cinque traversate con|Five crossings with|Cinco travesías con
+vita rimasta|life left|vida restante
+vite rimaste|lives left|vidas restantes
+Porta il **|Take the **|Lleva el **
+** sulla casa verde. Prima di ogni passo chiediti: chi controlla quella casa?|** to the green square. Before each step ask yourself: who controls that square?|** a la casilla verde. Antes de cada paso pregúntate: ¿quién controla esa casilla?
+pezzi ricordati!|pieces remembered!|piezas recordadas!
+Più difficile|Harder|Más difícil
+Memoria da maestro: 10 pezzi|A master’s memory: 10 pieces|Memoria de maestro: 10 piezas
+Era qui. I maestri ricordano gruppi di pezzi, non pezzi singoli: cerca chi difende chi.|It was here. Masters remember groups of pieces, not single ones: look for who defends whom.|Estaba aquí. Los maestros recuerdan grupos de piezas, no piezas sueltas: busca quién defiende a quién.
+pezzi ricordati|pieces remembered|piezas recordadas
+Dove stava?|Where was it?|¿Dónde estaba?
+Memorizza: **|Memorize: **|Memoriza: **
+pezzi**,|pieces**,|piezas**,
+secondi.|seconds.|segundos.
+Rimetti ogni pezzo al suo posto.|Put every piece back in its place.|Vuelve a poner cada pieza en su sitio.
+Matto!|Mate!|¡Mate!
+Non era matto. Errori:|That wasn’t mate. Mistakes:|No era mate. Errores:
+su 3.|of 3.|de 3.
+matti trovati|mates found|mates encontrados
+Conta di nuovo:|Count again:|Cuenta otra vez:
+non erano pari|they weren’t equal|no eran iguales
+quel piatto vale meno|that pan is worth less|ese platillo vale menos
+Tocca il piatto più pesante|Tap the heavier pan|Toca el platillo más pesado
+Valgono uguale|They’re equal|Valen lo mismo
+Pedone 1, Cavallo e Alfiere 3, Torre 5, Donna 9.|Pawn 1, knight and bishop 3, rook 5, queen 9.|Peón 1, caballo y alfil 3, torre 5, dama 9.
+giuste,|right,|correctas,
+sbagliate|wrong|falladas
+Mosse ottime:|Excellent moves:|Jugadas excelentes:
+. Imprecisioni:|. Inaccuracies:|. Imprecisiones:
+. Errori:|. Mistakes:|. Errores:
+. Sviste gravi:|. Blunders:|. Errores graves:

@@ -1,0 +1,1 @@
+{"moduli":["app","eroe","coach","svago","lessons"],"propri":[],"tabelle":["app.txt","lezioni.txt"],"ignora":["^[.#]","mateIn","^[a-zA-Z]+(Endgame|Attack|Move|Piece|Mate)$","^· Elo$","^saves $","^saves$","[rnbqkpRNBQKP\\d]+/[\\w/]+ [wb] ","^([a-hO][\\w=+#x-]* ?)+$","^[KQRBNa-h][\\w+#=]*( [KQRBNOa-h][\\w+#=-]*)*$","^(UCI|Rocco|Elo|XP|Ra|Ru|Regno 64)$","^e4 e5 |^d4 d5 "]}

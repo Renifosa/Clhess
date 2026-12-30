@@ -1,0 +1,15 @@
+[
+{"f":"coach","it":"{K:'R',Q:'D',R:'T',B:'A',N:'C'}","en":"{K:'K',Q:'Q',R:'R',B:'B',N:'N'}","es":"{K:'R',Q:'D',R:'T',B:'A',N:'C'}"},
+{"f":"coach","it":".join(' e ')","en":".join(' and ')","es":".join(' y ')"},
+{"f":"coach","it":"`salva ${","en":"`saves ${","es":"`salva ${"},
+{"f":"app","it":".replace('.',',')","en":"","es":".replace('.',',')"},
+{"f":"app","it":"toLocaleDateString('it'","en":"toLocaleDateString('en'","es":"toLocaleDateString('es'"},
+{"f":"app","it":"toLocaleString('it')","en":"toLocaleString('en')","es":"toLocaleString('es')"},
+{"f":"app","it":"/cattura|minaccia|attacca|matto/","en":"/captures|threatens|attacks|checkmate/","es":"/captura|amenaza|ataca|mate/"},
+{"f":"app","it":"bad.length===1?'errore':'errori'","en":"bad.length===1?'mistake':'mistakes'","es":"bad.length===1?'error':'errores'"},
+{"f":"app","it":"st.sound?'attivi':'spenti'","en":"st.sound?'on':'off'","es":"st.sound?'activados':'apagados'"},
+{"f":"app","it":"1480 0,5","en":"1480 0.5","es":"1480 0,5"},
+{"f":"svago","it":"['','facile','medio','difficile']","en":"['','easy','medium','hard']","es":"['','fácil','medio','difícil']"},
+{"f":"svago","it":"rip===1?'ripartenza':'ripartenze'","en":"rip===1?'restart':'restarts'","es":"rip===1?'reinicio':'reinicios'"},
+{"f":"svago","it":"aiuti===1?'aiuto':'aiuti'","en":"aiuti===1?'hint':'hints'","es":"aiuti===1?'ayuda':'ayudas'"}
+]

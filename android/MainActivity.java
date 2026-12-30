@@ -60,7 +60,7 @@ public class MainActivity extends Activity {
                 Intent i = new Intent(Intent.ACTION_GET_CONTENT);
                 i.addCategory(Intent.CATEGORY_OPENABLE);
                 i.setType("image/*");
-                try { startActivityForResult(Intent.createChooser(i, "Scegli una foto"), FOTO); }
+                try { startActivityForResult(Intent.createChooser(i, null), FOTO); }
                 catch (Exception e) { attesa = null; return false; }
                 return true;
             }

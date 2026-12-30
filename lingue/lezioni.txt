@@ -1,0 +1,452 @@
+// Regioni
+Villaggio dei Pedoni|Pawn Village|Aldea de los Peones
+Le regole, da zero|The rules, from scratch|Las reglas, desde cero
+Bosco delle Forchette|Fork Forest|Bosque de las Horquillas
+Le prime tattiche|First tactics|Las primeras tácticas
+Passo del Corridoio|Back Rank Pass|Paso del Pasillo
+Combinare le idee|Combining ideas|Combinar las ideas
+Città delle Torri|City of Rooks|Ciudad de las Torres
+Piani e finali|Plans and endgames|Planes y finales
+Cittadella degli Alfieri|Bishops’ Citadel|Ciudadela de los Alfiles
+Il gioco posizionale|Positional play|El juego posicional
+Torre della Regina|The Queen’s Tower|Torre de la Reina
+Calcolo e precisione|Calculation and precision|Cálculo y precisión
+Sala dei Maestri|Hall of Masters|Sala de los Maestros
+Oltre i 2200|Beyond 2200|Más allá de 2200
+// r1
+La Torre|The Rook|La Torre
+Ciao, sono **Rocco**. Ti accompagno io. La scacchiera ha 64 case: le **colonne** hanno una lettera (a-h), le **traverse** un numero (1-8). Ogni casa ha un nome, come **e4**.|Hi, I’m **Rocco**. I’ll be your guide. The board has 64 squares: the **files** have a letter (a-h), the **ranks** a number (1-8). Every square has a name, like **e4**.|Hola, soy **Rocco**. Yo te acompaño. El tablero tiene 64 casillas: las **columnas** llevan una letra (a-h), las **filas** un número (1-8). Cada casilla tiene un nombre, como **e4**.
+Questa è la **Torre**. Va dritta quanto vuole: su, giù, destra, sinistra. Non salta i pezzi.|This is the **rook**. It goes straight as far as it likes: up, down, right, left. It doesn’t jump over pieces.|Esta es la **torre**. Va recta cuanto quiera: arriba, abajo, derecha, izquierda. No salta las piezas.
+Raccogli tutte le stelle con la Torre. Tocca il pezzo, poi la casa.|Collect all the stars with the rook. Tap the piece, then the square.|Recoge todas las estrellas con la torre. Toca la pieza y luego la casilla.
+I tuoi pedoni bloccano la strada: girateci attorno, tu e la Torre.|Your own pawns block the way: take the rook around them.|Tus peones cierran el camino: rodéalos con la torre.
+La Torre può saltare sopra un altro pezzo?|Can the rook jump over another piece?|¿Puede la torre saltar por encima de otra pieza?
+No, si ferma prima|No, it stops before it|No, se detiene antes
+Sì, sempre|Yes, always|Sí, siempre
+Solo se è un pedone|Only if it’s a pawn|Solo si es un peón
+Giusto. L'unico che salta è il Cavallo.|Right. The only one that jumps is the knight.|Correcto. El único que salta es el caballo.
+L'Alfiere|The Bishop|El Alfil
+L'**Alfiere** si muove solo in diagonale. Quindi resta per sempre sulle case dello stesso colore: ne hai due, uno per colore.|The **bishop** moves only diagonally. So it stays on squares of the same color forever: you have two, one for each color.|El **alfil** se mueve solo en diagonal. Por eso se queda para siempre en casillas del mismo color: tienes dos, uno por color.
+Raccogli le stelle con l'Alfiere.|Collect the stars with the bishop.|Recoge las estrellas con el alfil.
+Qui serve una deviazione: pensa due mosse avanti.|You need a detour here: think two moves ahead.|Aquí hace falta un rodeo: piensa dos jugadas por delante.
+Un Alfiere parte da una casa chiara. Può arrivare su una casa scura?|A bishop starts on a light square. Can it reach a dark one?|Un alfil parte de una casilla clara. ¿Puede llegar a una oscura?
+No, mai|No, never|No, nunca
+Sì, in due mosse|Yes, in two moves|Sí, en dos jugadas
+Solo catturando|Only by capturing|Solo capturando
+Esatto: ecco perché avere entrambi gli Alfieri è un piccolo tesoro.|Exactly: that’s why having both bishops is a small treasure.|Exacto: por eso tener los dos alfiles es un pequeño tesoro.
+La Donna e il Re|The Queen and the King|La Dama y el Rey
+La **Donna** è il pezzo più forte: si muove come Torre e Alfiere insieme.|The **queen** is the strongest piece: she moves like a rook and a bishop combined.|La **dama** es la pieza más fuerte: se mueve como torre y alfil a la vez.
+Con la Donna bastano poche mosse.|With the queen a few moves are enough.|Con la dama bastan pocas jugadas.
+Il **Re** fa un solo passo, in ogni direzione. È lento ma è il più importante: se lo perdi, perdi la partita. Non può mai andare su una casa attaccata.|The **king** takes a single step, in any direction. He’s slow but the most important: lose him and you lose the game. He can never go to an attacked square.|El **rey** da un solo paso, en cualquier dirección. Es lento pero el más importante: si lo pierdes, pierdes la partida. Nunca puede ir a una casilla atacada.
+Accompagna il Re, un passo alla volta.|Walk the king along, one step at a time.|Acompaña al rey, paso a paso.
+Il Cavallo|The Knight|El Caballo
+Il **Cavallo** si muove a **L**: due case dritte e una di lato. È l'unico che salta gli altri pezzi. Trucco: a ogni mossa cambia colore di casa.|The **knight** moves in an **L**: two squares straight and one to the side. It’s the only one that jumps over other pieces. Trick: with every move it changes square color.|El **caballo** se mueve en **L**: dos casillas rectas y una al lado. Es el único que salta las demás piezas. Truco: en cada jugada cambia de color de casilla.
+Segui la pista di stelle.|Follow the trail of stars.|Sigue la pista de estrellas.
+Due case vicine possono essere lontane per un Cavallo!|Two neighboring squares can be far apart for a knight!|¡Dos casillas vecinas pueden estar lejos para un caballo!
+Dove vale di più un Cavallo?|Where is a knight worth most?|¿Dónde vale más un caballo?
+Al centro: controlla fino a 8 case|In the center: it controls up to 8 squares|En el centro: controla hasta 8 casillas
+Nell'angolo: è più protetto|In the corner: it’s safer|En la esquina: está más protegido
+È uguale ovunque|It’s the same everywhere|Es igual en todas partes
+Esatto. Nell'angolo ne controlla solo 2. Si dice: «Cavallo sul bordo, Cavallo balordo».|Exactly. In the corner it controls only 2. As the saying goes: “A knight on the rim is dim.”|Exacto. En la esquina controla solo 2. Se dice que un caballo en el borde es un mal caballo.
+Il Pedone|The Pawn|El Peón
+Il **Pedone** avanza di una casa. Dalla posizione di partenza può farne due. Non torna mai indietro.|The **pawn** moves forward one square. From its starting position it can move two. It never goes back.|El **peón** avanza una casilla. Desde la posición inicial puede avanzar dos. Nunca vuelve atrás.
+Il Pedone però **cattura in diagonale**. Cattura il Cavallo.|But the pawn **captures diagonally**. Capture the knight.|Pero el peón **captura en diagonal**. Captura el caballo.
+Il pedone in e4 mangia in avanti di lato, non dritto.|The pawn on e4 captures forward and to the side, not straight ahead.|El peón de e4 come hacia delante de lado, no recto.
+Perfetto: un pedone per un Cavallo è un affare.|Perfect: a pawn for a knight is a bargain.|Perfecto: un peón por un caballo es un buen negocio.
+Se arriva in fondo, il Pedone **promuove**: diventa il pezzo che vuoi. Di solito una Donna.|If it gets to the far end, the pawn **promotes**: it becomes any piece you like except a king. Usually a queen.|Si llega al fondo, el peón **corona**: se convierte en la pieza que quieras, menos el rey. Normalmente una dama.
+Porta il pedone sull'ultima traversa e scegli la Donna.|Take the pawn to the last rank and choose the queen.|Lleva el peón a la última fila y elige la dama.
+Un umile pedone è diventato Regina. È la magia dei finali.|A humble pawn has become a queen. That’s the magic of endgames.|Un humilde peón se ha convertido en reina. Es la magia de los finales.
+Un pedone ha un pezzo nemico proprio davanti. Che cosa può fare?|A pawn has an enemy piece right in front of it. What can it do?|Un peón tiene una pieza enemiga justo delante. ¿Qué puede hacer?
+È bloccato|It’s blocked|Está bloqueado
+Lo cattura|Capture it|La captura
+Lo salta|Jump over it|La salta
+Giusto: dritto si cammina, in diagonale si cattura.|Right: walk straight, capture diagonally.|Correcto: recto se camina, en diagonal se captura.
+Scacco, matto, stallo|Check, mate, stalemate|Jaque, mate, ahogado
+**Scacco** vuol dire: il Re è attaccato. Bisogna rimediare subito in uno di tre modi: **scappare**, **parare** mettendo un pezzo in mezzo, **catturare** chi attacca.|**Check** means the king is under attack. You must fix it at once in one of three ways: **run away**, **block** by putting a piece in between, **capture** the attacker.|**Jaque** quiere decir: el rey está atacado. Hay que remediarlo enseguida de una de tres maneras: **escapar**, **tapar** poniendo una pieza en medio, **capturar** a quien ataca.
+**Scacco matto**: il Re è attaccato e non c'è rimedio. Partita finita.|**Checkmate**: the king is attacked and there’s no way out. Game over.|**Jaque mate**: el rey está atacado y no hay remedio. Fin de la partida.
+Ora tocca a te: dai scacco matto in una mossa.|Now it’s your turn: give checkmate in one move.|Ahora te toca a ti: da jaque mate en una jugada.
+Il Re nero è chiuso dai suoi stessi pedoni. Chi può arrivare in ottava traversa?|The black king is shut in by his own pawns. Who can reach the eighth rank?|El rey negro está encerrado por sus propios peones. ¿Quién puede llegar a la octava fila?
+Matto! Si chiama «matto del corridoio».|Mate! It’s called a “back-rank mate”.|¡Mate! Se llama «mate del pasillo».
+Tocca al Nero. Il Re non è sotto scacco, ma non ha mosse. Che cosa succede?|Black to move. The king isn’t in check, but Black has no moves. What happens?|Juegan negras. El rey no está en jaque, pero no hay jugadas. ¿Qué pasa?
+Stallo: è patta|Stalemate: it’s a draw|Ahogado: son tablas
+Scacco matto|Checkmate|Jaque mate
+Il Nero salta il turno|Black skips a turn|Las negras pasan el turno
+Esatto: **stallo**, patta. Attenzione quando stai stravincendo!|Exactly: **stalemate**, a draw. Watch out when you’re winning easily!|Exacto: **ahogado**, tablas. ¡Cuidado cuando vas ganando de sobra!
+Arrocco ed en passant|Castling and en passant|Enroque y al paso
+L'**arrocco** è l'unica mossa in cui si muovono due pezzi: il Re fa due passi verso la Torre, che gli salta accanto. Porta il Re al sicuro.|**Castling** is the only move in which two pieces move: the king takes two steps toward the rook, which jumps to his other side. It brings the king to safety.|El **enroque** es la única jugada en la que se mueven dos piezas: el rey da dos pasos hacia la torre, que salta al otro lado. Pone al rey a salvo.
+Arrocca: muovi il Re di due case verso la Torre.|Castle: move the king two squares toward the rook.|Enroca: mueve el rey dos casillas hacia la torre.
+Tocca il Re in e1, poi g1.|Tap the king on e1, then g1.|Toca el rey en e1 y luego g1.
+Re al sicuro e Torre in gioco: due lavori in una mossa.|King safe and rook in play: two jobs in one move.|Rey a salvo y torre en juego: dos tareas en una jugada.
+Quando NON puoi arroccare?|When can you NOT castle?|¿Cuándo NO puedes enrocar?
+Se il Re è sotto scacco o attraversa una casa attaccata|If the king is in check or crosses an attacked square|Si el rey está en jaque o cruza una casilla atacada
+Se hai perso un pedone|If you’ve lost a pawn|Si has perdido un peón
+Dopo la decima mossa|After move ten|Después de la décima jugada
+Giusto. E nemmeno se Re o quella Torre si sono già mossi.|Right. And not if the king or that rook has already moved either.|Correcto. Y tampoco si el rey o esa torre ya se han movido.
+**En passant**: se un pedone nemico fa due passi e si affianca al tuo, puoi catturarlo come se ne avesse fatto uno. Solo subito! Il Nero ha appena giocato d7-d5.|**En passant**: if an enemy pawn takes two steps and lands beside yours, you can capture it as if it had taken one. Only right away! Black has just played d7-d5.|**Al paso**: si un peón enemigo da dos pasos y queda al lado del tuyo, puedes capturarlo como si hubiera dado uno. ¡Solo enseguida! Las negras acaban de jugar d7-d5.
+Cattura in diagonale sulla casa d6, anche se è vuota.|Capture diagonally on d6, even though it’s empty.|Captura en diagonal en la casilla d6, aunque esté vacía.
+È la mossa più strana degli scacchi, e ora la conosci.|It’s the strangest move in chess, and now you know it.|Es la jugada más rara del ajedrez, y ahora la conoces.
+Quanto valgono i pezzi|What the pieces are worth|Cuánto valen las piezas
+Un metro per i cambi: Pedone **1**, Cavallo **3**, Alfiere **3**, Torre **5**, Donna **9**. Il Re non ha prezzo.|A yardstick for trades: pawn **1**, knight **3**, bishop **3**, rook **5**, queen **9**. The king is priceless.|Una medida para los cambios: peón **1**, caballo **3**, alfil **3**, torre **5**, dama **9**. El rey no tiene precio.
+Puoi dare un Alfiere per prendere una Torre. Conviene?|You can give a bishop to take a rook. Is it worth it?|Puedes dar un alfil para tomar una torre. ¿Conviene?
+Sì: dai 3 e prendi 5|Yes: you give 3 and take 5|Sí: das 3 y tomas 5
+No, è uguale|No, it’s the same|No, es igual
+No, l'Alfiere vale di più|No, the bishop is worth more|No, el alfil vale más
+Esatto. Si chiama «guadagnare la qualità».|Exactly. It’s called “winning the exchange”.|Exacto. Se llama «ganar la calidad».
+Che cosa conviene catturare?|What’s best to capture?|¿Qué conviene capturar?
+La Donna vede lontano in diagonale.|The queen sees far along the diagonal.|La dama ve lejos en diagonal.
+La Torre, gratis. Prima di muovere chiediti sempre: **c'è qualcosa in presa?**|The rook, for free. Before moving always ask yourself: **is anything hanging?**|La torre, gratis. Antes de mover pregúntate siempre: **¿hay algo sin defensa?**
+// r2
+Pezzi in presa|Hanging pieces|Piezas indefensas
+Sotto i 1000 punti quasi tutte le partite si decidono così: qualcuno lascia un pezzo **indifeso**. Prima di ogni mossa fai due domande: **che cosa minaccia l'avversario? Che cosa è indifeso?**|Below 1000 almost every game is decided like this: someone leaves a piece **undefended**. Before each move ask two questions: **what is my opponent threatening? What is undefended?**|Por debajo de 1000 puntos casi todas las partidas se deciden así: alguien deja una pieza **indefensa**. Antes de cada jugada haz dos preguntas: **¿qué amenaza el rival? ¿Qué está indefenso?**
+Se il Cavallo bianco cattura il pedone e5, guadagna?|If the white knight captures the e5 pawn, does it gain?|Si el caballo blanco captura el peón de e5, ¿gana algo?
+No: il Cavallo c6 lo difende|No: the knight on c6 defends it|No: el caballo de c6 lo defiende
+Sì, è un pedone gratis|Yes, it’s a free pawn|Sí, es un peón gratis
+Giusto: daresti 3 per 1.|Right: you’d give 3 for 1.|Correcto: darías 3 por 1.
+Contare attacchi e difese|Counting attackers and defenders|Contar ataques y defensas
+Una casa è contesa? **Conta**: quanti pezzi attaccano, quanti difendono. Per guadagnare servono più attaccanti che difensori, e conviene catturare con il pezzo **meno prezioso**.|Is a square contested? **Count**: how many pieces attack, how many defend. To gain you need more attackers than defenders, and it’s best to capture with the **least valuable** piece.|¿Una casilla está disputada? **Cuenta**: cuántas piezas atacan, cuántas defienden. Para ganar hacen falta más atacantes que defensores, y conviene capturar con la pieza **menos valiosa**.
+Due Torri attaccano d5. La difendono un pedone e una Torre. Catturare conviene?|Two rooks attack d5. A pawn and a rook defend it. Should you capture?|Dos torres atacan d5. La defienden un peón y una torre. ¿Conviene capturar?
+No: perdo una Torre per un pedone|No: I lose a rook for a pawn|No: pierdo una torre por un peón
+Sì: siamo due contro due|Yes: it’s two against two|Sí: somos dos contra dos
+Esatto. Il pedone riprende per primo e la Torre bianca vale 5.|Exactly. The pawn recaptures first, and the white rook is worth 5.|Exacto. El peón recaptura primero y la torre blanca vale 5.
+Qui invece il conto torna. Guadagna un pedone.|Here the numbers work. Win a pawn.|Aquí, en cambio, la cuenta sale. Gana un peón.
+Attaccano in due, difende uno. Con chi catturi?|Two attack, one defends. Which piece captures?|Atacan dos, defiende una. ¿Con quién capturas?
+Si comincia dal pezzo più leggero. Ora d5 è tua.|Start with the lightest piece. Now d5 is yours.|Se empieza por la pieza más ligera. Ahora d5 es tuya.
+Tre regole d'apertura|Three opening rules|Tres reglas de apertura
+In apertura non servono mosse a memoria. Bastano tre regole: **1. occupa il centro**, **2. sviluppa Cavalli e Alfieri**, **3. arrocca presto**.|You don’t need to memorize opening moves. Three rules are enough: **1. take the center**, **2. develop knights and bishops**, **3. castle early**.|En la apertura no hacen falta jugadas de memoria. Bastan tres reglas: **1. ocupa el centro**, **2. desarrolla caballos y alfiles**, **3. enroca pronto**.
+Prima mossa: un pedone al centro.|First move: a pawn in the center.|Primera jugada: un peón al centro.
+Il pedone di Re, due passi.|The king’s pawn, two steps.|El peón de rey, dos pasos.
+Centro occupato, e si aprono Donna e Alfiere.|Center taken, and the queen and bishop open up.|Centro ocupado, y se abren la dama y el alfil.
+Il Nero risponde e5. Sviluppa un Cavallo attaccando qualcosa.|Black replies e5. Develop a knight while attacking something.|Las negras responden e5. Desarrolla un caballo atacando algo.
+Cavallo verso il centro, con attacco a e5.|Knight toward the center, attacking e5.|Caballo hacia el centro, con ataque a e5.
+Sviluppo con minaccia: guadagni tempo.|Development with a threat: you gain time.|Desarrollo con amenaza: ganas tiempo.
+Quale di queste è un errore tipico in apertura?|Which of these is a typical opening mistake?|¿Cuál de estas es un error típico de apertura?
+Portare fuori la Donna alla seconda mossa|Bringing the queen out on move two|Sacar la dama en la segunda jugada
+Arroccare alla quinta mossa|Castling on move five|Enrocar en la quinta jugada
+Sviluppare un Cavallo in f3|Developing a knight to f3|Desarrollar un caballo a f3
+Giusto: la Donna fuori troppo presto viene inseguita dai pezzi piccoli, che intanto si sviluppano.|Right: a queen out too early gets chased by the minor pieces, which develop in the meantime.|Correcto: a la dama que sale demasiado pronto la persiguen las piezas menores, que mientras tanto se desarrollan.
+La forchetta|The fork|La horquilla
+**Forchetta**: un pezzo ne attacca due insieme. L'avversario ne salva uno solo. Il Cavallo è il campione della specialità.|**Fork**: one piece attacks two at once. The opponent can save only one. The knight is the champion of the specialty.|**Horquilla**: una pieza ataca a dos a la vez. El rival solo salva una. El caballo es el campeón de la especialidad.
+Trova la forchetta di Cavallo e raccogli il premio.|Find the knight fork and collect the prize.|Encuentra la horquilla de caballo y recoge el premio.
+Cerca una casa da cui il Cavallo colpisce Re e Torre.|Look for a square from which the knight hits king and rook.|Busca una casilla desde la que el caballo golpee rey y torre.
+Scacco e Torre. Il Re deve muoversi, la Torre cade.|Check, and the rook too. The king must move, the rook falls.|Jaque y torre. El rey debe moverse, la torre cae.
+Anche un pedone sa farla.|A pawn can do it too.|También un peón sabe hacerla.
+Spingi in mezzo ai due pezzi.|Push in between the two pieces.|Avanza entre las dos piezas.
+Un pedone che ne attacca due: chiunque scappi, ci guadagni.|One pawn attacking two: whichever runs, you gain.|Un peón que ataca a dos: escape quien escape, sales ganando.
+L'inchiodatura|The pin|La clavada
+**Inchiodatura**: un pezzo non può muoversi perché dietro ce n'è uno più importante. Se dietro c'è il Re, muoversi è proprio vietato.|**Pin**: a piece can’t move because there’s a more important one behind it. If it’s the king behind, moving off the line is simply forbidden.|**Clavada**: una pieza no puede moverse porque detrás hay otra más importante. Si detrás está el rey, salir de la línea está directamente prohibido.
+Inchioda il Cavallo, poi attaccalo di nuovo.|Pin the knight, then attack it again.|Clava el caballo y luego atácalo otra vez.
+Metti la Torre sulla stessa colonna di Cavallo e Re. Poi usa il pedone.|Put the rook on the same file as the knight and king. Then use the pawn.|Pon la torre en la misma columna que el caballo y el rey. Luego usa el peón.
+Regola d'oro: **attacca ancora** il pezzo inchiodato.|Golden rule: **attack the pinned piece again**.|Regla de oro: **ataca otra vez** la pieza clavada.
+L'infilata|The skewer|La enfilada
+L'**infilata** è l'inchiodatura al contrario: davanti c'è il pezzo più prezioso. Quando si sposta, prendi quello dietro.|The **skewer** is a pin in reverse: the more valuable piece is in front. When it moves away, you take the one behind.|La **enfilada** es la clavada al revés: delante está la pieza más valiosa. Cuando se aparta, tomas la de detrás.
+Infila Re e Donna.|Skewer king and queen.|Enfila rey y dama.
+Re e Donna sono sulla stessa colonna.|King and queen are on the same file.|Rey y dama están en la misma columna.
+Il Re si sposta e la Donna resta scoperta.|The king moves and the queen is left exposed.|El rey se aparta y la dama queda al descubierto.
+Il matto del barbiere|Scholar’s mate|El mate del pastor
+La trappola più famosa: Donna e Alfiere puntano su **f7**, il punto più debole, perché lo difende solo il Re.|The most famous trap: queen and bishop aim at **f7**, the weakest point, because only the king defends it.|La trampa más famosa: dama y alfil apuntan a **f7**, el punto más débil, porque solo lo defiende el rey.
+Il Nero ha sbagliato. Puniscilo.|Black has blundered. Punish it.|Las negras se han equivocado. Castígalas.
+Chi può catturare in f7 con protezione?|Who can capture on f7 with protection?|¿Quién puede capturar en f7 con protección?
+Matto in 4 mosse. Ora impariamo a non subirlo.|Mate in 4 moves. Now let’s learn not to fall for it.|Mate en 4 jugadas. Ahora aprendamos a no sufrirlo.
+Tu sei il Nero: difenditi.|You’re Black: defend yourself.|Llevas negras: defiéndete.
+Scaccia la Donna, oppure proteggi f7 (e guarda anche e5).|Chase the queen away, or protect f7 (and keep an eye on e5 too).|Echa a la dama, o protege f7 (y vigila también e5).
+Bene. La Donna bianca ora perde tempo e tu ti sviluppi.|Good. The white queen now loses time while you develop.|Bien. La dama blanca pierde ahora tiempo y tú te desarrollas.
+Matto con due Torri|Mate with two rooks|Mate con dos torres
+La **scala**: una Torre chiude una traversa, l'altra dà scacco su quella dopo. Si alternano fino al bordo. Se il Re si avvicina a una Torre, portala lontano sulla stessa traversa.|The **ladder**: one rook closes a rank, the other gives check on the next. They take turns up to the edge. If the king comes near a rook, move it far away along the same rank.|La **escalera**: una torre cierra una fila, la otra da jaque en la siguiente. Se alternan hasta el borde. Si el rey se acerca a una torre, llévala lejos por la misma fila.
+Dai matto in meno di 20 mosse.|Give mate in under 20 moves.|Da mate en menos de 20 jugadas.
+Matto con la Donna|Mate with the queen|Mate con la dama
+Donna e Re contro Re. Metodo: metti la Donna a **distanza di Cavallo** dal Re nemico e copia i suoi passi. Finirà sul bordo. Poi avvicina il tuo Re e dai matto.|Queen and king against king. Method: put the queen a **knight’s move away** from the enemy king and copy his steps. He’ll end up on the edge. Then bring your king closer and give mate.|Dama y rey contra rey. Método: pon la dama a **distancia de caballo** del rey enemigo y copia sus pasos. Acabará en el borde. Luego acerca tu rey y da mate.
+Attenzione allo **stallo**: quando il Re è nell'angolo, lasciagli sempre una casa finché non sei pronto.|Beware of **stalemate**: when the king is in the corner, always leave him a square until you’re ready.|Cuidado con el **ahogado**: cuando el rey está en la esquina, déjale siempre una casilla hasta que estés listo.
+Dai matto in meno di 30 mosse. Occhio allo stallo.|Give mate in under 30 moves. Watch out for stalemate.|Da mate en menos de 30 jugadas. Ojo con el ahogado.
+// r3
+L'attacco di scoperta|The discovered attack|El ataque a la descubierta
+Muovi un pezzo e **dietro si apre** la linea di un altro. Due minacce con una mossa.|Move a piece and **behind it opens** the line of another. Two threats with one move.|Mueves una pieza y **detrás se abre** la línea de otra. Dos amenazas con una jugada.
+La Torre guarda il Re, ma l'Alfiere è in mezzo. Dove lo mandi?|The rook looks at the king, but the bishop is in between. Where do you send it?|La torre mira al rey, pero el alfil está en medio. ¿Adónde lo mandas?
+L'Alfiere si sposta con scacco di scoperta: può prendersi qualunque cosa.|The bishop moves with discovered check: it can take whatever it likes.|El alfil se mueve con jaque a la descubierta: puede llevarse lo que quiera.
+Il Nero deve parare lo scacco e la Donna è già tua.|Black has to deal with the check, and the queen is already yours.|Las negras deben parar el jaque y la dama ya es tuya.
+Lo scacco doppio|Double check|El jaque doble
+Nello **scacco doppio** due pezzi danno scacco insieme. Non si può parare né catturare entrambi: **il Re deve muoversi**. È la mossa più forzante che esista.|In a **double check** two pieces give check together. You can’t block or capture both: **the king must move**. It’s the most forcing move there is.|En el **jaque doble** dos piezas dan jaque a la vez. No se pueden tapar ni capturar ambas: **el rey debe moverse**. Es la jugada más forzada que existe.
+Réti contro Tartakower, Vienna 1910. Matto in 3 con un sacrificio memorabile.|Réti against Tartakower, Vienna 1910. Mate in 3 with a memorable sacrifice.|Réti contra Tartakower, Viena 1910. Mate en 3 con un sacrificio memorable.
+Attira il Re in d8, poi scacco doppio.|Lure the king to d8, then double check.|Atrae al rey a d8 y luego jaque doble.
+Una delle miniature più belle della storia.|One of the most beautiful miniatures in history.|Una de las miniaturas más bellas de la historia.
+Il matto del corridoio|The back-rank mate|El mate del pasillo
+Dopo l'arrocco i tre pedoni proteggono il Re ma possono anche **murarlo**. Se nessuno difende l'ultima traversa, una Torre basta.|After castling the three pawns protect the king but can also **wall him in**. If nobody defends the last rank, one rook is enough.|Tras el enroque los tres peones protegen al rey pero también pueden **emparedarlo**. Si nadie defiende la última fila, basta una torre.
+Come ci si difende in anticipo?|How do you defend in advance?|¿Cómo se defiende uno por adelantado?
+Aprendo una casa al Re, per esempio con h3|By opening a square for the king, for example with h3|Abriendo una casilla al rey, por ejemplo con h3
+Avanzando tutti i pedoni|By advancing all the pawns|Avanzando todos los peones
+Togliendo la Torre dall'ultima traversa|By taking the rook off the last rank|Quitando la torre de la última fila
+Si chiama «dare aria» al Re. Una mossa che salva partite.|It’s called giving the king “luft”, some air. A move that saves games.|Se llama «dar aire» al rey. Una jugada que salva partidas.
+Eliminare il difensore|Removing the defender|Eliminar al defensor
+Un pezzo è difeso? Chiediti **da chi**. Poi cattura, scaccia o distrai quel difensore.|Is a piece defended? Ask yourself **by whom**. Then capture, chase away or distract that defender.|¿Una pieza está defendida? Pregúntate **por quién**. Luego captura, echa o distrae a ese defensor.
+Il Cavallo f6 regge il Cavallo d5. Togli il sostegno.|The knight on f6 holds up the knight on d5. Remove the support.|El caballo de f6 sostiene al de d5. Quita el apoyo.
+Cattura il difensore, poi il pezzo rimasto solo.|Capture the defender, then the piece left alone.|Captura al defensor y luego la pieza que se queda sola.
+Hai guadagnato un pezzo intero.|You’ve won a whole piece.|Has ganado una pieza entera.
+Matto in due|Mate in two|Mate en dos
+Per calcolare parti dalle mosse **forzanti**, in quest'ordine: **scacchi, catture, minacce**. L'avversario ha poche risposte, quindi vedi più lontano.|To calculate, start with **forcing** moves, in this order: **checks, captures, threats**. The opponent has few replies, so you see further.|Para calcular empieza por las jugadas **forzadas**, en este orden: **jaques, capturas, amenazas**. El rival tiene pocas respuestas, así que ves más lejos.
+Matto in due: la prima mossa non è uno scacco.|Mate in two: the first move isn’t a check.|Mate en dos: la primera jugada no es un jaque.
+Prima chiudi la settima traversa.|First close the seventh rank.|Primero cierra la séptima fila.
+Una mossa silenziosa, e il Re non ha più scampo.|A quiet move, and the king has no escape.|Una jugada silenciosa, y el rey ya no tiene escapatoria.
+L'opposizione|The opposition|La oposición
+Finale di Re e pedone. Quando i Re si guardano con una casa in mezzo, **chi deve muovere** cede il passo. L'altro «ha l'opposizione».|King and pawn endgame. When the kings face each other with one square between them, **whoever has to move** gives way. The other “has the opposition”.|Final de rey y peón. Cuando los reyes se miran con una casilla en medio, **quien debe mover** cede el paso. El otro «tiene la oposición».
+Vinci solo se prendi tu l'opposizione. Hai una mossa di riserva.|You win only if you take the opposition. You have a spare move.|Ganas solo si tomas tú la oposición. Tienes una jugada de reserva.
+Muovi il pedone, non il Re: passerai il turno al Nero.|Move the pawn, not the king: you’ll pass the turn to Black.|Mueve el peón, no el rey: pasarás el turno a las negras.
+Ora è il Nero a dover cedere il passo.|Now it’s Black who has to give way.|Ahora son las negras quienes deben ceder el paso.
+Ora difendi tu, col Nero. Una sola mossa pareggia.|Now you defend, with Black. Only one move draws.|Ahora defiendes tú, con negras. Solo una jugada hace tablas.
+Indietreggia **dritto**, così potrai opporti da entrambi i lati.|Step **straight** back, so you can take the opposition on either side.|Retrocede **recto**, así podrás oponerte por ambos lados.
+Se il Re bianco va in d6, tu giochi Rd8. Se va in f6, Rf8. Patta!|If the white king goes to d6, you play Kd8. If he goes to f6, Kf8. Draw!|Si el rey blanco va a d6, tú juegas Rd8. Si va a f6, Rf8. ¡Tablas!
+Metti in pratica: promuovi il pedone.|Put it into practice: promote the pawn.|Ponlo en práctica: corona el peón.
+La regola del quadrato|The rule of the square|La regla del cuadrado
+Il Re raggiunge il pedone? Disegna un **quadrato** dal pedone alla casa di promozione. Se il Re nemico entra nel quadrato, lo prende. Se no, corri!|Does the king catch the pawn? Draw a **square** from the pawn to the promotion square. If the enemy king steps into the square, he catches it. If not, run!|¿El rey alcanza al peón? Dibuja un **cuadrado** desde el peón hasta la casilla de coronación. Si el rey enemigo entra en el cuadrado, lo atrapa. Si no, ¡corre!
+Il Re nero è fuori dal quadrato. Che cosa fai?|The black king is outside the square. What do you do?|El rey negro está fuera del cuadrado. ¿Qué haces?
+Non serve il tuo Re.|You don’t need your king.|No hace falta tu rey.
+Nessuno lo ferma più: contare è più veloce che calcolare.|Nobody can stop it now: counting is faster than calculating.|Ya nadie lo detiene: contar es más rápido que calcular.
+La Partita Italiana|The Italian Game|La Apertura Italiana
+Un'apertura antica e naturale, perfetta per imparare: **1.e4 e5 2.Cf3 Cc6 3.Ac4**. L'Alfiere guarda f7 e sei pronto ad arroccare.|An old and natural opening, perfect for learning: **1.e4 e5 2.Nf3 Nc6 3.Bc4**. The bishop looks at f7 and you’re ready to castle.|Una apertura antigua y natural, perfecta para aprender: **1.e4 e5 2.Cf3 Cc6 3.Ac4**. El alfil mira a f7 y estás listo para enrocar.
+Gioca le prime mosse dell'Italiana.|Play the first moves of the Italian.|Juega las primeras jugadas de la Italiana.
+Centro, Cavallo, Alfiere. Poi c3 prepara la spinta in d4 e d3 regge e4.|Center, knight, bishop. Then c3 prepares the push to d4 and d3 supports e4.|Centro, caballo, alfil. Luego c3 prepara el avance a d4 y d3 sostiene e4.
+Questa è l'impostazione «Giuoco Piano». Ora arrocca e gioca con calma.|This is the “Giuoco Piano” setup, the quiet game. Now castle and play calmly.|Esta es la formación del «Giuoco Piano», el juego tranquilo. Ahora enroca y juega con calma.
+A che cosa serve il pedone in c3?|What is the pawn on c3 for?|¿Para qué sirve el peón en c3?
+A preparare la spinta d4|To prepare the d4 push|Para preparar el avance d4
+A difendere b4|To defend b4|Para defender b4
+A liberare la Donna in c2 e basta|Just to free c2 for the queen|Solo para liberar c2 para la dama
+Sì: conquistare il centro con due pedoni.|Yes: to take the center with two pawns.|Sí: conquistar el centro con dos peones.
+Matto con una Torre|Mate with one rook|Mate con una torre
+Torre e Re contro Re. La Torre costruisce un **recinto**, il Re aiuta a stringerlo. Quando i Re sono faccia a faccia, lo scacco di Torre spinge indietro il nemico.|Rook and king against king. The rook builds a **fence**, the king helps tighten it. When the kings are face to face, a rook check pushes the enemy back.|Torre y rey contra rey. La torre construye un **cercado**, el rey ayuda a estrecharlo. Cuando los reyes están cara a cara, el jaque de torre empuja atrás al enemigo.
+Dai matto in meno di 35 mosse. Con calma: il recinto non deve mai aprirsi.|Give mate in under 35 moves. Take your time: the fence must never open.|Da mate en menos de 35 jugadas. Con calma: el cercado no debe abrirse nunca.
+// r4
+La deviazione|Deflection|La desviación
+Un difensore ha un compito vitale? **Costringilo ad andarsene**. Il sacrificio conta poco se dopo c'è il matto.|Does a defender have a vital job? **Force it to leave**. The sacrifice matters little if mate follows.|¿Un defensor tiene una tarea vital? **Oblígalo a irse**. El sacrificio importa poco si después hay mate.
+Solo la Donna nera difende l'ultima traversa.|Only the black queen defends the last rank.|Solo la dama negra defiende la última fila.
+Offri la Torre su una casa controllata anche dalla Donna.|Offer the rook on a square the queen also controls.|Ofrece la torre en una casilla que también controla la dama.
+La Donna deve catturare, e tu dai matto.|The queen has to capture, and you give mate.|La dama debe capturar, y tú das mate.
+L'attrazione e il matto affogato|Attraction and the smothered mate|La atracción y el mate de la coz
+L'**attrazione** trascina un pezzo su una casa sbagliata. Il caso più bello è il **matto affogato**: il Re soffocato dai propri pezzi e un Cavallo che dà matto.|**Attraction** drags a piece to a bad square. The most beautiful case is the **smothered mate**: the king suffocated by his own pieces and a knight giving mate.|La **atracción** arrastra una pieza a una casilla mala. El caso más bello es el **mate de la coz**: el rey asfixiado por sus propias piezas y un caballo que da mate.
+Matto in due, con sacrificio di Donna.|Mate in two, with a queen sacrifice.|Mate en dos, con sacrificio de dama.
+Obbliga la Torre a murare il suo Re.|Force the rook to wall in its king.|Obliga a la torre a emparedar a su rey.
+Un classico descritto già nel Quattrocento.|A classic already described in the 1400s.|Un clásico descrito ya en el siglo XV.
+Il ponte di Lucena|The Lucena bridge|El puente de Lucena
+Il finale di Torre più importante. Il tuo Re è davanti al pedone, in settima, ma non può uscire senza prendere scacchi. Soluzione: **costruire un ponte** con la Torre in quarta traversa.|The most important rook endgame. Your king is in front of the pawn, which is on the seventh, but he can’t come out without being checked. Solution: **build a bridge** with the rook on the fourth rank.|El final de torre más importante. Tu rey está delante del peón, que está en séptima, pero no puede salir sin recibir jaques. Solución: **construir un puente** con la torre en la cuarta fila.
+Prepara il ponte.|Prepare the bridge.|Prepara el puente.
+La Torre va in quarta traversa, per poi parare gli scacchi.|The rook goes to the fourth rank, to block the checks later.|La torre va a la cuarta fila, para tapar luego los jaques.
+Quando il Re esce e arrivano gli scacchi, la Torre si mette in mezzo.|When the king comes out and the checks arrive, the rook steps in between.|Cuando el rey sale y llegan los jaques, la torre se pone en medio.
+Ora concludi: promuovi il pedone.|Now finish it: promote the pawn.|Ahora remata: corona el peón.
+La difesa di Philidor|The Philidor defense|La defensa de Philidor
+Hai un pedone in meno in un finale di Torre? Spesso è patta. **Philidor**: Re davanti al pedone e Torre in **sesta traversa**, a sbarrare il passo al Re nemico.|A pawn down in a rook endgame? Often it’s a draw. **Philidor**: king in front of the pawn and rook on the **sixth rank**, barring the enemy king’s way.|¿Un peón menos en un final de torre? A menudo son tablas. **Philidor**: rey delante del peón y torre en la **sexta fila**, cerrando el paso al rey enemigo.
+Il Bianco ha spinto il pedone: il suo Re non ha più riparo. Dove va la Torre?|White has pushed the pawn: his king has no shelter now. Where does the rook go?|Las blancas han avanzado el peón: su rey ya no tiene refugio. ¿Adónde va la torre?
+Lontano, dietro: servono scacchi alle spalle.|Far away, behind: you need checks from the rear.|Lejos, detrás: hacen falta jaques por la espalda.
+Scacchi da dietro all'infinito: patta.|Endless checks from behind: a draw.|Jaques por detrás sin fin: tablas.
+Struttura pedonale|Pawn structure|Estructura de peones
+I pedoni non tornano indietro, quindi le debolezze restano. **Isolato**: nessun pedone amico accanto. **Doppiato**: due sulla stessa colonna. **Passato**: nessun nemico può fermarlo.|Pawns don’t go back, so weaknesses remain. **Isolated**: no friendly pawn on the files beside it. **Doubled**: two on the same file. **Passed**: no enemy pawn can stop it.|Los peones no vuelven atrás, así que las debilidades quedan. **Aislado**: sin peones amigos en las columnas de al lado. **Doblado**: dos en la misma columna. **Pasado**: ningún peón enemigo puede frenarlo.
+Come si gioca contro un pedone isolato?|How do you play against an isolated pawn?|¿Cómo se juega contra un peón aislado?
+Bloccandolo con un pezzo davanti, poi attaccandolo|Block it with a piece in front, then attack it|Bloqueándolo con una pieza delante y luego atacándolo
+Cambiando i pedoni vicini|Trade the neighboring pawns|Cambiando los peones vecinos
+Ignorandolo|Ignore it|Ignorándolo
+Esatto. Il blocco ideale è un Cavallo proprio davanti.|Exactly. The ideal blockader is a knight right in front.|Exacto. El bloqueo ideal es un caballo justo delante.
+Hai un pedone passato. Nei finali, dove va la tua Torre?|You have a passed pawn. In endgames, where does your rook go?|Tienes un peón pasado. En los finales, ¿adónde va tu torre?
+Dietro al pedone|Behind the pawn|Detrás del peón
+Davanti al pedone|In front of the pawn|Delante del peón
+Di fianco|Beside it|Al lado
+La regola di Tarrasch: dietro. Più il pedone avanza, più la Torre ha spazio.|Tarrasch’s rule: behind. The further the pawn goes, the more room the rook has.|La regla de Tarrasch: detrás. Cuanto más avanza el peón, más espacio tiene la torre.
+Colonne aperte e settima|Open files and the seventh rank|Columnas abiertas y séptima fila
+Le Torri vivono sulle **colonne aperte**, senza pedoni. L'obiettivo è entrare in **settima traversa**, dove mangiano i pedoni dal lato e imprigionano il Re.|Rooks live on **open files**, without pawns. The goal is to enter the **seventh rank**, where they eat pawns from the side and lock in the king.|Las torres viven en las **columnas abiertas**, sin peones. El objetivo es entrar en la **séptima fila**, donde comen peones de lado y encierran al rey.
+Due Torri sulla stessa colonna aperta: perché?|Two rooks on the same open file: why?|Dos torres en la misma columna abierta: ¿por qué?
+Per dominare la colonna ed entrare in settima|To control the file and enter the seventh|Para dominar la columna y entrar en séptima
+Per proteggersi a vicenda e basta|Only to protect each other|Solo para protegerse entre sí
+Per arroccare|To castle|Para enrocar
+Si chiama «raddoppiare le Torri».|It’s called “doubling the rooks”.|Se llama «doblar las torres».
+Il Gambetto di Donna|The Queen’s Gambit|El Gambito de Dama
+**1.d4 d5 2.c4**: offri un pedone laterale per indebolire il centro nero. Non è un vero sacrificio: il pedone si riprende quasi sempre.|**1.d4 d5 2.c4**: you offer a side pawn to weaken Black’s center. It isn’t a true sacrifice: you almost always get the pawn back.|**1.d4 d5 2.c4**: ofreces un peón lateral para debilitar el centro negro. No es un verdadero sacrificio: el peón se recupera casi siempre.
+Gioca la variante principale contro il Gambetto rifiutato.|Play the main line against the Declined.|Juega la línea principal contra el Gambito rehusado.
+Centro, pressione, Cavallo in c3, inchiodatura in g5, poi e3.|Center, pressure, knight to c3, pin from g5, then e3.|Centro, presión, caballo a c3, clavada desde g5, luego e3.
+Un'impostazione solida che ti servirà per anni.|A solid setup that will serve you for years.|Una formación sólida que te servirá durante años.
+Il Nero cattura in c4 e cerca di tenere il pedone con b5. Come reagisci?|Black captures on c4 and tries to keep the pawn with b5. How do you react?|Las negras capturan en c4 e intentan conservar el peón con b5. ¿Cómo reaccionas?
+Lo attacco subito con a4|I attack it at once with a4|Lo ataco enseguida con a4
+Lascio perdere|I let it go|Lo dejo estar
+Gioco h4|I play h4|Juego h4
+Giusto: a4 sgretola la catena.|Right: a4 crumbles the chain.|Correcto: a4 desmorona la cadena.
+Attaccare il Re|Attacking the king|Atacar al rey
+Un attacco riesce se porti **più pezzi di quanti ne abbia il difensore**. Tre passi: apri linee, porta gli attaccanti, elimina il difensore chiave.|An attack works if you bring **more pieces than the defender has**. Three steps: open lines, bring attackers, remove the key defender.|Un ataque funciona si llevas **más piezas de las que tiene el defensor**. Tres pasos: abre líneas, trae a los atacantes, elimina al defensor clave.
+I Re sono arroccati su lati opposti. Che cosa fai di solito?|The kings have castled on opposite sides. What do you usually do?|Los reyes han enrocado en lados opuestos. ¿Qué haces normalmente?
+Lancio i pedoni contro il suo Re|I throw my pawns at his king|Lanzo los peones contra su rey
+Sposto il mio Re al centro|I move my king to the center|Llevo mi rey al centro
+Cambio subito le Donne|I trade queens at once|Cambio damas enseguida
+Esatto, ed è una corsa: conta chi arriva primo.|Exactly, and it’s a race: what counts is who gets there first.|Exacto, y es una carrera: cuenta quién llega primero.
+Pezzi in trappola|Trapped pieces|Piezas atrapadas
+Un pezzo senza case di fuga si vince anche senza forchette. Guarda soprattutto gli Alfieri golosi e le Donne avventuriere.|A piece with no escape squares can be won even without forks. Watch above all for greedy bishops and adventurous queens.|Una pieza sin casillas de escape se gana incluso sin horquillas. Fíjate sobre todo en los alfiles golosos y las damas aventureras.
+L'Alfiere bianco ha mangiato in a7. Chiudi la porta.|The white bishop has captured on a7. Shut the door.|El alfil blanco ha comido en a7. Cierra la puerta.
+Una spinta di pedone gli toglie la via d'uscita.|A pawn push takes away its way out.|Un avance de peón le quita la salida.
+Ora il Re va in b7 e l'Alfiere è perso.|Now the king goes to b7 and the bishop is lost.|Ahora el rey va a b7 y el alfil está perdido.
+// r5
+Il sacrificio greco|The Greek gift|El regalo griego
+**Axh7+** è lo schema d'attacco più famoso. Servono: Alfiere in d3, Cavallo pronto per g5, Donna pronta per h5, e nessun difensore nero in f6.|**Bxh7+** is the most famous attacking pattern. You need: a bishop on d3, a knight ready for g5, a queen ready for h5, and no black defender on f6.|**Axh7+** es el esquema de ataque más famoso. Hacen falta: alfil en d3, caballo listo para g5, dama lista para h5 y ningún defensor negro en f6.
+Esegui la combinazione.|Carry out the combination.|Ejecuta la combinación.
+Alfiere, Cavallo, Donna: in quest'ordine.|Bishop, knight, queen: in this order.|Alfil, caballo, dama: en este orden.
+La minaccia in h7 decide.|The threat on h7 decides.|La amenaza en h7 decide.
+La mossa intermedia|The in-between move|La jugada intermedia
+**Zwischenzug**: invece di riprendere subito, infili una minaccia più grande. Prima di ricatturare per riflesso chiediti: **ho di meglio?**|**Zwischenzug**: instead of recapturing at once, you slip in a bigger threat. Before recapturing by reflex ask yourself: **do I have something better?**|**Zwischenzug**: en vez de recapturar enseguida, intercalas una amenaza mayor. Antes de recapturar por reflejo pregúntate: **¿tengo algo mejor?**
+Quali mosse funzionano meglio come intermezzo?|Which moves work best in between?|¿Qué jugadas funcionan mejor como intermedias?
+Scacchi e minacce alla Donna|Checks and threats to the queen|Jaques y amenazas a la dama
+Spinte di pedone laterali|Side pawn pushes|Avances de peones laterales
+Mosse di Re|King moves|Jugadas de rey
+Giusto: devono obbligare a rispondere.|Right: they must force a reply.|Correcto: deben obligar a responder.
+Interferenza e sgombero|Interference and clearance|Interferencia y despeje
+**Interferenza**: metti un pezzo in mezzo a una linea di difesa. **Sgombero**: togli un tuo pezzo che occupa la casa o la linea che serve a un altro.|**Interference**: put a piece in the middle of a line of defense. **Clearance**: move away a piece of yours that occupies the square or line another one needs.|**Interferencia**: pon una pieza en medio de una línea de defensa. **Despeje**: quita una pieza tuya que ocupa la casilla o la línea que necesita otra.
+Case deboli e avamposti|Weak squares and outposts|Casillas débiles y puestos avanzados
+Una casa che i pedoni nemici non possono più controllare è un **avamposto**. Un Cavallo lì, sostenuto da un pedone, vale quasi una Torre.|A square enemy pawns can no longer control is an **outpost**. A knight there, supported by a pawn, is worth almost a rook.|Una casilla que los peones enemigos ya no pueden controlar es un **puesto avanzado**. Un caballo allí, apoyado por un peón, vale casi una torre.
+Il Nero ha giocato c5 ed e5. Quale casa ha indebolito per sempre?|Black has played c5 and e5. Which square is weakened forever?|Las negras han jugado c5 y e5. ¿Qué casilla han debilitado para siempre?
+Sì: nessun pedone nero può più difenderla.|Yes: no black pawn can defend it anymore.|Sí: ningún peón negro puede ya defenderla.
+Il tuo Alfiere è chiuso dietro ai tuoi pedoni dello stesso colore. Come lo chiamiamo?|Your bishop is shut in behind your own pawns on its color. What do we call it?|Tu alfil está encerrado tras tus peones de su mismo color. ¿Cómo lo llamamos?
+Alfiere cattivo|Bad bishop|Alfil malo
+Alfiere passato|Passed bishop|Alfil pasado
+Alfiere inchiodato|Pinned bishop|Alfil clavado
+Rimedio: cambialo, oppure portalo fuori dalla catena.|Remedy: trade it, or bring it outside the chain.|Remedio: cámbialo, o sácalo fuera de la cadena.
+Alfieri di colore contrario|Opposite-colored bishops|Alfiles de distinto color
+Se ognuno ha un solo Alfiere e viaggiano su **colori diversi**, i finali tendono alla patta, anche con uno o due pedoni in più. In attacco invece favoriscono chi attacca: il difensore non può contrastare quel colore.|If each side has a single bishop and they travel on **different colors**, endgames tend toward a draw, even with an extra pawn or two. In an attack, though, they favor the attacker: the defender can’t challenge that color.|Si cada uno tiene un solo alfil y van por **colores distintos**, los finales tienden a tablas, incluso con uno o dos peones de más. En el ataque, en cambio, favorecen a quien ataca: el defensor no puede disputar ese color.
+Hai un pedone in meno. Quale cambio cerchi?|You’re a pawn down. Which trade do you look for?|Tienes un peón menos. ¿Qué cambio buscas?
+Quello che lascia Alfieri di colore contrario|The one that leaves opposite-colored bishops|El que deja alfiles de distinto color
+Quello di tutti gli Alfieri|All the bishops|El de todos los alfiles
+Quello dei tuoi pedoni sani|Your healthy pawns|El de tus peones sanos
+Esatto: è una scialuppa di salvataggio.|Exactly: it’s a lifeboat.|Exacto: es un bote salvavidas.
+La Difesa Siciliana|The Sicilian Defense|La Defensa Siciliana
+**1.e4 c5**: la risposta più combattiva a e4. Il Nero lotta per d4 senza simmetria. Il Bianco ha più sviluppo, il Nero un pedone centrale in più.|**1.e4 c5**: the most combative reply to e4. Black fights for d4 without symmetry. White gets faster development, Black an extra central pawn.|**1.e4 c5**: la respuesta más combativa a e4. Las negras luchan por d4 sin simetría. Las blancas tienen más desarrollo, las negras un peón central de más.
+Gioca la Siciliana aperta col Bianco.|Play the Open Sicilian as White.|Juega la Siciliana abierta con blancas.
+Cavallo, poi rompi il centro con d4 e riprendi.|Knight, then break the center with d4 and recapture.|Caballo, luego rompe el centro con d4 y recaptura.
+Da qui nascono Najdorf, Dragone e Classica.|From here come the Najdorf, the Dragon and the Classical.|De aquí nacen la Najdorf, el Dragón y la Clásica.
+Su quale colonna preme di solito il Nero nella Siciliana?|On which file does Black usually press in the Sicilian?|¿En qué columna suelen presionar las negras en la Siciliana?
+La colonna c, semiaperta|The half-open c-file|La columna c, semiabierta
+La colonna h|The h-file|La columna h
+La colonna e|The e-file|La columna e
+Sì: Torre in c8 e pressione su c2 e c3.|Yes: rook to c8 and pressure on c2 and c3.|Sí: torre en c8 y presión sobre c2 y c3.
+La profilassi|Prophylaxis|La profilaxis
+Nimzowitsch la mise al centro del gioco: prima di seguire il tuo piano, chiediti **che cosa vuole l'avversario** e impediscilo. Spesso una mossa modesta vale più di un attacco.|Nimzowitsch put it at the center of the game: before following your plan, ask yourself **what your opponent wants** and prevent it. Often a modest move is worth more than an attack.|Nimzowitsch la puso en el centro del juego: antes de seguir tu plan, pregúntate **qué quiere el rival** e impídelo. A menudo una jugada modesta vale más que un ataque.
+Perché in molte aperture si gioca h3?|Why is h3 played in many openings?|¿Por qué se juega h3 en muchas aperturas?
+Per impedire l'inchiodatura in g4|To prevent the pin from g4|Para impedir la clavada desde g4
+Per attaccare il Re|To attack the king|Para atacar al rey
+Per liberare la Torre|To free the rook|Para liberar la torre
+Profilassi pura. Ma solo se la minaccia è reale: non sprecare tempi.|Pure prophylaxis. But only if the threat is real: don’t waste moves.|Profilaxis pura. Pero solo si la amenaza es real: no malgastes tiempos.
+Finali di Cavallo|Knight endgames|Finales de caballo
+Botvinnik diceva che i finali di Cavallo sono simili a quelli di pedoni: un pedone passato **lontano** è fortissimo, perché il Cavallo è lento da un lato all'altro.|Botvinnik said knight endgames are like pawn endgames: an **outside** passed pawn is extremely strong, because the knight is slow to get from one side to the other.|Botvínnik decía que los finales de caballo se parecen a los de peones: un peón pasado **alejado** es fortísimo, porque el caballo es lento de un lado a otro.
+// r6
+Lo zugzwang|Zugzwang|El zugzwang
+**Zugzwang**: qualsiasi mossa peggiora la posizione. Se solo si potesse passare il turno!|**Zugzwang**: any move makes the position worse. If only you could pass!|**Zugzwang**: cualquier jugada empeora la posición. ¡Ojalá se pudiera pasar el turno!
+Posizione detta «trébuchet». Chi vince?|A position called the “trébuchet”. Who wins?|Posición llamada «trébuchet». ¿Quién gana?
+Chi NON deve muovere|Whoever does NOT have to move|Quien NO debe mover
+Sempre il Bianco|Always White|Siempre las blancas
+È sempre patta|It’s always a draw|Siempre son tablas
+Zugzwang reciproco: chi muove abbandona il proprio pedone.|Mutual zugzwang: whoever moves abandons their own pawn.|Zugzwang recíproco: quien mueve abandona su propio peón.
+La mossa quieta|The quiet move|La jugada tranquila
+La mossa più difficile da vedere non è uno scacco né una cattura. È quella **tranquilla** che crea una minaccia imparabile. Quando gli scacchi finiscono, chiediti: posso togliere una casa di fuga?|The hardest move to see isn’t a check or a capture. It’s the **quiet** one that creates an unstoppable threat. When the checks run out, ask yourself: can I take away an escape square?|La jugada más difícil de ver no es un jaque ni una captura. Es la **tranquila** que crea una amenaza imparable. Cuando se acaban los jaques, pregúntate: ¿puedo quitar una casilla de escape?
+Le mosse candidate|Candidate moves|Las jugadas candidatas
+Metodo reso celebre da Kotov: **1.** elenca 2-4 mosse candidate, **2.** analizzale una alla volta, **3.** cerca la risposta migliore dell'avversario, non quella che speri, **4.** decidi. Se una linea è lunga, alla fine valuta: materiale, Re, attività.|A method made famous by Kotov: **1.** list 2-4 candidate moves, **2.** analyze them one at a time, **3.** look for your opponent’s best reply, not the one you hope for, **4.** decide. If a line is long, evaluate at the end: material, kings, activity.|Método que hizo célebre Kótov: **1.** enumera 2-4 jugadas candidatas, **2.** analízalas una a una, **3.** busca la mejor respuesta del rival, no la que esperas, **4.** decide. Si una línea es larga, al final evalúa: material, reyes, actividad.
+Hai trovato una buona mossa. Che cosa fai?|You’ve found a good move. What do you do?|Has encontrado una buena jugada. ¿Qué haces?
+Ne cerco una migliore|I look for a better one|Busco una mejor
+La gioco subito|I play it at once|La juego enseguida
+Offro patta|I offer a draw|Ofrezco tablas
+Consiglio attribuito a molti maestri, e sempre valido.|Advice attributed to many masters, and always sound.|Consejo atribuido a muchos maestros, y siempre válido.
+Il sacrificio di qualità|The exchange sacrifice|El sacrificio de calidad
+Dare Torre per Alfiere o Cavallo può valere oro se ottieni: una casa dominante, il Re nemico esposto o pedoni rovinati. Petrosian ne fece un'arte.|Giving a rook for a bishop or knight can be worth gold if you get: a dominant square, an exposed enemy king or ruined pawns. Petrosian made an art of it.|Dar torre por alfil o caballo puede valer oro si obtienes: una casilla dominante, el rey enemigo expuesto o peones arruinados. Petrosián hizo de ello un arte.
+Nella Siciliana, il tipico Txc3 mira a...|In the Sicilian, the typical ...Rxc3 aims to...|En la Siciliana, el típico Txc3 busca...
+Rovinare i pedoni davanti al Re e indebolire e4|Ruin the pawns in front of the king and weaken e4|Arruinar los peones delante del rey y debilitar e4
+Promuovere un pedone|Promote a pawn|Coronar un peón
+Arroccare|Castle|Enrocar
+Sì: struttura distrutta in cambio di 2 punti di materiale.|Yes: a wrecked structure in return for 2 points of material.|Sí: estructura destruida a cambio de 2 puntos de material.
+L'attacco di minoranza|The minority attack|El ataque de minorías
+Con **due pedoni contro tre** puoi attaccare lo stesso. Avanzi b4-b5, cambi in c6 e lasci al Nero un pedone debole da assediare. Nasce dalla variante di cambio del Gambetto di Donna.|With **two pawns against three** you can still attack. You advance b4-b5, trade on c6 and leave Black with a weak pawn to besiege. It comes from the Exchange Variation of the Queen’s Gambit.|Con **dos peones contra tres** puedes atacar igualmente. Avanzas b4-b5, cambias en c6 y dejas a las negras un peón débil que asediar. Nace de la variante del cambio del Gambito de Dama.
+Inizia la rottura.|Start the break.|Empieza la ruptura.
+Il pedone b è l'ariete.|The b-pawn is the battering ram.|El peón b es el ariete.
+Il pedone c6 diventerà un bersaglio per tutta la partita.|The c6 pawn will be a target for the whole game.|El peón de c6 será un blanco durante toda la partida.
+Qual è l'obiettivo vero?|What’s the real goal?|¿Cuál es el objetivo real?
+Creare una debolezza fissa in c6|Create a fixed weakness on c6|Crear una debilidad fija en c6
+Dare matto|Give mate|Dar mate
+Promuovere il pedone b|Promote the b-pawn|Coronar el peón b
+Esatto. Poi Torri sulla colonna c.|Exactly. Then rooks on the c-file.|Exacto. Luego torres en la columna c.
+Raggi X|X-rays|Rayos X
+Un pezzo di linea agisce anche **attraverso** un altro pezzo. Una Torre dietro la Donna nemica, o due pezzi in batteria, difendono e attaccano da lontano.|A line piece acts even **through** another piece. A rook behind the enemy queen, or two pieces in a battery, defend and attack from afar.|Una pieza de línea actúa también **a través** de otra pieza. Una torre tras la dama enemiga, o dos piezas en batería, defienden y atacan de lejos.
+Difendersi quando si sta male|Defending when you’re worse|Defenderse cuando se está mal
+I forti giocatori salvano posizioni brutte. Regole: **cambia i pezzi** se sei attaccato, e i pedoni se hai meno materiale, **attiva il Re** in finale, cerca **fortezze** e **scacchi perpetui**, e poni un problema a ogni mossa.|Strong players save ugly positions. Rules: **trade pieces** when you’re under attack, and pawns when you’re behind in material; **activate the king** in the endgame; look for **fortresses** and **perpetual checks**; and set a problem with every move.|Los jugadores fuertes salvan posiciones feas. Reglas: **cambia piezas** si te atacan, y peones si tienes menos material; **activa el rey** en el final; busca **fortalezas** y **jaques perpetuos**; y plantea un problema en cada jugada.
+Il Bianco ha Alfiere e pedone h. L'Alfiere non controlla h8. Chi vince?|White has a bishop and an h-pawn. The bishop doesn’t control h8. Who wins?|Las blancas tienen alfil y peón h. El alfil no controla h8. ¿Quién gana?
+È patta|It’s a draw|Son tablas
+Vince il Bianco|White wins|Ganan las blancas
+Vince il Nero|Black wins|Ganan las negras
+«Alfiere sbagliato»: il Re nero resta nell'angolo e non si può scacciare. Mezzo punto salvato!|“Wrong bishop”: the black king stays in the corner and can’t be driven out. Half a point saved!|«Alfil equivocado»: el rey negro se queda en la esquina y no se le puede echar. ¡Medio punto salvado!
+Partita: l'Opera|Game: the Opera|Partida: la Ópera
+Parigi, 1858. **Paul Morphy** gioca in un palco dell'Opera contro il duca di Brunswick e il conte Isouard. Ogni mossa sviluppa un pezzo con minaccia. Indovina le mosse chiave.|Paris, 1858. **Paul Morphy** plays in a box at the Opera against the Duke of Brunswick and Count Isouard. Move after move he develops with a threat. Guess the key moves.|París, 1858. **Paul Morphy** juega en un palco de la Ópera contra el duque de Brunswick y el conde Isouard. Jugada tras jugada desarrolla con amenaza. Adivina las jugadas clave.
+Doppio attacco su f7 e b7. Tutto con sviluppo.|Double attack on f7 and b7. All while developing.|Doble ataque a f7 y b7. Todo con desarrollo.
+Morphy sacrifica: il Re nero è ancora al centro.|Morphy sacrifices: the black king is still in the center.|Morphy sacrifica: el rey negro sigue en el centro.
+Arrocco lungo: la Torre entra con pressione su d7.|Queenside castling: the rook comes in with pressure on d7.|Enroque largo: la torre entra con presión sobre d7.
+Elimina il difensore.|Remove the defender.|Elimina al defensor.
+Il sacrificio di Donna che ha fatto storia.|The queen sacrifice that made history.|El sacrificio de dama que hizo historia.
+Matto, con tutti i pezzi rimasti in gioco.|Mate, with every remaining piece in play.|Mate, con todas las piezas restantes en juego.
+// r7
+La triangolazione|Triangulation|La triangulación
+A volte vuoi la stessa posizione, ma con la mossa all'avversario. Il tuo Re fa un **triangolo** in tre mosse mentre l'altro può solo farne due.|Sometimes you want the same position, but with your opponent to move. Your king makes a **triangle** in three moves while the other can only shuffle in two.|A veces quieres la misma posición, pero con el turno para el rival. Tu rey hace un **triángulo** en tres jugadas mientras el otro solo puede ir y volver en dos.
+Perdi un tempo e vinci.|Lose a move and win.|Pierde un tiempo y gana.
+Rd5, poi indietro in quarta traversa, e di nuovo in d5.|Kd5, then back to the fourth rank, and to d5 again.|Rd5, luego atrás a la cuarta fila, y de nuevo a d5.
+Stessa posizione, ma ora tocca al Nero.|Same position, but now it’s Black’s turn.|La misma posición, pero ahora juegan negras.
+Concludi: promuovi.|Finish it: promote.|Remata: corona.
+Le fortezze|Fortresses|Las fortalezas
+Una **fortezza** è una posizione inferiore ma impenetrabile. Se il nemico non ha modo di progredire, il materiale non conta. Attenzione: i motori spesso danno un vantaggio che in realtà non esiste.|A **fortress** is an inferior but impenetrable position. If the enemy has no way to make progress, material doesn’t count. Beware: engines often show an advantage that doesn’t really exist.|Una **fortaleza** es una posición inferior pero impenetrable. Si el enemigo no tiene cómo progresar, el material no cuenta. Cuidado: los motores a menudo dan una ventaja que en realidad no existe.
+L'iniziativa|The initiative|La iniciativa
+Ha l'**iniziativa** chi pone le domande. È un vantaggio che evapora: va trasformato in qualcosa di stabile (materiale, struttura, un finale migliore) prima che l'avversario si organizzi.|Whoever asks the questions has the **initiative**. It’s an advantage that evaporates: turn it into something lasting (material, structure, a better endgame) before your opponent gets organized.|Tiene la **iniciativa** quien hace las preguntas. Es una ventaja que se evapora: hay que convertirla en algo estable (material, estructura, un final mejor) antes de que el rival se organice.
+Hai iniziativa ma un pedone in meno. Quale cambio eviti?|You have the initiative but a pawn less. Which trade do you avoid?|Tienes la iniciativa pero un peón menos. ¿Qué cambio evitas?
+Quello delle Donne|Queens|El de damas
+Quello di un pedone laterale|A side pawn|El de un peón lateral
+Nessuno|None|Ninguno
+Di solito sì: senza Donne l'attacco si spegne e il pedone resta.|Usually yes: without queens the attack dies out and the missing pawn remains.|Normalmente sí: sin damas el ataque se apaga y el peón de menos queda.
+Partita: l'Immortale|Game: the Immortal|Partida: la Inmortal
+Londra, 1851. **Anderssen** contro **Kieseritzky**. Il Bianco dà due Torri, un Alfiere e la Donna, e vince con tre pezzi leggeri.|London, 1851. **Anderssen** against **Kieseritzky**. White gives up two rooks, a bishop and the queen, and wins with three minor pieces.|Londres, 1851. **Anderssen** contra **Kieseritzky**. Las blancas entregan dos torres, un alfil y la dama, y ganan con tres piezas menores.
+Lascia l'Alfiere: la Donna nera sta per restare senza case.|He leaves the bishop: the black queen is about to run out of squares.|Deja el alfil: la dama negra está a punto de quedarse sin casillas.
+Minaccia Axf4 e la Donna è in trappola.|He threatens Bxf4 and the queen is in trouble.|Amenaza Axf4 y la dama está en apuros.
+Tutti i pezzi verso il Re.|All the pieces toward the king.|Todas las piezas hacia el rey.
+Taglia la Donna nera dalla difesa. Le Torri non servono.|It cuts the black queen off from the defense. The rooks aren’t needed.|Aísla a la dama negra de la defensa. Las torres no hacen falta.
+Comincia la caccia.|The hunt begins.|Empieza la caza.
+La Donna, per deviare l'ultimo difensore.|The queen, to deflect the last defender.|La dama, para desviar al último defensor.
+Matto con Alfiere e due Cavalli.|Mate with a bishop and two knights.|Mate con alfil y dos caballos.
+Partita: la Sempreverde|Game: the Evergreen|Partida: la Siempreviva
+Berlino, 1852. **Anderssen** contro **Dufresne**, Gambetto Evans. Alla 19ª una mossa di Torre discussa da oltre un secolo e mezzo.|Berlin, 1852. **Anderssen** against **Dufresne**, Evans Gambit. On move 19 comes a rook move debated for over a century and a half.|Berlín, 1852. **Anderssen** contra **Dufresne**, Gambito Evans. En la 19 llega una jugada de torre discutida desde hace más de siglo y medio.
+Il Gambetto Evans: un pedone per il tempo.|The Evans Gambit: a pawn for time.|El Gambito Evans: un peón por tiempo.
+Apre le linee sul Re rimasto al centro.|It opens lines on the king left in the center.|Abre líneas sobre el rey que se quedó en el centro.
+La mossa quieta che prepara tutto.|The quiet move that prepares everything.|La jugada tranquila que lo prepara todo.
+Via al fuoco d'artificio.|Let the fireworks begin.|Que empiecen los fuegos artificiales.
+La Donna attira il Re.|The queen lures the king.|La dama atrae al rey.
+Scacco doppio.|Double check.|Jaque doble.
+Un finale da museo.|A finish for a museum.|Un final de museo.
+Partita: l'Immortale di Rubinstein|Game: Rubinstein’s Immortal|Partida: la Inmortal de Rubinstein
+Łódź, 1907. **Rotlewi** contro **Rubinstein**. Gioca col Nero: sviluppo armonioso, poi una delle combinazioni più profonde di sempre.|Łódź, 1907. **Rotlewi** against **Rubinstein**. Play as Black: harmonious development, then one of the deepest combinations ever.|Łódź, 1907. **Rotlewi** contra **Rubinstein**. Juega con negras: desarrollo armonioso y luego una de las combinaciones más profundas de siempre.
+Semplifica e apre la diagonale.|It simplifies and opens the diagonal.|Simplifica y abre la diagonal.
+Tutti i pezzi neri sono attivi. I bianchi no.|All the black pieces are active. White’s aren’t.|Todas las piezas negras están activas. Las blancas no.
+Minaccia in e3 e h2.|Threats on e3 and h2.|Amenaza en e3 y h2.
+Lascia la Donna in presa!|He leaves the queen hanging!|¡Deja la dama en el aire!
+E ora anche la Torre.|And now the rook too.|Y ahora también la torre.
+Il matto in h2 è inevitabile. Il Bianco abbandonò.|Mate on h2 can’t be avoided. White resigned.|El mate en h2 es inevitable. Las blancas abandonaron.
+Vincere le posizioni vinte|Winning won positions|Ganar las posiciones ganadas
+La differenza tra un forte dilettante e un maestro: **la tecnica**. Regole: elimina il controgioco prima di tutto, non avere fretta (ripetere una volta la posizione stanca chi difende), crea una **seconda debolezza** sull'altro lato.|The difference between a strong amateur and a master: **technique**. Rules: remove counterplay first of all, don’t hurry (repeating the position once wears the defender down), create a **second weakness** on the other side.|La diferencia entre un buen aficionado y un maestro: **la técnica**. Reglas: elimina el contrajuego antes que nada, no tengas prisa (repetir una vez la posición cansa a quien defiende), crea una **segunda debilidad** en el otro lado.
+Hai un vantaggio, ma il nemico difende bene l'unica debolezza. Che fai?|You have an advantage, but the enemy defends his only weakness well. What do you do?|Tienes ventaja, pero el enemigo defiende bien su única debilidad. ¿Qué haces?
+Ne creo una seconda, lontana dalla prima|I create a second one, far from the first|Creo una segunda, lejos de la primera
+Attacco la stessa con più pezzi|I attack the same one with more pieces|Ataco la misma con más piezas
+Il principio delle due debolezze: nessuno difende due lati insieme.|The principle of two weaknesses: nobody can defend two sides at once.|El principio de las dos debilidades: nadie defiende dos lados a la vez.
+// avversari
+Gelso|Mulberry|Moral
+Oste del villaggio. Muove d'istinto e lascia pezzi in giro.|The village innkeeper. Moves by instinct and leaves pieces lying around.|El posadero de la aldea. Mueve por instinto y deja piezas por ahí.
+Spiga|Barley|Espiga
+Pastore distratto. Vede gli scacchi, non le minacce.|An absent-minded shepherd. Sees checks, not threats.|Pastor distraído. Ve los jaques, no las amenazas.
+Lucilla|Lucilla|Lucila
+Volpe del bosco. Adora le forchette.|Fox of the forest. Loves forks.|Zorra del bosque. Adora las horquillas.
+Bruno|Bruno|Bruno
+Orso paziente. Difende bene, attacca piano.|A patient bear. Defends well, attacks slowly.|Oso paciente. Defiende bien, ataca despacio.
+Stambecca|Ibex|Íbice
+Guardia del passo. Occhio all'ultima traversa.|Guard of the pass. Mind the last rank.|Guardia del paso. Ojo con la última fila.
+Allocco|Tawny|Autillo
+Studioso di finali. Sbaglia poco.|A student of endgames. Rarely goes wrong.|Estudioso de los finales. Falla poco.
+Torrione|Bastion|Torreón
+Custode della città. Solido come le sue mura.|Keeper of the city. As solid as its walls.|Guardián de la ciudad. Sólido como sus murallas.
+Lince|Lynx|Lince
+Vede le tattiche prima di te.|Sees tactics before you do.|Ve las tácticas antes que tú.
+La Badessa|The Abbess|La Abadesa
+Gioca in silenzio e stringe la morsa.|Plays in silence and tightens the grip.|Juega en silencio y aprieta el cerco.
+Astrologo|Astrologer|Astrólogo
+Calcola come se leggesse le stelle.|Calculates as if reading the stars.|Calcula como si leyera las estrellas.
+La Regina|The Queen|La Reina
+Non perdona una sola imprecisione.|Doesn’t forgive a single inaccuracy.|No perdona ni una imprecisión.
+L'Imperatore|The Emperor|El Emperador
+L'ultima porta. Oltre, solo i maestri.|The last gate. Beyond it, only masters.|La última puerta. Más allá, solo los maestros.
+Il Drago|The Dragon|El Dragón
+Livello campione del mondo.|World champion level.|Nivel de campeón del mundo.
