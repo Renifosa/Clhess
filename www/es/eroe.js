@@ -1,12 +1,12 @@
 // Personaggio, tesoro, bottega, imprese e cerimonie di premio
 export const CORNICI={legno:['Roble',0],ferro:['Hierro forjado',120],bronzo:['Bronce',250],argento:['Plata',500],torre:['Piedra del Torreón',0,'torrione'],alloro:['Laurel',800],oro:['Oro y rubíes',1300],drago:['Escamas de dragón',2600,'drago']};
 export const CAPI={'':['Nada',0],occhiali:['Gafas de erudito',80],monocolo:['Monóculo',150],giullare:['Gorro de bufón',220],corona_ferro:['Corona de hierro',380],elmo:['Yelmo de caballero',550],alloro:['Corona de laurel',700],mago:['Sombrero de mago',900,'astro'],corona:['Corona real',1600,'regina']};
-export const PEZZI={classico:['Marfil y granza',0],piatti:['Dibujadas, de manual',0],legno:['Boj y nogal',250],marmo:['Mármol de corte',700],metallo:['Oro y hierro',1200],gemme:['Jade y amatista',1800]};
-export const PIANI={quercia:['Roble y nogal',0],cuoio:['Pergamino y cuero',300],marmo:['Mármol y serpentina',650],notte:['Noche de plata',1000]};
-export const TAVOLI={taverna:['Taberna',0],castello:['Sala del castillo',450],velluto:['Terciopelo real',900]};
+export const PEZZI={torneo:['Staunton de torneo',0],classico:['Marfil y granza',0],piatti:['Dibujadas, de manual',0],legno:['Boj y nogal',250],marmo:['Mármol de corte',700],metallo:['Oro y hierro',1200],gemme:['Jade y amatista',1800]};
+export const PIANI={torneo:['Arce y palisandro',0],quercia:['Roble y nogal',0],cuoio:['Pergamino y cuero',300],marmo:['Mármol y serpentina',650],notte:['Noche de plata',1000]};
+export const TAVOLI={torneo:['Mesa de estudio',0],taverna:['Taberna',0],castello:['Sala del castillo',450],velluto:['Terciopelo real',900]};
 export const DRAPPI={ardesia:['Pizarra','#34455c',0],robbia:['Granza','#8a2a1c',0],bosco:['Bosque','#33573a',40],oro:['Ocre','#a8752a',60],viola:['Púrpura','#5a2a5c',100],notte:['Noche','#141c38',100]};
 export const REP={frame:['Marcos',CORNICI],hat:['Tocados',CAPI],bg:['Fondos',DRAPPI],set:['Piezas',PEZZI],piano:['Tableros',PIANI],tavolo:['Mesas',TAVOLI]};
-export const EQ0={frame:'legno',hat:'',bg:'ardesia',set:'classico',piano:'quercia',tavolo:'taverna'};
+export const EQ0={frame:'legno',hat:'',bg:'ardesia',set:'torneo',piano:'torneo',tavolo:'torneo'};
 // [id, nome, icona, soglie bronzo/argento/oro, valore, spiegazione]
 const n=x=>Object.keys(x).length;
 export const IMPRESE=[

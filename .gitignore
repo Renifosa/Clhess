@@ -5,3 +5,5 @@ tools/npm/
 *.keystore
 pass.txt
 chiavi/
+arte/out/
+__pycache__/

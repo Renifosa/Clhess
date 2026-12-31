@@ -7,6 +7,7 @@ App Android per imparare gli scacchi, da zero al livello maestro, in italiano, i
 ## Cosa contiene
 
 - **Viaggio:** 7 regioni, 58 lezioni interattive e 194 passi. Il coach Rocco spiega l'idea e risponde alle mosse sbagliate.
+- **Spiegazioni con calma:** una frase alla volta, con frecce e mosse mostrate sulla scacchiera; si va avanti quando si vuole e si può rivedere. Dopo un errore la mossa resta lì, con la risposta dell'avversario e il perché. Il ritmo (Calmo, Normale, Rapido) è in Eroe.
 - **Enigmi:** 8.549 posizioni di Lichess con punteggio adattivo, scelta per tema, Assalto da 3 minuti e quaderno degli errori con ripasso distanziato.
 - **Svago:** 9 minigiochi, ognuno su un'abilità sola: coordinate, giro del Cavallo, catture a catena, otto Donne, guerra dei pedoni, campo minato, memoria, matto lampo e bilancia.
 - **Partita:** 13 avversari da 400 a 2850. Il coach può avvisare quando stai per sbagliare; a fine partita c'è l'analisi mossa per mossa.
@@ -33,6 +34,7 @@ node tools/serve.mjs www 5641        # apre l'app su http://localhost:5641, senz
 node server/locale.mjs               # app e server di gioco insieme (prima: npm install in server/)
 node tools/scena.mjs                 # ricrea www/scena.js da scena/ (prima: npm install in scena/)
 node tools/vless.mjs                 # controlla che le mosse delle lezioni siano legali
+node tools/palco.mjs                 # controlla che frecce e mosse mostrate seguano le frasi, in tre lingue
 node tools/test-elo.mjs              # 127 controlli sul calcolo dell'Elo
 node tools/engcheck.mjs jobs         # controlla le soluzioni con Stockfish
 node tools/lingue.mjs                # rigenera www/en e www/es
@@ -57,6 +59,7 @@ L'app si distribuisce sotto [GPL-3.0](LICENSE), perché include Stockfish.
 - Scene 3D: modellate per questa app con Blender. Texture di [Poly Haven](https://polyhaven.com) (CC0), Terra di [Solar System Scope](https://www.solarsystemscope.com/textures/) (CC BY 4.0) e NASA
 - [three.js](https://threejs.org): MIT
 - Suoni: BigSoundBank e Kenney, CC0
+- Pezzi, scacchiera e tavolo «da torneo»: modello e legni di [Poly Haven](https://polyhaven.com), CC0, resi con `arte/torneo.py`
 - Icone: [game-icons.net](https://game-icons.net), CC BY 3.0
 - Font Grenze Gotisch e Alegreya Sans: OFL
 

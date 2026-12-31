@@ -1,11 +1,11 @@
 import {Chess} from './chess.js';
 const F='abcdefgh';
 export const PN={p:'pedone',n:'cavallo',b:'alfiere',r:'torre',q:'donna',k:'re'};
-export const IMG={set:'classico'};export const pezzo=(p,set=IMG.set)=>set==='piatti'?`pieces/${p}.svg`:`img/p/${set}-${p}.webp`;
+export const IMG={set:'torneo'};export const pezzo=(p,set=IMG.set)=>set==='piatti'?`pieces/${p}.svg`:`img/p/${set}-${p}.webp`;
 export class Board{
   constructor(el,o={}){Board.cur=this;this.set_=o.set||IMG.set;this.el=el;this.o=o;this.flip=!!o.flip;this.pos={};this.sel=null;this.arrows=[];this.marks={};this.stars=new Set();this.last=null;this.enabled=true;
     el.classList.add('board');el.innerHTML='<div class="sqs"></div><svg class="arr" viewBox="0 0 8 8" aria-hidden="true"></svg><div class="pcs"></div><div class="promo" hidden></div>';
-    this.sq=el.children[0];this.svg=el.children[1];this.pcs=el.children[2];this.promo=el.children[3];this.drawSquares();el.classList.toggle('piatti',this.set_==='piatti');el.classList.toggle('nocoord',!!o.nocoord);
+    this.sq=el.children[0];this.svg=el.children[1];this.pcs=el.children[2];this.promo=el.children[3];this.drawSquares();el.classList.toggle('piatti',this.set_==='piatti');el.classList.toggle('torneo',this.set_==='torneo');el.classList.toggle('nocoord',!!o.nocoord);
     el.addEventListener('pointerdown',e=>this.down(e));el.addEventListener('pointermove',e=>this.move(e));el.addEventListener('pointerup',e=>this.up(e));el.addEventListener('pointercancel',()=>this.dropGhost());}
   xy(s){let x=F.indexOf(s[0]),y=8-+s[1];return this.flip?[7-x,7-y]:[x,y]}
   at(e){const r=this.el.getBoundingClientRect();let x=Math.floor((e.clientX-r.left)/r.width*8),y=Math.floor((e.clientY-r.top)/r.height*8);if(x<0||y<0||x>7||y>7)return null;if(this.flip){x=7-x;y=7-y}return F[x]+(8-y)}
@@ -23,9 +23,12 @@ export class Board{
   place(n,s){const [x,y]=this.xy(s);n.style.transform=`translate(${x*100}%,${y*100}%)`;n.style.zIndex=y+1}
   setCoord(v){this.el.classList.toggle('nocoord',!v)}
   paint(){const legal=this.sel&&this.o.legal?this.o.legal(this.sel):[];
-    for(const q of this.sq.children){const s=q.dataset.s;q.classList.toggle('last',!!this.last&&this.last.includes(s));q.classList.toggle('sel',this.sel===s);q.classList.toggle('dot',legal.includes(s));q.classList.toggle('cap',legal.includes(s)&&!!this.pos[s]);q.classList.toggle('star',this.stars.has(s));q.dataset.m=this.marks[s]||''}
-    this.svg.innerHTML=this.arrows.map(([a,b,c])=>{const[x1,y1]=this.xy(a),[x2,y2]=this.xy(b),dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy)||1,ux=dx/l,uy=dy/l,ex=x2+.5-ux*.12,ey=y2+.5-uy*.12,bx=ex-ux*.34,by=ey-uy*.34;return`<g class="a-${c||'g'}"><line x1="${x1+.5+ux*.25}" y1="${y1+.5+uy*.25}" x2="${bx}" y2="${by}"/><polygon points="${ex},${ey} ${bx-uy*.22},${by+ux*.22} ${bx+uy*.22},${by-ux*.22}"/></g>`}).join('')}
-  draw(arrows=[],marks={}){this.arrows=arrows;this.marks=marks;this.paint()}
+    for(const q of this.sq.children){const s=q.dataset.s;q.classList.toggle('last',!!this.last&&this.last.includes(s));q.classList.toggle('sel',this.sel===s);q.classList.toggle('dot',legal.includes(s));q.classList.toggle('cap',legal.includes(s)&&!!this.pos[s]);q.classList.toggle('star',this.stars.has(s));q.dataset.m=(this.marks[s]||'')[0]||''}
+    const lento=this.lento;this.svg.classList.toggle('lento',!!lento);this.svg.innerHTML=this.arrows.map(([a,b,c],i)=>{const[x1,y1]=this.xy(a),[x2,y2]=this.xy(b),dx=x2-x1,dy=y2-y1,l=Math.hypot(dx,dy)||1,ux=dx/l,uy=dy/l,ex=x2+.5-ux*.12,ey=y2+.5-uy*.12,bx=ex-ux*.34,by=ey-uy*.34;return`<g class="a-${c||'g'}"${lento?` style="--i:${Math.min(i,8)}"`:''}><line pathLength="1" x1="${x1+.5+ux*.25}" y1="${y1+.5+uy*.25}" x2="${bx}" y2="${by}"/><polygon points="${ex},${ey} ${bx-uy*.22},${by+ux*.22} ${bx+uy*.22},${by-ux*.22}"/></g>`}).join('')+Object.entries(this.marks).filter(([,m])=>m.length>1).map(([s,m])=>{const[x,y]=this.xy(s);return`<g class="eti e-${m[0]}"><circle cx="${x+.8}" cy="${y+.24}" r=".21"/><text x="${x+.8}" y="${y+.345}">${m.slice(1)}</text></g>`}).join('')}
+  /** lento: le frecce si tracciano una dopo l'altra */
+  draw(arrows=[],marks={},lento=false){this.arrows=arrows;this.marks=marks;this.lento=lento;this.paint()}
+  /** muove un pezzo per far vedere un'idea, senza controllare le regole; 'e1g1+h1f1' muove due pezzi */
+  sposta(u){const p={...this.pos},l=[];for(const m of u.split('+')){const a=m.slice(0,2),b=m.slice(2,4);p[b]=m[4]?p[a][0]+m[4]:p[a];delete p[a];l.push(a,b)}this.last=l.slice(0,2);this.render(p);this.paint()}
   mine(s){return this.pos[s]&&(!this.o.color||this.pos[s][0]===this.o.color())}
   down(e){if(!this.enabled||this.busy)return;const s=this.at(e);if(!s)return;e.preventDefault();if(this.o.onTap){this.o.onTap(s);return}
     if(this.sel&&s!==this.sel&&this.o.legal&&this.o.legal(this.sel).includes(s)){this.try(this.sel,s);return}

@@ -4,7 +4,7 @@ const say=(x,f,a='',m='')=>({t:'say',x,f,a,m});
 const go=(x,f,l,h,y,o={})=>({t:'do',x,f,l,h,y,...o});
 const quiz=(x,o,y,f,a='')=>({t:'quiz',x,o,y,f,a});
 const stars=(x,f,s)=>({t:'stars',x,f,s});
-const play=(x,f,goal,n)=>({t:'play',x,f,goal,n});
+const play=(x,f,goal,n,me)=>({t:'play',x,f,goal,n,me});
 const drill=(theme,n=5)=>({t:'drill',theme,n});
 const S='rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 export const REGIONS=[
@@ -245,7 +245,7 @@ export const REGIONS=[
  {id:'triangolo',n:'La triangolazione',i:'triangle-target',k:'fin',s:[
   say('A volte vuoi la stessa posizione, ma con la mossa all\'avversario. Il tuo Re fa un **triangolo** in tre mosse mentre l\'altro può solo farne due.','8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1','c5d5 d5d4:b d4c4:b c4d5:b'),
   go('Perdi un tempo e vinci.','8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1','Kd5 Kc8 Kd4 Kd8 Kc4 Kc8 Kd5','Rd5, poi indietro in quarta traversa, e di nuovo in d5.','Stessa posizione, ma ora tocca al Nero.',{eq:1}),
-  play('Concludi: promuovi.','2k5/8/p1P5/P2K4/8/8/8/8 b - - 0 1','promote',30),
+  play('Concludi: promuovi.','2k5/8/p1P5/P2K4/8/8/8/8 b - - 0 1','promote',30,'w'),
   drill('pawnEndgame',5)]},
  {id:'fortezza',n:'Le fortezze',i:'stone-tower',k:'dif',s:[
   say('Una **fortezza** è una posizione inferiore ma impenetrabile. Se il nemico non ha modo di progredire, il materiale non conta. Attenzione: i motori spesso danno un vantaggio che in realtà non esiste.','7k/8/6KP/8/8/3B4/8/8 b - - 0 1'),

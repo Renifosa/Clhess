@@ -153,16 +153,12 @@ Ora con posizioni di partite vere. Tema: **|Now with positions from real games. 
 Ottimo lavoro. L'idea è tua: ora cercala nelle partite.|Great work. The idea is yours: now look for it in your games.|Muy buen trabajo. La idea es tuya: ahora búscala en las partidas.
 Fatta. Gli errori sono finiti nel quaderno: li rivedremo insieme, un po' alla volta.|Done. The mistakes have gone into the notebook: we’ll go over them together, a few at a time.|Hecho. Los errores han ido al cuaderno: los repasaremos juntos, poco a poco.
 Torna alla mappa|Back to the map|Volver al mapa
-Non proprio.|Not quite.|No exactamente.
 Fatto in|Done in|Hecho en
 mosse!|moves!|jugadas!
 Fammi guardare...|Let me look...|Déjame mirar...
-Buona mossa, ma cerca l'idea della lezione.|Good move, but look for the idea of the lesson.|Buena jugada, pero busca la idea de la lección.
 Mossa possibile, ma qui stiamo studiando una linea precisa.|A possible move, but here we’re studying one precise line.|Jugada posible, pero aquí estudiamos una línea precisa.
 Suggerimento:|Hint:|Pista:
-Non è questa. Riprova: che cosa risponderebbe l'avversario?|Not this one. Try again: what would your opponent reply?|No es esta. Prueba otra vez: ¿qué respondería el rival?
 Anche questa funziona!|This one works too!|¡Esta también funciona!
-Bene! E adesso?|Good! And now?|¡Bien! ¿Y ahora?
 Suggerimento|Hint|Pista
 Scacco matto!|Checkmate!|¡Jaque mate!
 Promozione riuscita!|Pawn promoted!|¡Peón coronado!
@@ -183,16 +179,12 @@ Continua|Continue|Continuar
 . Tocca a te: che cosa giocò il|. Your turn: what was played by|. Te toca: ¿qué jugaron las
 Bianco|White|Blancas
 Nero|Black|Negras
-Guarda le prime mosse...|Watch the first moves...|Mira las primeras jugadas...
-Ecco la soluzione.|Here’s the solution.|Esta es la solución.
 Esatto!|Exactly!|¡Exacto!
 Temi: **|Themes: **|Temas: **
 Difficoltà|Difficulty|Dificultad
-Giusto. Continua...|Right. Keep going...|Correcto. Sigue...
 Non è questa.|Not this one.|No es esta.
 Soluzione|Solution|Solución
 Muove il **|To move: **|Juegan **
-**. Trova la mossa migliore.|**. Find the best move.|**. Encuentra la mejor jugada.
 Guarda questo pezzo.|Look at this piece.|Mira esta pieza.
 Rating enigmi|Puzzle rating|Puntuación de problemas
 Con il suggerimento il rating non cambia.|With a hint the rating doesn’t change.|Con la pista la puntuación no cambia.
@@ -700,3 +692,45 @@ Vinte, patte, perse|Won, drawn, lost|Ganadas, tablas, perdidas
 , provvisorio|, provisional|, provisional
 Mi collego al server di gioco…|Connecting to the game server…|Conectando con el servidor de juego…
 Aperto su un altro schermo|Open on another screen|Abierto en otra pantalla
+// Ritmo delle spiegazioni
+gioca **|plays **|juegan **
+Il|~|~
+Mossa ▶|Move ▶|Jugada ▶
+Mossa successiva|Next move|Jugada siguiente
+Mossa precedente|Previous move|Jugada anterior
+Prima muove il|First to move:|Primero juegan
+Sono pronto|I’m ready|Estoy listo
+C'è una mossa più forte.|There’s a stronger move.|Hay una jugada más fuerte.
+Così la partita finisce patta.|This way the game ends in a draw.|Así la partida acaba en tablas.
+Controlla scacchi, catture e minacce.|Check for checks, captures and threats.|Revisa jaques, capturas y amenazas.
+Con calma.|Take your time.|Con calma.
+Non è questa. Vediamo perché...|Not this one. Let’s see why...|No es esta. Veamos por qué...
+Giusto!|Right!|¡Correcto!
+**. E adesso?|**. And now?|**. ¿Y ahora?
+risponde **|replies **|responden **
+**: trova la mossa migliore.|**: find the best move.|**: encuentra la mejor jugada.
+**. Ora tocca a te, col **|**. Now it’s your turn, playing **|**. Ahora te toca, con **
+ha appena giocato **|just played **|acaban de jugar **
+Rivedi la soluzione, mossa per mossa|Review the solution, move by move|Repasa la solución, jugada a jugada
+Risolto, con qualche tentativo.|Solved, after a few tries.|Resuelto, con algún intento.
+Guarda le prime mosse. Puoi fermarle quando vuoi.|Watch the first moves. You can pause them whenever you like.|Mira las primeras jugadas. Puedes pausarlas cuando quieras.
+Una mossa|One move|Una jugada
+❚❚ Pausa|❚❚ Pause|❚❚ Pausa
+▶ Riprendi|▶ Resume|▶ Seguir
+**. Mossa|**. Move|**. Jugada
+Bene! Ora tocca al|Good! Now it’s the turn of|¡Bien! Ahora juegan
+Riproviamo. Con calma: che cosa risponderebbe l'avversario?|Let’s try again. Take your time: what would your opponent reply?|Probemos otra vez. Con calma: ¿qué respondería el rival?
+Segui la freccia:|Follow the arrow:|Sigue la flecha:
+Buona mossa, ma qui cerchiamo l'idea della lezione.|Good move, but here we’re looking for the idea of the lesson.|Buena jugada, pero aquí buscamos la idea de la lección.
+Non proprio: la risposta giusta è quella verde.|Not quite: the right answer is the green one.|No exactamente: la respuesta correcta es la verde.
+↻ Rivedi|↻ Replay|↻ Repetir
+Da ricordare|To remember|Para recordar
+Calmo|Calm|Tranquilo
+Ritmo delle spiegazioni|Pace of explanations|Ritmo de las explicaciones
+Staunton da torneo|Tournament Staunton|Staunton de torneo
+Acero e palissandro|Maple and rosewood|Arce y palisandro
+Tavolo da studio|Study table|Mesa de estudio
+Rileggi la richiesta e guarda bene i pezzi: quando sei pronto, riprova.|Read the request again and look closely at the pieces: when you’re ready, try again.|Vuelve a leer la petición y mira bien las piezas: cuando quieras, prueba otra vez.
+: scacchi, legni e luci di Poly Haven, CC0, resi per questa app con Blender.|: chess set, woods and lights by Poly Haven, CC0, rendered for this app with Blender.|: ajedrez, maderas y luces de Poly Haven, CC0, renderizados para esta app con Blender.
+Scacco matto: stavolta ha vinto l'avversario.|Checkmate: this time your opponent won.|Jaque mate: esta vez ha ganado el rival.
+Il pedone è perso: non si può più promuovere.|The pawn is lost: you can’t promote any more.|Has perdido el peón: ya no se puede coronar.

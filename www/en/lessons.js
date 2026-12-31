@@ -4,7 +4,7 @@ const say=(x,f,a='',m='')=>({t:'say',x,f,a,m});
 const go=(x,f,l,h,y,o={})=>({t:'do',x,f,l,h,y,...o});
 const quiz=(x,o,y,f,a='')=>({t:'quiz',x,o,y,f,a});
 const stars=(x,f,s)=>({t:'stars',x,f,s});
-const play=(x,f,goal,n)=>({t:'play',x,f,goal,n});
+const play=(x,f,goal,n,me)=>({t:'play',x,f,goal,n,me});
 const drill=(theme,n=5)=>({t:'drill',theme,n});
 const S='rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 export const REGIONS=[
@@ -245,7 +245,7 @@ export const REGIONS=[
  {id:'triangolo',n:'Triangulation',i:'triangle-target',k:'fin',s:[
   say('Sometimes you want the same position, but with your opponent to move. Your king makes a **triangle** in three moves while the other can only shuffle in two.','8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1','c5d5 d5d4:b d4c4:b c4d5:b'),
   go('Lose a move and win.','8/2k5/p1P5/P1K5/8/8/8/8 w - - 0 1','Kd5 Kc8 Kd4 Kd8 Kc4 Kc8 Kd5','Kd5, then back to the fourth rank, and to d5 again.','Same position, but now it’s Black’s turn.',{eq:1}),
-  play('Finish it: promote.','2k5/8/p1P5/P2K4/8/8/8/8 b - - 0 1','promote',30),
+  play('Finish it: promote.','2k5/8/p1P5/P2K4/8/8/8/8 b - - 0 1','promote',30,'w'),
   drill('pawnEndgame',5)]},
  {id:'fortezza',n:'Fortresses',i:'stone-tower',k:'dif',s:[
   say('A **fortress** is an inferior but impenetrable position. If the enemy has no way to make progress, material doesn’t count. Beware: engines often show an advantage that doesn’t really exist.','7k/8/6KP/8/8/3B4/8/8 b - - 0 1'),
