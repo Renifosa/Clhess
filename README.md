@@ -2,7 +2,7 @@
 
 App per iPhone, iPad, PC, Mac e Android per imparare gli scacchi, da zero al livello maestro, in italiano, inglese e spagnolo. Funziona offline, senza account né pubblicità. La rete serve soltanto per giocare contro altre persone.
 
-**iPhone, iPad, PC e Mac:** <https://renifosa.github.io/Clhess/>. l'app si apre dal browser all'indirizzo del server e si installa da lì (su iPhone: Safari, Condividi, Aggiungi alla schermata Home). Dopo la prima apertura funziona senza rete. L'indirizzo esiste solo dopo la pubblicazione: vedi [`server/`](server/README.md).
+**iPhone, iPad, PC e Mac:** <https://renifosa.github.io/Clhess/>. L'app si apre dal browser e si installa da lì (su iPhone: Safari, Condividi, Aggiungi alla schermata Home). Dopo la prima apertura funziona senza rete. Per giocare contro altre persone serve anche il server: vedi [`server/`](server/README.md).
 
 **In casa, senza pubblicare nulla:** apri `gioca-in-casa.cmd` sul PC (serve [Node](https://nodejs.org)) e vai con gli altri dispositivi all'indirizzo che compare.
 
