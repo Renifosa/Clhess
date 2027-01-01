@@ -1,11 +1,13 @@
 // Partite tra persone: la sala d'attesa, la partita in rete e il risultato. Decide tutto l'arbitro (server/), qui si mostra soltanto.
-import {Chess,legalFrom} from '../board.js';import {Campo,schermo} from './campo.js';import {Rete} from '../rete.js';
+import {Chess,legalFrom} from '../board.js';import {Campo,schermo} from './campo.js';import {Rete} from '../rete.js';import * as Tel from '../telefono.js';
 // Dopo la pubblicazione del server scrivi qui il suo indirizzo, per esempio wss://regno64.nome.workers.dev/gioco
 export const SERVER='';
 const altro=c=>c==='w'?'b':'w';
 export function online(X){const{$,ic,st,save,sheet,unsheet,openScr,closeOver,toast,esc,render,num,registra,sincro,festa,beep,modal,msg,campo}=X;
  let rete=null,io=null,attesa=null,P=null,campo_=null,stanza=false,ore=null,ctrl=0;const G={modo:st().rete.modo||'libera',tl:'0',tg:'10+5'};
- const locale=location.protocol==='http:',dove=()=>st().rete.server||SERVER||(locale?`ws://${location.host}/gioco`:'');
+ const locale=location.protocol==='http:',dove=()=>st().rete.server||SERVER||(window.Android?'':`${locale?'ws':'wss'}://${location.host}/gioco`);
+ // l'invito è un indirizzo che si apre su qualunque dispositivo; sul web l'app sta allo stesso indirizzo del server
+ const link=c=>dove().replace(/^ws/,'http').replace(/\/gioco$/,'/')+'?p='+c;let entra='';
  const chiave=()=>{const r=st().rete;if(!/^[0-9a-f]{64}$/.test(r.chiave||'')){r.chiave=[...crypto.getRandomValues(new Uint8Array(32))].map(x=>x.toString(16).padStart(2,'0')).join('');save()}return r.chiave};
  const gioca=()=>!!P&&!P.finita;
  function collega(){if(!dove())return;if(!rete)rete=new Rete({url:dove(),chiave:chiave(),nome:()=>st().nome||'',stato,su:m=>H[m.t]?.(m)});rete.apri()}
@@ -16,7 +18,7 @@ export function online(X){const{$,ic,st,save,sheet,unsheet,openScr,closeOver,toa
  const mieiDati=()=>!rete?.viva?'<p class="dim sm">Conectando con el servidor de juego…</p>':io?`<div class="row due"><div><small>Elo en línea${io.provvisorio?', provisional':''}</small><b class="elog">${io.elo}</b></div><div><small>Ganadas, tablas, perdidas</small><b class="elog">${io.v} · ${io.x} · ${io.s}</b></div></div>`:'';
  function sala(){stanza=true;const gara=G.modo==='gara',off=rete?.viva?'':'disabled';
   if(!dove())return sheet(`<h1>Contra una persona</h1><p>Para jugar con otros hace falta un servidor que haga de árbitro, y esta copia de la app aún no conoce ninguno.</p><p class="sm dim">Si quien te dio la app tiene uno en marcha, pega aquí la dirección. Empieza por wss://</p><input id="srv" placeholder="wss://…/gioco" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Dirección del servidor"><button class="btn red" data-a="oserver">Conectar</button><button class="btn gh" data-a="unsheet">Cerrar</button>`);
-  sheet(`<h1>Contra una persona</h1>${attesa?`<div class="att">${attesa.codice?`<p>Dale este código a tu amigo</p><output>${attesa.codice}</output><button class="btn gh" data-a="ocopia">Copiar el código</button>`:`<p>Busco un rival…</p><output id="att"></output>`}<button class="btn gh" data-a="oferma">Cancelar la búsqueda</button></div>`:`
+  sheet(`<h1>Contra una persona</h1>${attesa?`<div class="att">${attesa.codice?`<p>Dale este código a tu amigo</p><output>${attesa.codice}</output><p class="sm dim">Con el enlace juega desde iPhone, Android u ordenador, sin instalar nada. Puedes cambiar de app para enviarlo: la invitación vale una hora.</p><button class="btn red" data-a="oinvia">Enviar la invitación</button><button class="btn gh" data-a="ocopia">Copiar el código</button>`:attesa.amico?`<p>Tu amigo no está conectado ahora mismo. La partida empieza sola en cuanto vuelva a abrir la app.</p><output id="att"></output>`:`<p>Busco un rival…</p><output id="att"></output>`}<button class="btn gh" data-a="oferma">Cancelar la búsqueda</button></div>`:`
 <div><label for="onm">Cómo te ven los demás</label><input id="onm" maxlength="16" autocomplete="off" value="${esc((st().nome||'').slice(0,16))}" placeholder="Invitado"></div>
 ${chips('modo',[['libera','Entrenamiento'],['gara','Competitiva']],G.modo)}<p class="sm dim">${gara?'Con reloj y sin ayudas. Cuenta para el Elo en línea y para tu ficha FIDE.':'El Elo no cambia. Podéis retirar jugadas si estáis de acuerdo.'}</p>
 ${chips(gara?'tg':'tl',gara?[['5+3','5+3'],['10+5','10+5'],['15+10','15+10']]:[['0','Sin reloj'],['10+5','10+5'],['15+10','15+10']],gara?G.tg:G.tl)}
@@ -26,9 +28,9 @@ ${chips(gara?'tg':'tl',gara?[['5+3','5+3'],['10+5','10+5'],['15+10','15+10']]:[[
  const nome=()=>{const e=$('#onm');if(e&&e.value.trim()!==(st().nome||'').slice(0,16)){st().nome=e.value.trim();save()}rete.manda({t:'nome',nome:st().nome||''})};
  const tempo=()=>G.modo==='gara'?G.tg:G.tl;
  // ---------- messaggi dell'arbitro
- const H={io(m){io=m;sincro(m);aggiorna();clearTimeout(ctrl);
+ const H={io(m){io=m;sincro(m);aggiorna();if(entra){rete.manda({t:'codice',codice:entra});entra=''}clearTimeout(ctrl);
    // subito dopo, l'arbitro manda la partita aperta: se non arriva, è finita mentre eravamo scollegati
-   ctrl=setTimeout(()=>{if(!rete?.viva)return;if(gioca()&&!P.vista){P.finita=true;P.corre=false;toast('La partida terminó mientras estabas desconectado');campo_?scrivi():render()}if(st().rete.id&&!gioca()){st().rete.id='';save()}},1500)},attesa(){attesa={q:Date.now()};sala()},invito(m){attesa={codice:m.codice,q:Date.now()};sala()},annullata(){attesa=null;aggiorna()},
+   ctrl=setTimeout(()=>{if(!rete?.viva)return;if(gioca()&&!P.vista){P.finita=true;P.corre=false;toast('La partida terminó mientras estabas desconectado');campo_?scrivi():render()}if(st().rete.id&&!gioca()){st().rete.id='';save()}},1500)},attesa(m){attesa={q:Date.now(),amico:m.amico};sala()},invito(m){attesa={codice:m.codice,q:Date.now()};m.ancora?aggiorna():sala()},annullata(){attesa=null;aggiorna()},
   errore(m){toast({codice:'Código no válido o caducado',tuo:'Este es tu código: dáselo a un amigo',limite:'Como máximo dos competitivas al día con la misma persona. Probad en entrenamiento.',occupato:'Ya tienes una partida en curso'}[m.m]||'No ha funcionado, inténtalo otra vez')},
   partita(m){const nuova=!P||P.id!==m.id;attesa=null;const c=new Chess();for(const x of m.mosse)c.move(x);P={...m,c,t0:performance.now(),turno:c.turn(),finita:false,offerto:m.offerta,invio:false,vista:true};st().rete.id=m.id;save();
    if(nuova){stanza=false;closeOver();unsheet();apri();toast(`${m.avv.nome}: juegas con ${m.colore==='w'?'Blancas':'Negras'}`)}else if(campo_){campo_.set(c.fen(),{last:ultima(),anim:false});scrivi();if(m.ritirata)toast('Jugada retirada')}else render()},
@@ -57,11 +59,14 @@ ${chips(gara?'tg':'tl',gara?[['5+3','5+3'],['10+5','10+5'],['15+10','15+10']]:[[
  const azioni={sala(){if(gioca())return campo_||apri();collega();sala()},ancora(){closeOver();unsheet();collega();sala()},
   osc(v,el){G[el.dataset.g]=v;if(el.dataset.g==='modo'){st().rete.modo=v;save()}const e=$('#onm');if(e){st().nome=e.value.trim();save()}sala()},
   ocerca(){nome();rete.manda({t:'cerca',modo:G.modo,tempo:tempo()})},ocrea(){nome();rete.manda({t:'crea',modo:G.modo,tempo:tempo()})},ocodice(){const c=$('#ocod').value.trim();if(!c)return toast('Escribe el código');nome();rete.manda({t:'codice',codice:c})},
-  oferma(){rete.manda({t:'annulla'})},ocopia(){navigator.clipboard?.writeText(attesa.codice).then(()=>toast('Copiado'),()=>toast('No se pudo copiar: escríbelo a mano'))},
+  oferma(){rete.manda({t:'annulla'})},async ocopia(){toast(await Tel.copia(attesa.codice,modal.firstChild)?'Copiado':'No se pudo copiar: escríbelo a mano')},
+  async oinvia(){const r=await Tel.condividi(`¿Jugamos al ajedrez? ${link(attesa.codice)}`,modal.firstChild);if(r!=='inviato')toast(r?'Enlace copiado: pégalo en un mensaje':'No se pudo copiar: escríbelo a mano')},
   oserver(){let u;try{u=new URL($('#srv').value.trim())}catch{}if(!u||!(u.protocol==='wss:'||locale&&u.protocol==='ws:'))return toast('La dirección debe empezar por wss://');if(u.pathname==='/')u.pathname='/gioco';st().rete.server=u.href;save();rete?.chiudi();rete=null;collega();sala()},
   ostacca(){st().rete.server='';save();rete?.chiudi();rete=null;io=null;attesa=null;if(dove())collega();sala()},
   opatta(){manda({t:'offri',k:'patta'})},oritira(){manda({t:'offri',k:'indietro'})},ogira(){campo_?.setFlip(!campo_.flip)},osi(){manda({t:'rispondi',si:true});P.offerto=null;scrivi()},ono(){manda({t:'rispondi',si:false});P.offerto=null;scrivi()},
   oresa(){const poche=P.c.history().length<2;sheet(`<h2>¿Abandonas la partida?</h2><p>${poche?'Con menos de dos jugadas se anula.':P.modo==='gara'?'Contará como derrota.':'Es un entrenamiento: el Elo no cambia.'}</p><button class="btn red" data-a="oresasi">Abandonar</button><button class="btn gh" data-a="unsheet">Seguir jugando</button>`)},oresasi(){unsheet();manda({t:'abbandona'})},oris(){risultato()}};
- return{azioni,gioca,cerca:()=>!!attesa,avv:()=>P?.avv.nome,chiusa(){stanza=false},
+ return{azioni,gioca,
+  /** aperta da un invito */
+  invito(c){if(rete?.viva){nome();rete.manda({t:'codice',codice:c});return}entra=c;stanza=true;collega();sala()},cerca:()=>!!attesa,avv:()=>P?.avv.nome,chiusa(){stanza=false},
   /** riprende una partita lasciata aperta */
   avvio(){if(st().rete.id)collega()},stacca(){rete?.chiudi();rete=null}}}

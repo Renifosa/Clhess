@@ -2,6 +2,11 @@ name = "regno64"
 main = "src/worker.js"
 compatibility_date = "2026-09-01"
 
+# lo stesso indirizzo serve l'app (iPhone, PC, Android) e fa da arbitro
+[assets]
+directory = "sito"
+run_worker_first = ["/gioco"]
+
 [[durable_objects.bindings]]
 name = "SALA"
 class_name = "Sala"

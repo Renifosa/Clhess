@@ -789,3 +789,26 @@ variante pronta|line ready|variante lista
 Ripasso delle aperture|Opening review|Repaso de aperturas
 Riprendi dal passo|Continue from step|Continuar desde el paso
 giorni|days|días
+// 3.3: iPhone, PC, inviti
+Un amico ti aspetta per giocare.|A friend is waiting to play.|Un amigo te espera para jugar.
+Scegli da dove parti e si comincia.|Choose where you start, and off you go.|Elige desde dónde empiezas y a jugar.
+Installa Regno 64|Install Regno 64|Instalar Regno 64
+A schermo intero e senza rete|Full screen, works offline|A pantalla completa y sin conexión
+Nascondi|Hide|Ocultar
+Mettila sulla schermata Home|Put it on your Home Screen|Ponla en la pantalla de inicio
+In Safari tocca|In Safari, tap|En Safari, toca
+Condividi|Share|Compartir
+, il quadrato con la freccia. Se non lo vedi, è nel menu con i tre puntini.|, the square with an arrow. If you can’t see it, it’s in the three-dot menu.|, el cuadrado con la flecha. Si no lo ves, está en el menú de los tres puntos.
+Scegli|Choose|Elige
+Aggiungi alla schermata Home|Add to Home Screen|Añadir a pantalla de inicio
+Conferma con|Confirm with|Confirma con
+Aggiungi|Add|Añadir
+e apri l'app dalla sua icona.|and open the app from its icon.|y abre la app desde su icono.
+Conviene farlo adesso: i progressi fatti in Safari non passano da soli all'app installata.|Best to do it now: progress made in Safari doesn’t move to the installed app on its own.|Conviene hacerlo ahora: el progreso hecho en Safari no pasa solo a la app instalada.
+I progressi fatti in Safari non passano da soli: prima tocca Copia backup, poi nell'app installata vai in Eroe e scegli Ripristina.|Progress made in Safari doesn’t move on its own: first tap Copy backup, then in the installed app go to Hero and choose Restore.|El progreso hecho en Safari no pasa solo: primero toca Copiar respaldo, luego en la app instalada ve a Héroe y elige Restaurar.
+Ho capito|Got it|Entendido
+Con il link gioca da iPhone, Android o computer, senza installare nulla. Puoi cambiare app per mandarlo: l'invito resta valido un'ora.|With the link they can play on iPhone, Android or a computer, with nothing to install. You can switch apps to send it: the invite stays valid for an hour.|Con el enlace juega desde iPhone, Android u ordenador, sin instalar nada. Puedes cambiar de app para enviarlo: la invitación vale una hora.
+Manda l'invito|Send the invite|Enviar la invitación
+Il tuo amico non è collegato in questo momento. La partita parte da sola appena riapre l'app.|Your friend isn’t connected right now. The game starts by itself as soon as they reopen the app.|Tu amigo no está conectado ahora mismo. La partida empieza sola en cuanto vuelva a abrir la app.
+Giochiamo a scacchi?|Fancy a game of chess?|¿Jugamos al ajedrez?
+Link copiato: incollalo in un messaggio|Link copied: paste it into a message|Enlace copiado: pégalo en un mensaje

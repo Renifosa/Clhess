@@ -1,8 +1,12 @@
 # Regno 64
 
-App Android per imparare gli scacchi, da zero al livello maestro, in italiano, inglese e spagnolo. Funziona offline, senza account né pubblicità. La rete serve soltanto per giocare contro altre persone.
+App per iPhone, iPad, PC, Mac e Android per imparare gli scacchi, da zero al livello maestro, in italiano, inglese e spagnolo. Funziona offline, senza account né pubblicità. La rete serve soltanto per giocare contro altre persone.
 
-**Installazione:** scarica [`apk/Regno64.apk`](apk/Regno64.apk) sul telefono (Android 8 o successivo), aprilo e consenti l'installazione da questa origine quando Android lo chiede.
+**iPhone, iPad, PC e Mac:** l'app si apre dal browser all'indirizzo del server e si installa da lì (su iPhone: Safari, Condividi, Aggiungi alla schermata Home). Dopo la prima apertura funziona senza rete. L'indirizzo esiste solo dopo la pubblicazione: vedi [`server/`](server/README.md).
+
+**In casa, senza pubblicare nulla:** apri `gioca-in-casa.cmd` sul PC (serve [Node](https://nodejs.org)) e vai con gli altri dispositivi all'indirizzo che compare.
+
+**Android:** scarica [`apk/Regno64.apk`](apk/Regno64.apk) sul telefono (Android 8 o successivo), aprilo e consenti l'installazione da questa origine quando Android lo chiede.
 
 ## Cosa contiene
 
@@ -16,7 +20,7 @@ App Android per imparare gli scacchi, da zero al livello maestro, in italiano, i
 - **Svago:** 9 minigiochi, ognuno su un'abilità sola: coordinate, giro del Cavallo, catture a catena, otto Donne, guerra dei pedoni, campo minato, memoria, matto lampo e bilancia.
 - **Partita:** 13 avversari da 400 a 2850. Il coach può avvisare quando stai per sbagliare; a fine partita c'è l'analisi mossa per mossa.
 - **Dove giochi:** cinque scene 3D (soggiorno, pirati, castello dello stregone, piramide, satellite), la taverna con i pezzi della Bottega e una scacchiera classica senza suoni né effetti. L'audio si spegne o si regola, ambiente e pezzi separati.
-- **Contro una persona:** allenamento (l'Elo non cambia) o competitiva con orologio, contro chi capita o con un codice da dare a un amico. Serve un server: vedi [`server/`](server/README.md).
+- **Contro una persona:** allenamento (l'Elo non cambia) o competitiva con orologio, contro chi capita o con un link da mandare a un amico. iPhone, PC e Android giocano tra loro. Serve un server: vedi [`server/`](server/README.md).
 - **Eroe:** foto profilo, cornici, copricapi, pezzi, scacchiere e tavoli da sbloccare con le monete che si guadagnano giocando. 14 imprese in bronzo, argento e oro. Non ci sono acquisti con denaro vero.
 
 - **Lingue:** all'avvio l'app segue la lingua del telefono; si cambia in Eroe, Impostazioni. I progressi restano. Anche la notazione cambia: Cf3 in italiano e spagnolo, Nf3 in inglese.
@@ -35,7 +39,8 @@ Serve Node 20 o successivo.
 
 ```
 node tools/serve.mjs www 5641        # apre l'app su http://localhost:5641, senza online
-node server/locale.mjs               # app e server di gioco insieme (prima: npm install in server/)
+node server/locale.mjs               # app e server di gioco insieme su http://localhost:5650 (prima: npm install in server/)
+node tools/web.mjs                   # prepara in server/sito la versione installabile da browser
 node tools/scena.mjs                 # ricrea www/scena.js da scena/ (prima: npm install in scena/)
 node tools/vless.mjs                 # controlla che le mosse delle lezioni siano legali
 node tools/palco.mjs                 # controlla che frecce e mosse mostrate seguano le frasi, in tre lingue

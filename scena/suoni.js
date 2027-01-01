@@ -1,10 +1,13 @@
 // Registrazioni vere in CC0 (BigSoundBank, Kenney). Due volumi separati: ambiente e pezzi. Tutto si puo' spegnere.
 const POSA={soggiorno:'legno',pirati:'legno',stregone:'pietra',piramide:'pietra',satellite:'metallo'};
 export class Suoni{
-  constructor(){this.on=true;this.va=.5;this.vm=.7;this.buf={};this.n=null;document.addEventListener('visibilitychange',()=>{if(this.c)document.hidden?this.c.suspend():this.on&&this.c.resume()})}
+  constructor(){this.on=true;this.va=.5;this.vm=.7;this.buf={};this.n=null;document.addEventListener('visibilitychange',()=>{if(this.c)document.hidden?this.c.suspend():this.on&&this.c.resume().catch(()=>{})});
+    // su iPhone una telefonata o un'altra app interrompono l'audio: riparte al primo tocco
+    document.addEventListener('pointerup',()=>{if(this.c&&this.on&&!document.hidden&&this.c.state!=='running')this.c.resume().catch(()=>{})})}
   imposta({on=this.on,ambiente=this.va,mosse=this.vm}){this.on=on;this.va=ambiente;this.vm=mosse;if(on)this.sveglia();if(!this.c)return;const t=this.c.currentTime;this.ga.gain.setTargetAtTime(on?ambiente:0,t,.12);this.gm.gain.setTargetAtTime(on?mosse:0,t,.05);if(on)this.ambiente(this.n);else setTimeout(()=>{if(!this.on)this.c.suspend()},500)}
   // il contesto audio nasce solo dopo un tocco e solo se l'audio e' acceso
-  sveglia(){if(!this.on)return;if(this.c){if(this.c.state==='suspended')this.c.resume();return}const c=this.c=new(window.AudioContext||window.webkitAudioContext)();this.ga=c.createGain();this.gm=c.createGain();this.ga.gain.value=this.va;this.gm.gain.value=this.vm;this.ga.connect(c.destination);this.gm.connect(c.destination);if(this.n)this.ambiente(this.n);for(const k of['legno','pietra','metallo'])if(Object.values(POSA).includes(k)&&POSA[this.n]===k)for(let i=1;i<4;i++)this.carica(k+i)}
+  sveglia(){if(!this.on)return;if(this.c){if(this.c.state!=='running')this.c.resume().catch(()=>{});return}let c;try{c=this.c=new(window.AudioContext||window.webkitAudioContext)()}catch{this.on=false;return} // senza audio la scena va avanti lo stesso
+    this.ga=c.createGain();this.gm=c.createGain();this.ga.gain.value=this.va;this.gm.gain.value=this.vm;this.ga.connect(c.destination);this.gm.connect(c.destination);if(this.n)this.ambiente(this.n);for(const k of['legno','pietra','metallo'])if(Object.values(POSA).includes(k)&&POSA[this.n]===k)for(let i=1;i<4;i++)this.carica(k+i)}
   carica(n){return this.buf[n]??=fetch(`scene/s/${n}.m4a`).then(r=>{if(!r.ok)throw r.status;return r.arrayBuffer()}).then(b=>this.c.decodeAudioData(b)).catch(()=>{delete this.buf[n];return null})}
   async colpo(n,g=1,v=1,quando=0){if(!this.on||!this.c||!this.vm)return;const t0=this.c.currentTime+quando,b=await this.carica(n);if(!b)return;const s=this.c.createBufferSource(),k=this.c.createGain();s.buffer=b;s.playbackRate.value=v;k.gain.value=g;s.connect(k);k.connect(this.gm);s.start(Math.max(t0,this.c.currentTime))}
   posa(n,p){const v={p:1.12,n:1,b:1,r:.94,q:.9,k:.86}[p]||1;this.colpo((POSA[n]||'legno')+(1+Math.floor(Math.random()*3)),.8+Math.random()*.15,v*(.97+Math.random()*.06))}

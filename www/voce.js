@@ -4,7 +4,7 @@ let giro=0,att=null,tasto=null;
 export const puo=()=>!!(A?.parla||S);
 const pulisci=t=>String(t).replace(/<small class="cr">.*?<\/small>/g,' ').replace(/<br>/g,'. ').replace(/<[^>]+>/g,' ').replace(/\*\*/g,'').replace(/&amp;/g,'&').replace(/&#?\w+;/g,' ').replace(/\s+/g,' ').trim();
 // la sintesi ha un limite di lunghezza: si spezza a fine frase
-const frasi=t=>{const o=[];let s='';for(const f of t.split(/(?<=[.!?…»])\s+/)){if(s&&(s+f).length>600){o.push(s);s=''}s+=(s?' ':'')+f}if(s)o.push(s);return o};
+const frasi=t=>{const o=[];let s='';for(const f of (t.match(/[^.!?…»]*(?:[.!?…»]+(?=\s|$)|[.!?…»]+|$)/g)||[]).reduce((a,x)=>{if(!x)return a;const u=a.length-1;if(a.length&&!/^\s/.test(x))a[u]+=x;else a.push(x);return a},[]).map(x=>x.trim()).filter(Boolean)){if(s&&(s+f).length>600){o.push(s);s=''}s+=(s?' ':'')+f}if(s)o.push(s);return o};
 window.onVoce=(id,esito)=>{if(att&&att.id===id)att.ok(esito)};
 const una=(t,vel)=>new Promise(ok=>{const id=String(++giro);att={id,ok};
   if(A?.parla)return A.parla(t,L(),vel,id);

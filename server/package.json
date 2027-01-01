@@ -1,1 +1,1 @@
-{"name":"regno64-online","private":true,"type":"module","scripts":{"locale":"node locale.mjs","prove":"node --test prove/","pubblica":"wrangler deploy"},"devDependencies":{"wrangler":"^4","ws":"^8"}}
+{"name":"regno64-online","private":true,"type":"module","scripts":{"locale":"node locale.mjs","prove":"node --test prove/","casa":"node casa.mjs","pubblica":"node ../tools/web.mjs && wrangler deploy"},"devDependencies":{"wrangler":"^4","ws":"^8"}}
