@@ -5,7 +5,7 @@ export const SERVER='';
 const altro=c=>c==='w'?'b':'w';
 export function online(X){const{$,ic,st,save,sheet,unsheet,openScr,closeOver,toast,esc,render,num,registra,sincro,festa,beep,modal,msg,campo}=X;
  let rete=null,io=null,attesa=null,P=null,campo_=null,stanza=false,ore=null,ctrl=0;const G={modo:st().rete.modo||'libera',tl:'0',tg:'10+5'};
- const locale=location.protocol==='http:',dove=()=>st().rete.server||SERVER||(window.Android?'':`${locale?'ws':'wss'}://${location.host}/gioco`);
+ const locale=location.protocol==='http:',dove=()=>st().rete.server||SERVER||(window.Android||/\.github\.io$/.test(location.hostname)?'':`${locale?'ws':'wss'}://${location.host}/gioco`);
  // l'invito è un indirizzo che si apre su qualunque dispositivo; sul web l'app sta allo stesso indirizzo del server
  const link=c=>dove().replace(/^ws/,'http').replace(/\/gioco$/,'/')+'?p='+c;let entra='';
  const chiave=()=>{const r=st().rete;if(!/^[0-9a-f]{64}$/.test(r.chiave||'')){r.chiave=[...crypto.getRandomValues(new Uint8Array(32))].map(x=>x.toString(16).padStart(2,'0')).join('');save()}return r.chiave};

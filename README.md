@@ -2,7 +2,7 @@
 
 App per iPhone, iPad, PC, Mac e Android per imparare gli scacchi, da zero al livello maestro, in italiano, inglese e spagnolo. Funziona offline, senza account né pubblicità. La rete serve soltanto per giocare contro altre persone.
 
-**iPhone, iPad, PC e Mac:** l'app si apre dal browser all'indirizzo del server e si installa da lì (su iPhone: Safari, Condividi, Aggiungi alla schermata Home). Dopo la prima apertura funziona senza rete. L'indirizzo esiste solo dopo la pubblicazione: vedi [`server/`](server/README.md).
+**iPhone, iPad, PC e Mac:** <https://renifosa.github.io/Clhess/>. l'app si apre dal browser all'indirizzo del server e si installa da lì (su iPhone: Safari, Condividi, Aggiungi alla schermata Home). Dopo la prima apertura funziona senza rete. L'indirizzo esiste solo dopo la pubblicazione: vedi [`server/`](server/README.md).
 
 **In casa, senza pubblicare nulla:** apri `gioca-in-casa.cmd` sul PC (serve [Node](https://nodejs.org)) e vai con gli altri dispositivi all'indirizzo che compare.
 
@@ -41,6 +41,7 @@ Serve Node 20 o successivo.
 node tools/serve.mjs www 5641        # apre l'app su http://localhost:5641, senza online
 node server/locale.mjs               # app e server di gioco insieme su http://localhost:5650 (prima: npm install in server/)
 node tools/web.mjs                   # prepara in server/sito la versione installabile da browser
+node tools/pagine.mjs                # la mette nel ramo gh-pages, pubblicato da GitHub Pages
 node tools/scena.mjs                 # ricrea www/scena.js da scena/ (prima: npm install in scena/)
 node tools/vless.mjs                 # controlla che le mosse delle lezioni siano legali
 node tools/palco.mjs                 # controlla che frecce e mosse mostrate seguano le frasi, in tre lingue
