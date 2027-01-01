@@ -117,3 +117,5 @@ input,select,textarea{font:inherit;color:var(--iv);background:#150c07;box-shadow
 .torneo .pc img{width:122%;left:-11%;top:-59.5%}
 .scr>.bw:not(.gio)~#msg .bub{font-size:19px;line-height:1.38}.passi{min-height:46px}
 .carta small{color:#432a14}.carta .ste u:not(.on){color:#432a1466}.ant img[src$=".svg"]{width:54px;height:54px}
+
+.voce{opacity:.75}.voce.on{opacity:1;color:var(--gold)}.nap{text-align:center}.sk.largo{grid-template-columns:minmax(0,1.1fr) 1fr 46px;margin:2px 0}.li>small{color:var(--dim);font-size:15px;text-align:right;max-width:96px}.md.pic{font-size:22px}

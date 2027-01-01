@@ -9,7 +9,7 @@ export const AMB={
  taverna:['The tavern','With the pieces and boards from the Shop'],
  classica:['Classic','Just the board, no sounds or effects']};
 export const tre=n=>!['taverna','classica'].includes(n);
-const TR={gira:'<path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5"/>',scene:'<path d="M3 19l6-9 4 6 3-4 5 7z"/><circle cx="17" cy="6.500" r="2"/>',suoni:'<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z"/><path d="M15.500 9a4 4 0 010 6M18 6.500a8 8 0 010 11"/>',muto:'<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5"/>'};
+const TR={invia:'<circle cx="6" cy="12" r="2.600"/><circle cx="17.500" cy="5.500" r="2.600"/><circle cx="17.500" cy="18.500" r="2.600"/><path d="M8.300 10.700l6.900-3.900M8.300 13.300l6.900 3.900"/>',gira:'<path d="M4 12a8 8 0 0114-5l2 2M20 4v5h-5M20 12a8 8 0 01-14 5l-2-2M4 20v-5h5"/>',scene:'<path d="M3 19l6-9 4 6 3-4 5 7z"/><circle cx="17" cy="6.500" r="2"/>',suoni:'<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z"/><path d="M15.500 9a4 4 0 010 6M18 6.500a8 8 0 010 11"/>',muto:'<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5"/>'};
 export const tratto=n=>`<svg class="tr" viewBox="0 0 24 24" aria-hidden="true">${TR[n]}</svg>`;
 // Una sola scena 3D per tutta l'app: il canvas passa da una partita all'altra
 let S=null,cv=null,mod=null,vivo=null;

@@ -1,5 +1,5 @@
 import {Chess,PN} from '../board.js';import {score,win} from '../engine.js';
-const M={K:'R',Q:'D',R:'T',B:'A',N:'C'};
+const M={K:'R',Q:'D',R:'T',B:'A',N:'C'};export const LET=M;
 export const it=s=>s?s.replace(/[KQRBN]/g,c=>M[c]):'';
 const V={p:1,n:3,b:3,r:5,q:9,k:50};
 const ART={p:'el peón',n:'el caballo',b:'el alfil',r:'la torre',q:'la dama',k:'el rey'};

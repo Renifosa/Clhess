@@ -734,3 +734,58 @@ Rileggi la richiesta e guarda bene i pezzi: quando sei pronto, riprova.|Read the
 : scacchi, legni e luci di Poly Haven, CC0, resi per questa app con Blender.|: chess set, woods and lights by Poly Haven, CC0, rendered for this app with Blender.|: ajedrez, maderas y luces de Poly Haven, CC0, renderizados para esta app con Blender.
 Scacco matto: stavolta ha vinto l'avversario.|Checkmate: this time your opponent won.|Jaque mate: esta vez ha ganado el rival.
 Il pedone è perso: non si può più promuovere.|The pawn is lost: you can’t promote any more.|Has perdido el peón: ya no se puede coronar.
+// 3.2: ripresa, voce, punti deboli, aperture, PGN
+Comincia questa|Start this one|Empezar esta
+Se cominci questa, l'altra si chiude.|If you start this one, the other closes.|Si empiezas esta, la otra se cierra.
+Se cominci questa, quella valutata conta come sconfitta.|If you start this one, the rated game counts as a loss.|Si empiezas esta, la partida puntuada cuenta como derrota.
+Hai una partita aperta|You have a game in progress|Tienes una partida abierta
+Ripetila a memoria.|Repeat it from memory.|Repítela de memoria.
+Segui le frecce.|Follow the arrows.|Sigue las flechas.
+Torna alle aperture|Back to openings|Volver a las aperturas
+Prossima variante|Next line|Siguiente variante
+Gioca da qui contro il computer|Play on from here against the computer|Jugar desde aquí contra el ordenador
+A memoria, senza errori!|From memory, no mistakes!|¡De memoria, sin errores!
+Fatta, con qualche aiuto. Domani la riprovi.|Done, with some help. You’ll try it again tomorrow.|Hecha, con alguna ayuda. Mañana la repites.
+Ora a memoria|Now from memory|Ahora de memoria
+Questa è la posizione che volevi.|This is the position you wanted.|Esta es la posición que buscabas.
+E tu che cosa giochi?|What do you play?|¿Y tú qué juegas?
+Ora tu:|Your turn:|Ahora tú:
+Mossa possibile, ma in questa variante si gioca|A possible move, but in this line you play|Jugada posible, pero en esta variante se juega
+. Giocala.|. Play it.|. Juégala.
+Ripasso tra|Review in|Repaso en
+Ripasso domani|Review tomorrow|Repaso mañana
+Da ripassare|To review|Para repasar
+Da imparare|To learn|Por aprender
+Con il Nero|With Black|Con negras
+Con il Bianco|With White|Con blancas
+Impara poche mosse alla volta, con il loro perché. Poi le ripassi a distanza di giorni, così restano.|Learn a few moves at a time, and why they’re played. Then review them days apart, so they stick.|Aprende pocas jugadas cada vez, con su porqué. Luego las repasas con días de distancia, y así se quedan.
+Partita copiata|Game copied|Partida copiada
+White|White|White
+Date|Date|Date
+Event|Event|Event
+Apertura: **|Opening: **|Apertura: **
+Apertura:|Opening:|Apertura:
+Condividi la partita|Share the game|Compartir la partida
+Legge ad alta voce lezioni, enigmi e allenamenti.|Reads lessons, puzzles and training games aloud.|Lee en voz alta lecciones, problemas y entrenamientos.
+Voce di Rocco|Rocco’s voice|Voz de Rocco
+tra|in|dentro de
+domani|tomorrow|mañana
+Per oggi è tutto. Prossimo ripasso:|That’s all for today. Next review:|Por hoy es todo. Próximo repaso:
+Dall'inizio|From the start|Desde el principio
+Riprendi da lì|Continue from there|Continuar desde ahí
+L'avevi lasciata al passo|You stopped at step|La dejaste en el paso
+Manca la voce in italiano: installala nelle impostazioni di Android, in Sintesi vocale|No English voice found: install one in Android settings, under Text-to-speech|Falta la voz en español: instálala en los ajustes de Android, en Síntesis de voz
+, matto|, checkmate|, mate
+, scacco|, check|, jaque
+prende|takes|por
+arrocco lungo|long castle|enroque largo
+arrocco corto|short castle|enroque corto
+Risolvi qualche enigma: qui compaiono i temi che ti riescono meno, con un allenamento su misura.|Solve a few puzzles: the themes you find hardest will appear here, with training made for you.|Resuelve algunos problemas: aquí aparecen los temas que te cuestan más, con un entrenamiento a medida.
+Allena questi temi|Train these themes|Entrenar estos temas
+I tuoi punti deboli|Your weak spots|Tus puntos débiles
+varianti imparate|lines learned|variantes aprendidas
+varianti pronte|lines ready|variantes listas
+variante pronta|line ready|variante lista
+Ripasso delle aperture|Opening review|Repaso de aperturas
+Riprendi dal passo|Continue from step|Continuar desde el paso
+giorni|days|días

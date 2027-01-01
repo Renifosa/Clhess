@@ -1,0 +1,6 @@
+// Controlla il repertorio: mosse legali, ultima mossa di chi studia, testi in tre lingue, e nessuna mossa consigliata che perda più di 60 centesimi di pedone.
+globalThis.window={LINGUA:'it'};const{APERTURE,percheAp}=await import('../www/aperture.js');const{Chess}=await import('../www/chess.js');const{why}=await import('../www/coach.js');const{E}=await import('./engcheck.mjs');
+let err=0,n=0;const no=(...a)=>{err++;console.log('ERR',...a)},ids=new Set,J=[];
+for(const a of APERTURE){for(const t of[a.n,a.k])if(t.length!==3||t.some(x=>!x))no(a.id,'testi');for(const l of a.L){n++;if(ids.has(l.id))no('doppio',l.id);ids.add(l.id);for(const t of[l.n,l.p])if(t.length!==3)no(l.id,'testi');const c=new Chess(),M=l.m.split(' ');if((M.length%2?'w':'b')!==a.c)no(l.id,'ultima mossa');for(const m of M){const f=c.fen(),t=c.turn();try{if(c.move(m).san!==m)no(l.id,m)}catch{no(l.id,'illegale',m);break}if(t===a.c&&!why(f,c.history({verbose:true}).at(-1).lan)&&!percheAp(l.id,c.history().length))no(l.id,m,'senza perché');if(t===a.c)J.push([l.id,m,f,c.fen()])}}}
+await Promise.all([0,1,2,3,4,5].map(async()=>{const e=new E();let j;while(j=J.shift()){const a=(await e.go(j[2],'depth 15')).lines[0],b=(await e.go(j[3],'depth 15')).lines[0];if(a.s+b.s>60)no(j[0],j[1],'perde',a.s+b.s,'meglio',a.pv[0])}e.end()}));
+console.log('varianti',n,'errori',err);process.exitCode=err?1:0;

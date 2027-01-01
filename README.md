@@ -9,6 +9,10 @@ App Android per imparare gli scacchi, da zero al livello maestro, in italiano, i
 - **Viaggio:** 7 regioni, 58 lezioni interattive e 194 passi. Il coach Rocco spiega l'idea e risponde alle mosse sbagliate.
 - **Spiegazioni con calma:** una frase alla volta, con frecce e mosse mostrate sulla scacchiera; si va avanti quando si vuole e si può rivedere. Dopo un errore la mossa resta lì, con la risposta dell'avversario e il perché. Il ritmo (Calmo, Normale, Rapido) è in Eroe.
 - **Enigmi:** 8.549 posizioni di Lichess con punteggio adattivo, scelta per tema, Assalto da 3 minuti e quaderno degli errori con ripasso distanziato.
+- **Aperture:** 12 aperture e 30 varianti, con il perché di ogni mossa. Prima si seguono le frecce, poi si ripete a memoria, infine si ripassa dopo 1, 3, 7, 21 e 60 giorni. `node tools/aperture.mjs` le ricontrolla con Stockfish.
+- **Punti deboli:** l'app segna i temi che riescono meno e li propone in un allenamento su misura.
+- **Voce di Rocco:** lezioni, enigmi e aperture letti ad alta voce, con la sintesi vocale del telefono. Si accende dall'altoparlante in alto.
+- **Ripresa:** una lezione lasciata a metà riparte dal passo in cui era. Le partite si condividono in PGN.
 - **Svago:** 9 minigiochi, ognuno su un'abilità sola: coordinate, giro del Cavallo, catture a catena, otto Donne, guerra dei pedoni, campo minato, memoria, matto lampo e bilancia.
 - **Partita:** 13 avversari da 400 a 2850. Il coach può avvisare quando stai per sbagliare; a fine partita c'è l'analisi mossa per mossa.
 - **Dove giochi:** cinque scene 3D (soggiorno, pirati, castello dello stregone, piramide, satellite), la taverna con i pezzi della Bottega e una scacchiera classica senza suoni né effetti. L'audio si spegne o si regola, ambiente e pezzi separati.

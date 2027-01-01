@@ -2,8 +2,8 @@
  "id": "it.regno64.app",
  "name": "Regno 64",
  "file": "Regno64.apk",
- "version": "3.1",
- "code": 5,
+ "version": "3.2",
+ "code": 6,
  "bg": "#1a100a",
  "iconBg": "#3a2212",
  "layers": [

@@ -30,7 +30,7 @@ export class Board{
   /** muove un pezzo per far vedere un'idea, senza controllare le regole; 'e1g1+h1f1' muove due pezzi */
   sposta(u){const p={...this.pos},l=[];for(const m of u.split('+')){const a=m.slice(0,2),b=m.slice(2,4);p[b]=m[4]?p[a][0]+m[4]:p[a];delete p[a];l.push(a,b)}this.last=l.slice(0,2);this.render(p);this.paint()}
   mine(s){return this.pos[s]&&(!this.o.color||this.pos[s][0]===this.o.color())}
-  down(e){if(!this.enabled||this.busy)return;const s=this.at(e);if(!s)return;e.preventDefault();if(this.o.onTap){this.o.onTap(s);return}
+  down(e){if(!this.enabled||this.busy)return;if(this.drag)this.dropGhost();const s=this.at(e);if(!s)return;e.preventDefault();if(this.o.onTap){this.o.onTap(s);return}
     if(this.sel&&s!==this.sel&&this.o.legal&&this.o.legal(this.sel).includes(s)){this.try(this.sel,s);return}
     if(this.mine(s)){this.was=this.sel===s;this.sel=s;this.drag={s,x:e.clientX,y:e.clientY,n:[...this.pcs.children].find(n=>n.dataset.s===s)};try{this.el.setPointerCapture(e.pointerId)}catch{}this.paint()}else{this.sel=null;this.paint()}}
   move(e){const d=this.drag;if(!d)return;if(!d.on&&Math.hypot(e.clientX-d.x,e.clientY-d.y)<6)return;d.on=true;const r=this.el.getBoundingClientRect(),q=r.width/8;d.n.classList.add('ghost','noan');d.n.style.zIndex=20;d.n.style.transform=`translate(${e.clientX-r.left-q/2}px,${e.clientY-r.top-q*.8}px) scale(1.25)`}
